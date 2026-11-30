@@ -1,5 +1,5 @@
 {
-  "status": "30m_pretraining_pilot_completed_64m_still_planned",
+  "status": "30m_balanced_sft_pilot_completed_chat_quality_not_accepted_64m_still_planned",
   "reference_repo": "https://github.com/jingyaogong/minimind",
   "reference_revision": "2de2308d71750b44d56fd28cd8756239eee18957",
   "reference_architecture": "dense tied embeddings; GQA; SwiGLU; RMSNorm including Q/K norms; no linear biases",

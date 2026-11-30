@@ -62,4 +62,13 @@ for kind in ("general", "tasks"):  # 每类四条CPU子集。
     print("CPU四条：", kind, metric)  # 明确检查范围。
 resume = json.loads((ROOT / "docs/training_runs/lesson55_resume.json").read_text(encoding="utf-8"))  # 实际完整恢复证据。
 assert resume["formal_checkpoint_step"] == report["completed_steps"] and resume["max_parameter_abs_diff"] <= 1e-6 and resume["optimizer_scaler_sampler_equal"] and resume["formal_checkpoint_sha256_unchanged"] == report["artifacts"]["last_train.pt"]["sha256"], "恢复证据错误"  # 核验副本更新不算正式训练。
+assets = json.loads((ROOT / "docs/training_runs/lesson55_assets.json").read_text(encoding="utf-8"))  # 两份完整状态的公开回执。
+delivery = json.loads((ROOT / "docs/training_runs/lesson55_delivery.json").read_text(encoding="utf-8"))  # 实际重组及公开下载证据。
+assert not assets["draft"] and assets["tag"] == "lesson55-balanced-sft-pilot", "完整状态未公开"  # 草稿不能冒充完成。
+for name in ("best_train.pt", "last_train.pt"):  # 第200和500步必须分别保留。
+    artifact = assets["files"][name]  # 每份各43片。
+    assert artifact["sha256"] == report["artifacts"][name]["sha256"] == delivery["offline_reconstruction"][name]["sha256"] and sum(p["bytes"] for p in artifact["parts"]) == artifact["bytes"], "完整交付摘要错误"  # 与实际重组一致。
+    for index, part in enumerate(artifact["parts"], 1):  # 顺序即重组顺序。
+        assert part["name"] == f"{name}.part8m{index:03d}" and part["remote_digest"] == "sha256:" + part["sha256"] and "/download/lesson55-balanced-sft-pilot/" in part["url"], "分片编号或远端摘要错误"  # CI不重复下载720MB。
+assert delivery["public_probe"]["sha256"] == assets["files"]["best_train.pt"]["parts"][0]["sha256"], "公开下载探针不一致"  # 实际无凭据下载过最佳首片。
 print("平衡SFT数据、权重梯度、曝光、分项验证、最佳导出及恢复检查：通过")  # 不宣称聊天通过。

@@ -9,5 +9,12 @@
       "sha256": "00a2414e1e233a94ab717c4b093ffa1746591f42964ac9411b50c5b18d44be22"
     }
   },
-  "public_probe": "pending_publication"
+  "public_probe": {
+    "authenticated": false,
+    "bytes": 8388608,
+    "name": "best_train.pt.part8m001",
+    "sha256": "7009dd7c11a71937431f5b4fcad00ae736148fa2848c2e364e3bf89fb17339ed",
+    "url": "https://github.com/codesknight/playATryModel/releases/download/lesson55-balanced-sft-pilot/best_train.pt.part8m001"
+  },
+  "published_release": "https://github.com/codesknight/playATryModel/releases/tag/lesson55-balanced-sft-pilot"
 }
