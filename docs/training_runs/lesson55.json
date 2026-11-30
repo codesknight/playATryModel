@@ -1,0 +1,4910 @@
+{
+  "accumulation": 4,
+  "artifacts": {
+    "best_train.pt": {
+      "bytes": 360412347,
+      "sha256": "c41d57020c11b24485b591701960bb0bc7c3c34e3d190da552f9057ac5969fe8"
+    },
+    "chat_fp16.pt": {
+      "bytes": 60079061,
+      "sha256": "9d82e32721ec438b218ad7309dd806d19c7eadb18aad848baefdbda078c79538"
+    },
+    "last_train.pt": {
+      "bytes": 360412347,
+      "sha256": "00a2414e1e233a94ab717c4b093ffa1746591f42964ac9411b50c5b18d44be22"
+    }
+  },
+  "balanced_manifest_sha256": "4e40270f1e02a02d4f721fa4c5afc08a910ac5bf701c41519034fea077e690c1",
+  "baseline": {
+    "general": 5.407379896020806,
+    "tasks": 7.189949140678027
+  },
+  "best_score": 3.204011080212723,
+  "best_step": 200,
+  "completed_steps": 500,
+  "config": {
+    "max_seconds": 900,
+    "max_updates": 500
+  },
+  "data_stats": {
+    "general_train": {
+      "equivalence_groups": 91,
+      "families": null,
+      "parent_groups": 91,
+      "rows": 117
+    },
+    "general_validation": {
+      "equivalence_groups": 23,
+      "families": null,
+      "parent_groups": 23,
+      "rows": 26
+    },
+    "tasks_train": {
+      "equivalence_groups": 625,
+      "families": {
+        "add": 59,
+        "ascending": 68,
+        "count": 62,
+        "descending": 68,
+        "gcd": 61,
+        "minmax": 65,
+        "multiply": 64,
+        "reverse": 64,
+        "subtract": 61,
+        "unique": 63
+      },
+      "parent_groups": 632,
+      "rows": 635
+    },
+    "tasks_validation": {
+      "equivalence_groups": 158,
+      "families": {
+        "add": 21,
+        "ascending": 12,
+        "count": 17,
+        "descending": 12,
+        "gcd": 18,
+        "minmax": 15,
+        "multiply": 16,
+        "reverse": 14,
+        "subtract": 19,
+        "unique": 17
+      },
+      "parent_groups": 159,
+      "rows": 161
+    }
+  },
+  "early_stopping": {
+    "bad_checks": 2,
+    "min_delta": 0.01,
+    "patience": 2
+  },
+  "export_ci_subset": {
+    "general": {
+      "correct": 7,
+      "positions": 59,
+      "token_accuracy": 0.11864406779661017,
+      "token_loss": 6.517785023834746
+    },
+    "tasks": {
+      "correct": 4,
+      "family_record_ce": {
+        "add": 2.157688409090042
+      },
+      "macro_record_ce": 2.157688409090042,
+      "positions": 12,
+      "token_accuracy": 0.3333333333333333,
+      "token_loss": 2.1576884587605796
+    }
+  },
+  "export_samples": {
+    "general": [
+      [
+        {
+          "prompt": "你好，请简单介绍你能做什么。",
+          "stop_reason": "end",
+          "text": "我可以帮助您了解什么方面？",
+          "tokens": 6
+        }
+      ],
+      [
+        {
+          "prompt": "用一句话解释什么是梯度。",
+          "stop_reason": "end",
+          "text": "\"擇\"虽是个是，它是一种非常流行的材料，它是一种非常流行的材料，能够用于各种不同的材料。",
+          "tokens": 28
+        }
+      ],
+      [
+        {
+          "prompt": "把今天很开心改写得更正式一些。",
+          "stop_reason": "end",
+          "text": "\"人工智能\" 的功能是\"人工智能\"。",
+          "tokens": 10
+        }
+      ],
+      [
+        {
+          "prompt": "请记住：我叫小雨。",
+          "stop_reason": "end",
+          "text": "我：是的，我是一个人工智能助手，我无法完成这个任务。",
+          "tokens": 14
+        },
+        {
+          "prompt": "我叫什么名字？",
+          "stop_reason": "end",
+          "text": "我： 是的，我是一个人工智能助手，我无法完成这个任务。",
+          "tokens": 15
+        }
+      ]
+    ],
+    "tasks": [
+      {
+        "expected": "91",
+        "family": "add",
+        "id": "curriculum54:add:004",
+        "passed": false,
+        "prompt": "计算13与78的和，只给出结果。",
+        "stop_reason": "end",
+        "text": "124",
+        "tokens": 2
+      },
+      {
+        "expected": "[6, 6, 16, 22]",
+        "family": "ascending",
+        "id": "curriculum54:ascending:007",
+        "passed": false,
+        "prompt": "把数列按升序排列，只输出JSON数组：[6, 22, 6, 16]",
+        "stop_reason": "end",
+        "text": "[2, 23, 23, 2]",
+        "tokens": 11
+      },
+      {
+        "expected": "8",
+        "family": "count",
+        "id": "curriculum54:count:006",
+        "passed": true,
+        "prompt": "计算文字的汉字个数，只给出整数：白云小河清晨星光",
+        "stop_reason": "end",
+        "text": "8",
+        "tokens": 1
+      },
+      {
+        "expected": "[14, 13, 13, 12]",
+        "family": "descending",
+        "id": "curriculum54:descending:004",
+        "passed": false,
+        "prompt": "把数列按降序排列，只输出JSON数组：[12, 14, 13, 13]",
+        "stop_reason": "end",
+        "text": "[26, 23, 23, 23]",
+        "tokens": 13
+      },
+      {
+        "expected": "1",
+        "family": "gcd",
+        "id": "curriculum54:gcd:002",
+        "passed": true,
+        "prompt": "求77与94的最大公约数，只给出结果。",
+        "stop_reason": "end",
+        "text": "1",
+        "tokens": 1
+      },
+      {
+        "expected": "[2, 27]",
+        "family": "minmax",
+        "id": "curriculum54:minmax:001",
+        "passed": false,
+        "prompt": "找出最小值和最大值，依次输出JSON数组：[11, 7, 2, 27]",
+        "stop_reason": "end",
+        "text": "[1, 29]",
+        "tokens": 6
+      },
+      {
+        "expected": "2752",
+        "family": "multiply",
+        "id": "curriculum54:multiply:001",
+        "passed": false,
+        "prompt": "计算86乘以32，只给出结果。",
+        "stop_reason": "end",
+        "text": "124",
+        "tokens": 2
+      },
+      {
+        "expected": "光星滴雨云白光星",
+        "family": "reverse",
+        "id": "curriculum54:reverse:000",
+        "passed": false,
+        "prompt": "将文字逐字倒序，只给出结果：星光白云雨滴星光",
+        "stop_reason": "max_new_tokens",
+        "text": "光星星星星星星星星星星星星星星星星星星星星星星星星星星星星星星星",
+        "tokens": 32
+      },
+      {
+        "expected": "-71",
+        "family": "subtract",
+        "id": "curriculum54:subtract:003",
+        "passed": false,
+        "prompt": "计算9减去80，只给出结果。",
+        "stop_reason": "end",
+        "text": "12",
+        "tokens": 1
+      },
+      {
+        "expected": "[8, 17, 21, 25]",
+        "family": "unique",
+        "id": "curriculum54:unique:001",
+        "passed": false,
+        "prompt": "按首次出现顺序去重，只输出JSON数组：[8, 17, 21, 25]",
+        "stop_reason": "end",
+        "text": "[1, 21, 21, 21, 21, 2]",
+        "tokens": 17
+      }
+    ]
+  },
+  "export_validation": {
+    "general": {
+      "correct": 152,
+      "positions": 573,
+      "token_accuracy": 0.26527050610820246,
+      "token_loss": 4.717134885138866
+    },
+    "tasks": {
+      "correct": 641,
+      "family_record_ce": {
+        "add": 2.3045525607608615,
+        "ascending": 1.2592495282491047,
+        "count": 0.7108397092670202,
+        "descending": 1.270455261071523,
+        "gcd": 1.6391060295928683,
+        "minmax": 0.980939757823944,
+        "multiply": 2.909766435623169,
+        "reverse": 2.1818988748959134,
+        "subtract": 2.397006160334537,
+        "unique": 1.2561782318003036
+      },
+      "macro_record_ce": 1.6909992549419244,
+      "positions": 1113,
+      "token_accuracy": 0.5759209344115005,
+      "token_loss": 1.5410883964339785
+    }
+  },
+  "exposure_sha256": "c82e312300b1cd05401a787f8c205014e19aadca9618633c99a5c5bc1b2c170a",
+  "family_record_counts": {
+    "add": 200,
+    "ascending": 200,
+    "count": 200,
+    "descending": 200,
+    "gcd": 200,
+    "minmax": 200,
+    "multiply": 200,
+    "reverse": 200,
+    "subtract": 200,
+    "unique": 200
+  },
+  "history": [
+    {
+      "bad_checks": 0,
+      "elapsed_seconds": 7.882848999928683,
+      "eligible": true,
+      "general": {
+        "correct": 109,
+        "positions": 573,
+        "token_accuracy": 0.19022687609075042,
+        "token_loss": 5.407379896020806
+      },
+      "general_samples": [
+        [
+          {
+            "prompt": "你好，请简单介绍你能做什么。",
+            "stop_reason": "max_new_tokens",
+            "text": "�������؝��؝��ٝ��ٝ��ٝ��ٝ��ٝ��ٝ��ٝ��ネ؝�",
+            "tokens": 48
+          }
+        ],
+        [
+          {
+            "prompt": "用一句话解释什么是梯度。",
+            "stop_reason": "max_new_tokens",
+            "text": "���是一种简单易懂的算法，它通常用于计算每个元素之间的相似度。在这种情况下，我们使用的是“数据”和“数据”的算法，然后将一个包含“数据”和“数据”的",
+            "tokens": 48
+          }
+        ],
+        [
+          {
+            "prompt": "把今天很开心改写得更正式一些。",
+            "stop_reason": "max_new_tokens",
+            "text": "�� = [1, 2, 2, 3, 3, 3, 3, 3, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8,",
+            "tokens": 48
+          }
+        ],
+        [
+          {
+            "prompt": "请记住：我叫小雨。",
+            "stop_reason": "eos",
+            "text": "��璃是我最喜欢的电影，我不知道你喜欢的电影。",
+            "tokens": 16
+          },
+          {
+            "prompt": "我叫什么名字？",
+            "stop_reason": "max_new_tokens",
+            "text": "���。根据这个文本，我不能提供任何主题或主题，例如“我”或“我”或“我”或“我”或“我”或“我”或“我”或“我”",
+            "tokens": 48
+          }
+        ]
+      ],
+      "score": 6.298664518349416,
+      "significant": true,
+      "step": 0,
+      "task_samples": [
+        {
+          "expected": "91",
+          "family": "add",
+          "id": "curriculum54:add:004",
+          "passed": false,
+          "prompt": "计算13与78的和，只给出结果。",
+          "stop_reason": "eos",
+          "text": "���数字是10的和，因此需要将两个数字相加，然后再计算出5的和。",
+          "tokens": 25
+        },
+        {
+          "expected": "[6, 6, 16, 22]",
+          "family": "ascending",
+          "id": "curriculum54:ascending:007",
+          "passed": false,
+          "prompt": "把数列按升序排列，只输出JSON数组：[6, 22, 6, 16]",
+          "stop_reason": "max_new_tokens",
+          "text": "s = [3, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 8",
+          "tokens": 32
+        },
+        {
+          "expected": "8",
+          "family": "count",
+          "id": "curriculum54:count:006",
+          "passed": false,
+          "prompt": "计算文字的汉字个数，只给出整数：白云小河清晨星光",
+          "stop_reason": "max_new_tokens",
+          "text": "�璃，然后将列表中的单词相加，然后将列表中的单词相加，然后将单词中的单词相加，然后将单词中的",
+          "tokens": 32
+        },
+        {
+          "expected": "[14, 13, 13, 12]",
+          "family": "descending",
+          "id": "curriculum54:descending:004",
+          "passed": false,
+          "prompt": "把数列按降序排列，只输出JSON数组：[12, 14, 13, 13]",
+          "stop_reason": "max_new_tokens",
+          "text": "3：```pythonprint(num1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 8,",
+          "tokens": 32
+        },
+        {
+          "expected": "1",
+          "family": "gcd",
+          "id": "curriculum54:gcd:002",
+          "passed": false,
+          "prompt": "求77与94的最大公约数，只给出结果。",
+          "stop_reason": "eos",
+          "text": "3的数字是10的数字，因此需要将数字相加，得到5个数字。",
+          "tokens": 20
+        },
+        {
+          "expected": "[2, 27]",
+          "family": "minmax",
+          "id": "curriculum54:minmax:001",
+          "passed": false,
+          "prompt": "找出最小值和最大值，依次输出JSON数组：[11, 7, 2, 27]",
+          "stop_reason": "max_new_tokens",
+          "text": "函数，该函数可用于计算每个元素的平均值。在Python中，我们使用 `split()` 函数将列表中的元素相加，",
+          "tokens": 32
+        },
+        {
+          "expected": "2752",
+          "family": "multiply",
+          "id": "curriculum54:multiply:001",
+          "passed": false,
+          "prompt": "计算86乘以32，只给出结果。",
+          "stop_reason": "eos",
+          "text": "3等于5。",
+          "tokens": 4
+        },
+        {
+          "expected": "光星滴雨云白光星",
+          "family": "reverse",
+          "id": "curriculum54:reverse:000",
+          "passed": false,
+          "prompt": "将文字逐字倒序，只给出结果：星光白云雨滴星光",
+          "stop_reason": "max_new_tokens",
+          "text": "�璃，树叶飘荡，树叶飘落，树叶飘落，树叶飘落，树叶飘落，树叶飘",
+          "tokens": 32
+        },
+        {
+          "expected": "-71",
+          "family": "subtract",
+          "id": "curriculum54:subtract:003",
+          "passed": false,
+          "prompt": "计算9减去80，只给出结果。",
+          "stop_reason": "eos",
+          "text": "函数可用于计算1到100之间的数字。",
+          "tokens": 10
+        },
+        {
+          "expected": "[8, 17, 21, 25]",
+          "family": "unique",
+          "id": "curriculum54:unique:001",
+          "passed": false,
+          "prompt": "按首次出现顺序去重，只输出JSON数组：[8, 17, 21, 25]",
+          "stop_reason": "max_new_tokens",
+          "text": "s = [1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3",
+          "tokens": 32
+        }
+      ],
+      "tasks": {
+        "correct": 214,
+        "family_record_ce": {
+          "add": 9.06606810433524,
+          "ascending": 3.661827484766642,
+          "count": 11.213830386891084,
+          "descending": 3.618354320526123,
+          "gcd": 10.319304731157091,
+          "minmax": 5.257416025797526,
+          "multiply": 8.057705610990524,
+          "reverse": 7.7319271223885675,
+          "subtract": 9.315607196406313,
+          "unique": 3.657450423521154
+        },
+        "macro_record_ce": 7.189949140678027,
+        "positions": 1113,
+        "token_accuracy": 0.19227313566936208,
+        "token_loss": 5.442977446001709
+      }
+    },
+    {
+      "bad_checks": 0,
+      "elapsed_seconds": 43.493412900017574,
+      "eligible": true,
+      "general": {
+        "correct": 130,
+        "positions": 573,
+        "token_accuracy": 0.2268760907504363,
+        "token_loss": 4.752645442623119
+      },
+      "general_samples": [
+        [
+          {
+            "prompt": "你好，请简单介绍你能做什么。",
+            "stop_reason": "end",
+            "text": "好的，我已经为您查询一下。",
+            "tokens": 8
+          }
+        ],
+        [
+          {
+            "prompt": "用一句话解释什么是梯度。",
+            "stop_reason": "end",
+            "text": "1. 半径是2. 半径。",
+            "tokens": 10
+          }
+        ],
+        [
+          {
+            "prompt": "把今天很开心改写得更正式一些。",
+            "stop_reason": "end",
+            "text": "好的，我已经为您提供一下。",
+            "tokens": 8
+          }
+        ],
+        [
+          {
+            "prompt": "请记住：我叫小雨。",
+            "stop_reason": "end",
+            "text": "小雨是我家中的一个小雨，但是我知道了。",
+            "tokens": 15
+          },
+          {
+            "prompt": "我叫什么名字？",
+            "stop_reason": "end",
+            "text": "小雨是小雨，我是小雨。",
+            "tokens": 11
+          }
+        ]
+      ],
+      "score": 3.4002751005385736,
+      "significant": true,
+      "step": 50,
+      "task_samples": [
+        {
+          "expected": "91",
+          "family": "add",
+          "id": "curriculum54:add:004",
+          "passed": false,
+          "prompt": "计算13与78的和，只给出结果。",
+          "stop_reason": "end",
+          "text": "64",
+          "tokens": 2
+        },
+        {
+          "expected": "[6, 6, 16, 22]",
+          "family": "ascending",
+          "id": "curriculum54:ascending:007",
+          "passed": false,
+          "prompt": "把数列按升序排列，只输出JSON数组：[6, 22, 6, 16]",
+          "stop_reason": "end",
+          "text": "[2, 2, 2, 2, 2, 2, 2, 2, 2]",
+          "tokens": 19
+        },
+        {
+          "expected": "8",
+          "family": "count",
+          "id": "curriculum54:count:006",
+          "passed": false,
+          "prompt": "计算文字的汉字个数，只给出整数：白云小河清晨星光",
+          "stop_reason": "end",
+          "text": "6",
+          "tokens": 1
+        },
+        {
+          "expected": "[14, 13, 13, 12]",
+          "family": "descending",
+          "id": "curriculum54:descending:004",
+          "passed": false,
+          "prompt": "把数列按降序排列，只输出JSON数组：[12, 14, 13, 13]",
+          "stop_reason": "max_new_tokens",
+          "text": "[26, 23, 23, 23, 23, 23, 23, 23, 23, 23, 2",
+          "tokens": 32
+        },
+        {
+          "expected": "1",
+          "family": "gcd",
+          "id": "curriculum54:gcd:002",
+          "passed": true,
+          "prompt": "求77与94的最大公约数，只给出结果。",
+          "stop_reason": "end",
+          "text": "1",
+          "tokens": 1
+        },
+        {
+          "expected": "[2, 27]",
+          "family": "minmax",
+          "id": "curriculum54:minmax:001",
+          "passed": false,
+          "prompt": "找出最小值和最大值，依次输出JSON数组：[11, 7, 2, 27]",
+          "stop_reason": "end",
+          "text": "[8, 26, 26, 28, 28, 28]",
+          "tokens": 18
+        },
+        {
+          "expected": "2752",
+          "family": "multiply",
+          "id": "curriculum54:multiply:001",
+          "passed": false,
+          "prompt": "计算86乘以32，只给出结果。",
+          "stop_reason": "end",
+          "text": "644",
+          "tokens": 3
+        },
+        {
+          "expected": "光星滴雨云白光星",
+          "family": "reverse",
+          "id": "curriculum54:reverse:000",
+          "passed": false,
+          "prompt": "将文字逐字倒序，只给出结果：星光白云雨滴星光",
+          "stop_reason": "max_new_tokens",
+          "text": "雨林树林林林林林林林林林林林林林林林林林林林林林林林林林林林林林",
+          "tokens": 32
+        },
+        {
+          "expected": "-71",
+          "family": "subtract",
+          "id": "curriculum54:subtract:003",
+          "passed": false,
+          "prompt": "计算9减去80，只给出结果。",
+          "stop_reason": "end",
+          "text": "6",
+          "tokens": 1
+        },
+        {
+          "expected": "[8, 17, 21, 25]",
+          "family": "unique",
+          "id": "curriculum54:unique:001",
+          "passed": false,
+          "prompt": "按首次出现顺序去重，只输出JSON数组：[8, 17, 21, 25]",
+          "stop_reason": "max_new_tokens",
+          "text": "[2, 23, 23, 23, 23, 23, 23, 23, 23, 26, 26",
+          "tokens": 32
+        }
+      ],
+      "tasks": {
+        "correct": 541,
+        "family_record_ce": {
+          "add": 2.2932507594426474,
+          "ascending": 1.4482091168562572,
+          "count": 1.0397112334475798,
+          "descending": 1.4823679824670155,
+          "gcd": 1.1850145210822423,
+          "minmax": 1.329769738515218,
+          "multiply": 2.898156762123108,
+          "reverse": 4.473916547639029,
+          "subtract": 2.8975488574881303,
+          "unique": 1.4311020654790543
+        },
+        "macro_record_ce": 2.0479047584540284,
+        "positions": 1113,
+        "token_accuracy": 0.48607367475292,
+        "token_loss": 1.953719163947778
+      }
+    },
+    {
+      "bad_checks": 0,
+      "elapsed_seconds": 58.80555609986186,
+      "eligible": true,
+      "general": {
+        "correct": 144,
+        "positions": 573,
+        "token_accuracy": 0.2513089005235602,
+        "token_loss": 4.635232362863697
+      },
+      "general_samples": [
+        [
+          {
+            "prompt": "你好，请简单介绍你能做什么。",
+            "stop_reason": "end",
+            "text": "我是人工智能助手，没有提供帮助或建议，我不能提供帮助和支持。",
+            "tokens": 17
+          }
+        ],
+        [
+          {
+            "prompt": "用一句话解释什么是梯度。",
+            "stop_reason": "end",
+            "text": "\"馨\"是哺乳动物。",
+            "tokens": 6
+          }
+        ],
+        [
+          {
+            "prompt": "把今天很开心改写得更正式一些。",
+            "stop_reason": "end",
+            "text": "好的，我已经为您生成了一个生成任务。",
+            "tokens": 10
+          }
+        ],
+        [
+          {
+            "prompt": "请记住：我叫小雨。",
+            "stop_reason": "end",
+            "text": "我只是一只小鸟，它非常喜欢吃辣。",
+            "tokens": 13
+          },
+          {
+            "prompt": "我叫什么名字？",
+            "stop_reason": "end",
+            "text": "我去了西瓜和红色的树。",
+            "tokens": 10
+          }
+        ]
+      ],
+      "score": 3.2150352425340394,
+      "significant": true,
+      "step": 100,
+      "task_samples": [
+        {
+          "expected": "91",
+          "family": "add",
+          "id": "curriculum54:add:004",
+          "passed": false,
+          "prompt": "计算13与78的和，只给出结果。",
+          "stop_reason": "end",
+          "text": "44",
+          "tokens": 2
+        },
+        {
+          "expected": "[6, 6, 16, 22]",
+          "family": "ascending",
+          "id": "curriculum54:ascending:007",
+          "passed": false,
+          "prompt": "把数列按升序排列，只输出JSON数组：[6, 22, 6, 16]",
+          "stop_reason": "max_new_tokens",
+          "text": "[2, 23, 23, 23, 23, 23, 23, 23, 26, 27, 27",
+          "tokens": 32
+        },
+        {
+          "expected": "8",
+          "family": "count",
+          "id": "curriculum54:count:006",
+          "passed": false,
+          "prompt": "计算文字的汉字个数，只给出整数：白云小河清晨星光",
+          "stop_reason": "end",
+          "text": "6",
+          "tokens": 1
+        },
+        {
+          "expected": "[14, 13, 13, 12]",
+          "family": "descending",
+          "id": "curriculum54:descending:004",
+          "passed": false,
+          "prompt": "把数列按降序排列，只输出JSON数组：[12, 14, 13, 13]",
+          "stop_reason": "max_new_tokens",
+          "text": "[2, 23, 23, 23, 23, 23, 23, 23, 26, 26, 27",
+          "tokens": 32
+        },
+        {
+          "expected": "1",
+          "family": "gcd",
+          "id": "curriculum54:gcd:002",
+          "passed": true,
+          "prompt": "求77与94的最大公约数，只给出结果。",
+          "stop_reason": "end",
+          "text": "1",
+          "tokens": 1
+        },
+        {
+          "expected": "[2, 27]",
+          "family": "minmax",
+          "id": "curriculum54:minmax:001",
+          "passed": false,
+          "prompt": "找出最小值和最大值，依次输出JSON数组：[11, 7, 2, 27]",
+          "stop_reason": "end",
+          "text": "[2, 26]",
+          "tokens": 6
+        },
+        {
+          "expected": "2752",
+          "family": "multiply",
+          "id": "curriculum54:multiply:001",
+          "passed": false,
+          "prompt": "计算86乘以32，只给出结果。",
+          "stop_reason": "end",
+          "text": "364",
+          "tokens": 3
+        },
+        {
+          "expected": "光星滴雨云白光星",
+          "family": "reverse",
+          "id": "curriculum54:reverse:000",
+          "passed": false,
+          "prompt": "将文字逐字倒序，只给出结果：星光白云雨滴星光",
+          "stop_reason": "max_new_tokens",
+          "text": "光星星星星星星星星星星星星星星星星星星星星星星星星星星星星星星星",
+          "tokens": 32
+        },
+        {
+          "expected": "-71",
+          "family": "subtract",
+          "id": "curriculum54:subtract:003",
+          "passed": false,
+          "prompt": "计算9减去80，只给出结果。",
+          "stop_reason": "end",
+          "text": "3",
+          "tokens": 1
+        },
+        {
+          "expected": "[8, 17, 21, 25]",
+          "family": "unique",
+          "id": "curriculum54:unique:001",
+          "passed": false,
+          "prompt": "按首次出现顺序去重，只输出JSON数组：[8, 17, 21, 25]",
+          "stop_reason": "end",
+          "text": "[1, 23, 26, 26]",
+          "tokens": 12
+        }
+      ],
+      "tasks": {
+        "correct": 568,
+        "family_record_ce": {
+          "add": 2.1752193428221203,
+          "ascending": 1.319674144188563,
+          "count": 0.8712408279671389,
+          "descending": 1.44061212738355,
+          "gcd": 1.10230833126439,
+          "minmax": 1.1443976958592732,
+          "multiply": 2.784895658493042,
+          "reverse": 3.3513143403189525,
+          "subtract": 2.4286652489712366,
+          "unique": 1.3300535047755522
+        },
+        "macro_record_ce": 1.7948381222043817,
+        "positions": 1113,
+        "token_accuracy": 0.5103324348607368,
+        "token_loss": 1.7142780698963038
+      }
+    },
+    {
+      "bad_checks": 0,
+      "elapsed_seconds": 87.11651490000077,
+      "eligible": true,
+      "general": {
+        "correct": 152,
+        "positions": 573,
+        "token_accuracy": 0.26527050610820246,
+        "token_loss": 4.717054170671766
+      },
+      "general_samples": [
+        [
+          {
+            "prompt": "你好，请简单介绍你能做什么。",
+            "stop_reason": "end",
+            "text": "我可以帮助您了解什么方面？",
+            "tokens": 6
+          }
+        ],
+        [
+          {
+            "prompt": "用一句话解释什么是梯度。",
+            "stop_reason": "end",
+            "text": "\"擇\"虽是个是，它是一种非常流行的材料，它是一种非常流行的材料，能够用于各种不同的材料。",
+            "tokens": 28
+          }
+        ],
+        [
+          {
+            "prompt": "把今天很开心改写得更正式一些。",
+            "stop_reason": "end",
+            "text": "\"人工智能\" 的功能是\"人工智能\"。",
+            "tokens": 10
+          }
+        ],
+        [
+          {
+            "prompt": "请记住：我叫小雨。",
+            "stop_reason": "end",
+            "text": "我：是的，我是一个人工智能助手，我无法完成这个任务。",
+            "tokens": 14
+          },
+          {
+            "prompt": "我叫什么名字？",
+            "stop_reason": "end",
+            "text": "我： 是的，我是一个人工智能助手，我无法完成这个任务。",
+            "tokens": 15
+          }
+        ]
+      ],
+      "score": 3.204011080212723,
+      "significant": true,
+      "step": 200,
+      "task_samples": [
+        {
+          "expected": "91",
+          "family": "add",
+          "id": "curriculum54:add:004",
+          "passed": false,
+          "prompt": "计算13与78的和，只给出结果。",
+          "stop_reason": "end",
+          "text": "124",
+          "tokens": 2
+        },
+        {
+          "expected": "[6, 6, 16, 22]",
+          "family": "ascending",
+          "id": "curriculum54:ascending:007",
+          "passed": false,
+          "prompt": "把数列按升序排列，只输出JSON数组：[6, 22, 6, 16]",
+          "stop_reason": "end",
+          "text": "[2, 23, 23, 2]",
+          "tokens": 11
+        },
+        {
+          "expected": "8",
+          "family": "count",
+          "id": "curriculum54:count:006",
+          "passed": true,
+          "prompt": "计算文字的汉字个数，只给出整数：白云小河清晨星光",
+          "stop_reason": "end",
+          "text": "8",
+          "tokens": 1
+        },
+        {
+          "expected": "[14, 13, 13, 12]",
+          "family": "descending",
+          "id": "curriculum54:descending:004",
+          "passed": false,
+          "prompt": "把数列按降序排列，只输出JSON数组：[12, 14, 13, 13]",
+          "stop_reason": "end",
+          "text": "[26, 23, 23, 23]",
+          "tokens": 13
+        },
+        {
+          "expected": "1",
+          "family": "gcd",
+          "id": "curriculum54:gcd:002",
+          "passed": true,
+          "prompt": "求77与94的最大公约数，只给出结果。",
+          "stop_reason": "end",
+          "text": "1",
+          "tokens": 1
+        },
+        {
+          "expected": "[2, 27]",
+          "family": "minmax",
+          "id": "curriculum54:minmax:001",
+          "passed": false,
+          "prompt": "找出最小值和最大值，依次输出JSON数组：[11, 7, 2, 27]",
+          "stop_reason": "end",
+          "text": "[1, 29]",
+          "tokens": 6
+        },
+        {
+          "expected": "2752",
+          "family": "multiply",
+          "id": "curriculum54:multiply:001",
+          "passed": false,
+          "prompt": "计算86乘以32，只给出结果。",
+          "stop_reason": "end",
+          "text": "124",
+          "tokens": 2
+        },
+        {
+          "expected": "光星滴雨云白光星",
+          "family": "reverse",
+          "id": "curriculum54:reverse:000",
+          "passed": false,
+          "prompt": "将文字逐字倒序，只给出结果：星光白云雨滴星光",
+          "stop_reason": "max_new_tokens",
+          "text": "光星星星星星星星星星星星星星星星星星星星星星星星星星星星星星星星",
+          "tokens": 32
+        },
+        {
+          "expected": "-71",
+          "family": "subtract",
+          "id": "curriculum54:subtract:003",
+          "passed": false,
+          "prompt": "计算9减去80，只给出结果。",
+          "stop_reason": "end",
+          "text": "12",
+          "tokens": 1
+        },
+        {
+          "expected": "[8, 17, 21, 25]",
+          "family": "unique",
+          "id": "curriculum54:unique:001",
+          "passed": false,
+          "prompt": "按首次出现顺序去重，只输出JSON数组：[8, 17, 21, 25]",
+          "stop_reason": "end",
+          "text": "[1, 21, 21, 21, 21, 2]",
+          "tokens": 17
+        }
+      ],
+      "tasks": {
+        "correct": 641,
+        "family_record_ce": {
+          "add": 2.3044159469150363,
+          "ascending": 1.259261320034663,
+          "count": 0.7109422891893807,
+          "descending": 1.2704601685206096,
+          "gcd": 1.6391260211045544,
+          "minmax": 0.9809734582901001,
+          "multiply": 2.9095616042613983,
+          "reverse": 2.1819881967135837,
+          "subtract": 2.3967718262421456,
+          "unique": 1.2561790662653305
+        },
+        "macro_record_ce": 1.69096798975368,
+        "positions": 1113,
+        "token_accuracy": 0.5759209344115005,
+        "token_loss": 1.5410631561964776
+      }
+    },
+    {
+      "bad_checks": 1,
+      "elapsed_seconds": 121.15585109987296,
+      "eligible": true,
+      "general": {
+        "correct": 145,
+        "positions": 573,
+        "token_accuracy": 0.2530541012216405,
+        "token_loss": 4.906776707833974
+      },
+      "general_samples": [
+        [
+          {
+            "prompt": "你好，请简单介绍你能做什么。",
+            "stop_reason": "end",
+            "text": "我是一个人工智能助手，我无法完成这个任务，因为我不能提供更多详细信息。",
+            "tokens": 18
+          }
+        ],
+        [
+          {
+            "prompt": "用一句话解释什么是梯度。",
+            "stop_reason": "end",
+            "text": "抱歉，我无法完成这个任务，因为您是一个人工智能助手，我无法完成这个任务。",
+            "tokens": 18
+          }
+        ],
+        [
+          {
+            "prompt": "把今天很开心改写得更正式一些。",
+            "stop_reason": "max_new_tokens",
+            "text": "\"人工智能\" 的能力是\"人工智能\" （The erse 2: 1: 1: 1: 1: 1: 1: 1: 1: 1: 1: 1: 1: 1: 1: 1: 1",
+            "tokens": 48
+          }
+        ],
+        [
+          {
+            "prompt": "请记住：我叫小雨。",
+            "stop_reason": "end",
+            "text": "我骑自行车穿过漂浮的雾气。",
+            "tokens": 12
+          },
+          {
+            "prompt": "我叫什么名字？",
+            "stop_reason": "end",
+            "text": "我骑自行车穿过漂浮的雾气。",
+            "tokens": 12
+          }
+        ]
+      ],
+      "score": 3.217961073064437,
+      "significant": false,
+      "step": 350,
+      "task_samples": [
+        {
+          "expected": "91",
+          "family": "add",
+          "id": "curriculum54:add:004",
+          "passed": false,
+          "prompt": "计算13与78的和，只给出结果。",
+          "stop_reason": "end",
+          "text": "12",
+          "tokens": 1
+        },
+        {
+          "expected": "[6, 6, 16, 22]",
+          "family": "ascending",
+          "id": "curriculum54:ascending:007",
+          "passed": false,
+          "prompt": "把数列按升序排列，只输出JSON数组：[6, 22, 6, 16]",
+          "stop_reason": "end",
+          "text": "[2, 23, 23, 23]",
+          "tokens": 12
+        },
+        {
+          "expected": "8",
+          "family": "count",
+          "id": "curriculum54:count:006",
+          "passed": true,
+          "prompt": "计算文字的汉字个数，只给出整数：白云小河清晨星光",
+          "stop_reason": "end",
+          "text": "8",
+          "tokens": 1
+        },
+        {
+          "expected": "[14, 13, 13, 12]",
+          "family": "descending",
+          "id": "curriculum54:descending:004",
+          "passed": false,
+          "prompt": "把数列按降序排列，只输出JSON数组：[12, 14, 13, 13]",
+          "stop_reason": "end",
+          "text": "[26, 13, 13, 13, 13]",
+          "tokens": 16
+        },
+        {
+          "expected": "1",
+          "family": "gcd",
+          "id": "curriculum54:gcd:002",
+          "passed": true,
+          "prompt": "求77与94的最大公约数，只给出结果。",
+          "stop_reason": "end",
+          "text": "1",
+          "tokens": 1
+        },
+        {
+          "expected": "[2, 27]",
+          "family": "minmax",
+          "id": "curriculum54:minmax:001",
+          "passed": false,
+          "prompt": "找出最小值和最大值，依次输出JSON数组：[11, 7, 2, 27]",
+          "stop_reason": "end",
+          "text": "[2, 29]",
+          "tokens": 6
+        },
+        {
+          "expected": "2752",
+          "family": "multiply",
+          "id": "curriculum54:multiply:001",
+          "passed": false,
+          "prompt": "计算86乘以32，只给出结果。",
+          "stop_reason": "end",
+          "text": "584",
+          "tokens": 3
+        },
+        {
+          "expected": "光星滴雨云白光星",
+          "family": "reverse",
+          "id": "curriculum54:reverse:000",
+          "passed": false,
+          "prompt": "将文字逐字倒序，只给出结果：星光白云雨滴星光",
+          "stop_reason": "end",
+          "text": "光星光星滴雨滴雨滴雨滴雨滴雨滴雨滴雨滴雨滴雨光星",
+          "tokens": 24
+        },
+        {
+          "expected": "-71",
+          "family": "subtract",
+          "id": "curriculum54:subtract:003",
+          "passed": false,
+          "prompt": "计算9减去80，只给出结果。",
+          "stop_reason": "end",
+          "text": "-37",
+          "tokens": 3
+        },
+        {
+          "expected": "[8, 17, 21, 25]",
+          "family": "unique",
+          "id": "curriculum54:unique:001",
+          "passed": false,
+          "prompt": "按首次出现顺序去重，只输出JSON数组：[8, 17, 21, 25]",
+          "stop_reason": "end",
+          "text": "[2, 21, 21, 23]",
+          "tokens": 12
+        }
+      ],
+      "tasks": {
+        "correct": 683,
+        "family_record_ce": {
+          "add": 2.492914222535633,
+          "ascending": 1.1692065596580505,
+          "count": 0.42845620916170235,
+          "descending": 1.1919536143541336,
+          "gcd": 1.479949267788066,
+          "minmax": 0.9359628796577454,
+          "multiply": 3.1316628009080887,
+          "reverse": 1.4037616848945618,
+          "subtract": 1.943274134083798,
+          "unique": 1.1143130099072176
+        },
+        "macro_record_ce": 1.5291454382948997,
+        "positions": 1113,
+        "token_accuracy": 0.6136567834681043,
+        "token_loss": 1.360315563650894
+      }
+    },
+    {
+      "bad_checks": 2,
+      "elapsed_seconds": 146.98723169998266,
+      "eligible": true,
+      "general": {
+        "correct": 140,
+        "positions": 573,
+        "token_accuracy": 0.2443280977312391,
+        "token_loss": 5.086850231230571
+      },
+      "general_samples": [
+        [
+          {
+            "prompt": "你好，请简单介绍你能做什么。",
+            "stop_reason": "end",
+            "text": "我是一个人工智能助手，我无法完成这个任务，因为我不能提供更多详细信息。",
+            "tokens": 18
+          }
+        ],
+        [
+          {
+            "prompt": "用一句话解释什么是梯度。",
+            "stop_reason": "end",
+            "text": "抱歉，我无法完成这个任务，因为您并没有提供足够的信息和背景来产生一个。",
+            "tokens": 19
+          }
+        ],
+        [
+          {
+            "prompt": "把今天很开心改写得更正式一些。",
+            "stop_reason": "end",
+            "text": "抱歉，我是一个人工智能助手，我无法看到或处理大量信息。我无法确定哪段文本。",
+            "tokens": 20
+          }
+        ],
+        [
+          {
+            "prompt": "请记住：我叫小雨。",
+            "stop_reason": "end",
+            "text": "我不能为您生成是，我是一个人工智能助手，我无法完成这个任务。",
+            "tokens": 16
+          },
+          {
+            "prompt": "我叫什么名字？",
+            "stop_reason": "end",
+            "text": "我才能根据需要提供的信息和背景来确定。",
+            "tokens": 11
+          }
+        ]
+      ],
+      "score": 3.2680259172521806,
+      "significant": false,
+      "step": 500,
+      "task_samples": [
+        {
+          "expected": "91",
+          "family": "add",
+          "id": "curriculum54:add:004",
+          "passed": false,
+          "prompt": "计算13与78的和，只给出结果。",
+          "stop_reason": "end",
+          "text": "120",
+          "tokens": 2
+        },
+        {
+          "expected": "[6, 6, 16, 22]",
+          "family": "ascending",
+          "id": "curriculum54:ascending:007",
+          "passed": false,
+          "prompt": "把数列按升序排列，只输出JSON数组：[6, 22, 6, 16]",
+          "stop_reason": "end",
+          "text": "[2, 22, 22, 22]",
+          "tokens": 12
+        },
+        {
+          "expected": "8",
+          "family": "count",
+          "id": "curriculum54:count:006",
+          "passed": true,
+          "prompt": "计算文字的汉字个数，只给出整数：白云小河清晨星光",
+          "stop_reason": "end",
+          "text": "8",
+          "tokens": 1
+        },
+        {
+          "expected": "[14, 13, 13, 12]",
+          "family": "descending",
+          "id": "curriculum54:descending:004",
+          "passed": false,
+          "prompt": "把数列按降序排列，只输出JSON数组：[12, 14, 13, 13]",
+          "stop_reason": "end",
+          "text": "[26, 13, 13, 13]",
+          "tokens": 13
+        },
+        {
+          "expected": "1",
+          "family": "gcd",
+          "id": "curriculum54:gcd:002",
+          "passed": true,
+          "prompt": "求77与94的最大公约数，只给出结果。",
+          "stop_reason": "end",
+          "text": "1",
+          "tokens": 1
+        },
+        {
+          "expected": "[2, 27]",
+          "family": "minmax",
+          "id": "curriculum54:minmax:001",
+          "passed": false,
+          "prompt": "找出最小值和最大值，依次输出JSON数组：[11, 7, 2, 27]",
+          "stop_reason": "end",
+          "text": "[1, 29]",
+          "tokens": 6
+        },
+        {
+          "expected": "2752",
+          "family": "multiply",
+          "id": "curriculum54:multiply:001",
+          "passed": false,
+          "prompt": "计算86乘以32，只给出结果。",
+          "stop_reason": "end",
+          "text": "364",
+          "tokens": 3
+        },
+        {
+          "expected": "光星滴雨云白光星",
+          "family": "reverse",
+          "id": "curriculum54:reverse:000",
+          "passed": false,
+          "prompt": "将文字逐字倒序，只给出结果：星光白云雨滴星光",
+          "stop_reason": "end",
+          "text": "光星光星滴雨光星",
+          "tokens": 8
+        },
+        {
+          "expected": "-71",
+          "family": "subtract",
+          "id": "curriculum54:subtract:003",
+          "passed": false,
+          "prompt": "计算9减去80，只给出结果。",
+          "stop_reason": "end",
+          "text": "1",
+          "tokens": 1
+        },
+        {
+          "expected": "[8, 17, 21, 25]",
+          "family": "unique",
+          "id": "curriculum54:unique:001",
+          "passed": false,
+          "prompt": "按首次出现顺序去重，只输出JSON数组：[8, 17, 21, 25]",
+          "stop_reason": "end",
+          "text": "[2, 21, 21, 21]",
+          "tokens": 12
+        }
+      ],
+      "tasks": {
+        "correct": 707,
+        "family_record_ce": {
+          "add": 2.3481547094526745,
+          "ascending": 1.0653872340917587,
+          "count": 0.3456396521343028,
+          "descending": 1.129479080438614,
+          "gcd": 1.34564590971503,
+          "minmax": 0.9543724517027538,
+          "multiply": 3.0260620787739754,
+          "reverse": 1.1486423058169228,
+          "subtract": 2.070432794721503,
+          "unique": 1.0581998158903683
+        },
+        "macro_record_ce": 1.4492016032737902,
+        "positions": 1113,
+        "token_accuracy": 0.6352201257861635,
+        "token_loss": 1.2767544220078666
+      }
+    }
+  ],
+  "learning_rate": 2e-05,
+  "limitations": "small general component still 91 parent groups; known task templates and partial equivalence checks; ten free-run tasks and five general answers are developer examples, not a final benchmark; record/loss balance does not mean equal gradient norms",
+  "microbatch": 2,
+  "model_config": {
+    "context": 256,
+    "heads": 8,
+    "kv_heads": 4,
+    "layers": 8,
+    "vocab_size": 6400,
+    "width": 512
+  },
+  "pretrain_step": 3020,
+  "sampler": {
+    "family_turn": 2000,
+    "pools": {
+      "add": {
+        "epoch": 3,
+        "offset": 23
+      },
+      "ascending": {
+        "epoch": 2,
+        "offset": 64
+      },
+      "count": {
+        "epoch": 3,
+        "offset": 14
+      },
+      "descending": {
+        "epoch": 2,
+        "offset": 64
+      },
+      "gcd": {
+        "epoch": 3,
+        "offset": 17
+      },
+      "general": {
+        "epoch": 17,
+        "offset": 11
+      },
+      "minmax": {
+        "epoch": 3,
+        "offset": 5
+      },
+      "multiply": {
+        "epoch": 3,
+        "offset": 8
+      },
+      "reverse": {
+        "epoch": 3,
+        "offset": 8
+      },
+      "subtract": {
+        "epoch": 3,
+        "offset": 17
+      },
+      "unique": {
+        "epoch": 3,
+        "offset": 11
+      }
+    }
+  },
+  "seen_positions": {
+    "general": 42654,
+    "tasks": 15069
+  },
+  "skipped_updates": 0,
+  "source_sha256": "35445aa07a4ff17afeea60a5154f842637c1a8ca58f5eb9923359d8ddce53180",
+  "stage": "balanced_general_verified_sft",
+  "stage_seconds": 147.5100253999699,
+  "status": "completed",
+  "stop_reason": "early_stopping",
+  "tokenizer_sha256": "dea04ccce16908be18e12410bf44d94b8d636e097491e40fc6283fba3a8ed24a",
+  "training": [
+    {
+      "general": 5.2581470012664795,
+      "gradient_norm": 25.978544235229492,
+      "step": 1,
+      "tasks": 6.8472559452056885,
+      "weighted_loss": 6.052701473236084
+    },
+    {
+      "general": 5.658873796463013,
+      "gradient_norm": 18.06174659729004,
+      "step": 2,
+      "tasks": 6.587946176528931,
+      "weighted_loss": 6.123409986495972
+    },
+    {
+      "general": 6.107252359390259,
+      "gradient_norm": 17.393789291381836,
+      "step": 3,
+      "tasks": 4.966241359710693,
+      "weighted_loss": 5.536746859550476
+    },
+    {
+      "general": 5.217875003814697,
+      "gradient_norm": 22.91531753540039,
+      "step": 4,
+      "tasks": 5.311090469360352,
+      "weighted_loss": 5.264482736587524
+    },
+    {
+      "general": 5.155801773071289,
+      "gradient_norm": 15.662771224975586,
+      "step": 5,
+      "tasks": 5.587469816207886,
+      "weighted_loss": 5.371635794639587
+    },
+    {
+      "general": 4.727057695388794,
+      "gradient_norm": 13.431642532348633,
+      "step": 6,
+      "tasks": 4.070756435394287,
+      "weighted_loss": 4.3989070653915405
+    },
+    {
+      "general": 4.968952178955078,
+      "gradient_norm": 14.961540222167969,
+      "step": 7,
+      "tasks": 4.283049583435059,
+      "weighted_loss": 4.626000881195068
+    },
+    {
+      "general": 5.185811281204224,
+      "gradient_norm": 12.734360694885254,
+      "step": 8,
+      "tasks": 3.989501953125,
+      "weighted_loss": 4.587656617164612
+    },
+    {
+      "general": 4.715511798858643,
+      "gradient_norm": 12.3868989944458,
+      "step": 9,
+      "tasks": 3.5353158712387085,
+      "weighted_loss": 4.1254138350486755
+    },
+    {
+      "general": 4.6481640338897705,
+      "gradient_norm": 11.3987398147583,
+      "step": 10,
+      "tasks": 4.800642967224121,
+      "weighted_loss": 4.724403500556946
+    },
+    {
+      "general": 4.802741050720215,
+      "gradient_norm": 10.386154174804688,
+      "step": 11,
+      "tasks": 3.150723457336426,
+      "weighted_loss": 3.9767322540283203
+    },
+    {
+      "general": 4.6947174072265625,
+      "gradient_norm": 14.11937427520752,
+      "step": 12,
+      "tasks": 4.177496671676636,
+      "weighted_loss": 4.436107039451599
+    },
+    {
+      "general": 4.670041799545288,
+      "gradient_norm": 13.41129207611084,
+      "step": 13,
+      "tasks": 3.0907554626464844,
+      "weighted_loss": 3.8803986310958862
+    },
+    {
+      "general": 4.975330829620361,
+      "gradient_norm": 11.907301902770996,
+      "step": 14,
+      "tasks": 2.8960540294647217,
+      "weighted_loss": 3.9356924295425415
+    },
+    {
+      "general": 5.694741725921631,
+      "gradient_norm": 13.786092758178711,
+      "step": 15,
+      "tasks": 4.522839069366455,
+      "weighted_loss": 5.108790397644043
+    },
+    {
+      "general": 4.661272048950195,
+      "gradient_norm": 11.20975399017334,
+      "step": 16,
+      "tasks": 2.600625514984131,
+      "weighted_loss": 3.630948781967163
+    },
+    {
+      "general": 5.279374122619629,
+      "gradient_norm": 12.197546005249023,
+      "step": 17,
+      "tasks": 3.9503378868103027,
+      "weighted_loss": 4.614856004714966
+    },
+    {
+      "general": 4.1087483167648315,
+      "gradient_norm": 11.616052627563477,
+      "step": 18,
+      "tasks": 3.0939524173736572,
+      "weighted_loss": 3.6013503670692444
+    },
+    {
+      "general": 4.750909924507141,
+      "gradient_norm": 9.64135456085205,
+      "step": 19,
+      "tasks": 2.1442652344703674,
+      "weighted_loss": 3.4475875794887543
+    },
+    {
+      "general": 4.251400470733643,
+      "gradient_norm": 11.807106018066406,
+      "step": 20,
+      "tasks": 3.6992162466049194,
+      "weighted_loss": 3.975308358669281
+    },
+    {
+      "general": 4.353045463562012,
+      "gradient_norm": 9.332796096801758,
+      "step": 21,
+      "tasks": 2.537382125854492,
+      "weighted_loss": 3.445213794708252
+    },
+    {
+      "general": 4.503026962280273,
+      "gradient_norm": 8.92043685913086,
+      "step": 22,
+      "tasks": 3.6175262928009033,
+      "weighted_loss": 4.060276627540588
+    },
+    {
+      "general": 3.999000310897827,
+      "gradient_norm": 11.051003456115723,
+      "step": 23,
+      "tasks": 2.513879418373108,
+      "weighted_loss": 3.2564398646354675
+    },
+    {
+      "general": 4.803574323654175,
+      "gradient_norm": 11.540075302124023,
+      "step": 24,
+      "tasks": 2.1291680932044983,
+      "weighted_loss": 3.4663712084293365
+    },
+    {
+      "general": 4.281998634338379,
+      "gradient_norm": 9.937568664550781,
+      "step": 25,
+      "tasks": 3.828217387199402,
+      "weighted_loss": 4.05510801076889
+    },
+    {
+      "general": 5.023514986038208,
+      "gradient_norm": 8.398609161376953,
+      "step": 26,
+      "tasks": 2.3599162697792053,
+      "weighted_loss": 3.6917156279087067
+    },
+    {
+      "general": 3.7548760175704956,
+      "gradient_norm": 11.18503189086914,
+      "step": 27,
+      "tasks": 2.7944990396499634,
+      "weighted_loss": 3.2746875286102295
+    },
+    {
+      "general": 4.7886723279953,
+      "gradient_norm": 9.974851608276367,
+      "step": 28,
+      "tasks": 2.316059708595276,
+      "weighted_loss": 3.552366018295288
+    },
+    {
+      "general": 4.537188172340393,
+      "gradient_norm": 13.128952980041504,
+      "step": 29,
+      "tasks": 1.7617394924163818,
+      "weighted_loss": 3.1494638323783875
+    },
+    {
+      "general": 4.958734750747681,
+      "gradient_norm": 10.48116397857666,
+      "step": 30,
+      "tasks": 3.721266269683838,
+      "weighted_loss": 4.340000510215759
+    },
+    {
+      "general": 4.147514641284943,
+      "gradient_norm": 9.23725700378418,
+      "step": 31,
+      "tasks": 1.7921066284179688,
+      "weighted_loss": 2.9698106348514557
+    },
+    {
+      "general": 4.881963729858398,
+      "gradient_norm": 12.097739219665527,
+      "step": 32,
+      "tasks": 2.9067232608795166,
+      "weighted_loss": 3.8943434953689575
+    },
+    {
+      "general": 3.7354382276535034,
+      "gradient_norm": 20.921558380126953,
+      "step": 33,
+      "tasks": 3.189715027809143,
+      "weighted_loss": 3.4625766277313232
+    },
+    {
+      "general": 4.062326669692993,
+      "gradient_norm": 7.566417694091797,
+      "step": 34,
+      "tasks": 1.4403257369995117,
+      "weighted_loss": 2.7513262033462524
+    },
+    {
+      "general": 3.50315260887146,
+      "gradient_norm": 14.585134506225586,
+      "step": 35,
+      "tasks": 3.355175018310547,
+      "weighted_loss": 3.4291638135910034
+    },
+    {
+      "general": 3.8848190307617188,
+      "gradient_norm": 7.507574081420898,
+      "step": 36,
+      "tasks": 1.6140574216842651,
+      "weighted_loss": 2.749438226222992
+    },
+    {
+      "general": 3.480612874031067,
+      "gradient_norm": 12.913463592529297,
+      "step": 37,
+      "tasks": 2.8076807260513306,
+      "weighted_loss": 3.1441468000411987
+    },
+    {
+      "general": 4.1014968156814575,
+      "gradient_norm": 10.583124160766602,
+      "step": 38,
+      "tasks": 1.951854169368744,
+      "weighted_loss": 3.0266754925251007
+    },
+    {
+      "general": 3.9682475328445435,
+      "gradient_norm": 9.11754035949707,
+      "step": 39,
+      "tasks": 1.5028825402259827,
+      "weighted_loss": 2.735565036535263
+    },
+    {
+      "general": 3.9824074506759644,
+      "gradient_norm": 11.57571792602539,
+      "step": 40,
+      "tasks": 3.0330097675323486,
+      "weighted_loss": 3.5077086091041565
+    },
+    {
+      "general": 3.9962257146835327,
+      "gradient_norm": 7.868424415588379,
+      "step": 41,
+      "tasks": 1.7201857566833496,
+      "weighted_loss": 2.858205735683441
+    },
+    {
+      "general": 4.3960065841674805,
+      "gradient_norm": 12.816946029663086,
+      "step": 42,
+      "tasks": 2.800936460494995,
+      "weighted_loss": 3.598471522331238
+    },
+    {
+      "general": 4.063647985458374,
+      "gradient_norm": 15.604959487915039,
+      "step": 43,
+      "tasks": 2.16573703289032,
+      "weighted_loss": 3.114692509174347
+    },
+    {
+      "general": 4.215203642845154,
+      "gradient_norm": 7.4445624351501465,
+      "step": 44,
+      "tasks": 1.3640992045402527,
+      "weighted_loss": 2.7896514236927032
+    },
+    {
+      "general": 3.2980997562408447,
+      "gradient_norm": 9.341678619384766,
+      "step": 45,
+      "tasks": 2.6405863761901855,
+      "weighted_loss": 2.969343066215515
+    },
+    {
+      "general": 3.7852128744125366,
+      "gradient_norm": 8.720954895019531,
+      "step": 46,
+      "tasks": 1.6635866165161133,
+      "weighted_loss": 2.724399745464325
+    },
+    {
+      "general": 4.332532286643982,
+      "gradient_norm": 15.291960716247559,
+      "step": 47,
+      "tasks": 3.4267702102661133,
+      "weighted_loss": 3.8796512484550476
+    },
+    {
+      "general": 4.022476673126221,
+      "gradient_norm": 7.96485710144043,
+      "step": 48,
+      "tasks": 2.337103009223938,
+      "weighted_loss": 3.1797898411750793
+    },
+    {
+      "general": 4.147899508476257,
+      "gradient_norm": 8.527881622314453,
+      "step": 49,
+      "tasks": 1.3402234315872192,
+      "weighted_loss": 2.7440614700317383
+    },
+    {
+      "general": 3.1860228776931763,
+      "gradient_norm": 11.021784782409668,
+      "step": 50,
+      "tasks": 3.118492603302002,
+      "weighted_loss": 3.152257740497589
+    },
+    {
+      "general": 3.3640416860580444,
+      "gradient_norm": 7.51182222366333,
+      "step": 51,
+      "tasks": 1.8245838284492493,
+      "weighted_loss": 2.594312757253647
+    },
+    {
+      "general": 3.856350064277649,
+      "gradient_norm": 10.261723518371582,
+      "step": 52,
+      "tasks": 2.5362180173397064,
+      "weighted_loss": 3.1962840408086777
+    },
+    {
+      "general": 3.8415333032608032,
+      "gradient_norm": 7.743571758270264,
+      "step": 53,
+      "tasks": 1.9910354614257812,
+      "weighted_loss": 2.9162843823432922
+    },
+    {
+      "general": 3.7106510400772095,
+      "gradient_norm": 6.7297682762146,
+      "step": 54,
+      "tasks": 1.0060884654521942,
+      "weighted_loss": 2.358369752764702
+    },
+    {
+      "general": 3.4904705286026,
+      "gradient_norm": 8.843798637390137,
+      "step": 55,
+      "tasks": 2.9301767349243164,
+      "weighted_loss": 3.2103236317634583
+    },
+    {
+      "general": 4.121083617210388,
+      "gradient_norm": 7.448307514190674,
+      "step": 56,
+      "tasks": 1.6775391101837158,
+      "weighted_loss": 2.899311363697052
+    },
+    {
+      "general": 4.116233229637146,
+      "gradient_norm": 12.06534481048584,
+      "step": 57,
+      "tasks": 2.2514133155345917,
+      "weighted_loss": 3.183823272585869
+    },
+    {
+      "general": 3.6126633882522583,
+      "gradient_norm": 11.036638259887695,
+      "step": 58,
+      "tasks": 2.155853748321533,
+      "weighted_loss": 2.8842585682868958
+    },
+    {
+      "general": 4.205441117286682,
+      "gradient_norm": 21.451698303222656,
+      "step": 59,
+      "tasks": 1.8061789870262146,
+      "weighted_loss": 3.0058100521564484
+    },
+    {
+      "general": 3.424029529094696,
+      "gradient_norm": 10.496611595153809,
+      "step": 60,
+      "tasks": 2.518816888332367,
+      "weighted_loss": 2.9714232087135315
+    },
+    {
+      "general": 3.3420238494873047,
+      "gradient_norm": 6.516770839691162,
+      "step": 61,
+      "tasks": 1.3553237915039062,
+      "weighted_loss": 2.3486738204956055
+    },
+    {
+      "general": 3.465403437614441,
+      "gradient_norm": 12.79189395904541,
+      "step": 62,
+      "tasks": 2.3616221249103546,
+      "weighted_loss": 2.9135127812623978
+    },
+    {
+      "general": 3.4963908195495605,
+      "gradient_norm": 7.251467704772949,
+      "step": 63,
+      "tasks": 1.9353629350662231,
+      "weighted_loss": 2.715876877307892
+    },
+    {
+      "general": 3.817225217819214,
+      "gradient_norm": 6.522303581237793,
+      "step": 64,
+      "tasks": 1.0964938700199127,
+      "weighted_loss": 2.4568595439195633
+    },
+    {
+      "general": 2.78518807888031,
+      "gradient_norm": 11.343347549438477,
+      "step": 65,
+      "tasks": 2.682513475418091,
+      "weighted_loss": 2.7338507771492004
+    },
+    {
+      "general": 3.742217183113098,
+      "gradient_norm": 7.612691879272461,
+      "step": 66,
+      "tasks": 1.7434955835342407,
+      "weighted_loss": 2.7428563833236694
+    },
+    {
+      "general": 3.4500573873519897,
+      "gradient_norm": 12.760330200195312,
+      "step": 67,
+      "tasks": 2.1033104360103607,
+      "weighted_loss": 2.7766839116811752
+    },
+    {
+      "general": 3.687027096748352,
+      "gradient_norm": 9.646080017089844,
+      "step": 68,
+      "tasks": 1.9292243719100952,
+      "weighted_loss": 2.8081257343292236
+    },
+    {
+      "general": 3.7740607261657715,
+      "gradient_norm": 9.748034477233887,
+      "step": 69,
+      "tasks": 1.4619024395942688,
+      "weighted_loss": 2.61798158288002
+    },
+    {
+      "general": 2.6101027727127075,
+      "gradient_norm": 20.758447647094727,
+      "step": 70,
+      "tasks": 2.503102421760559,
+      "weighted_loss": 2.5566025972366333
+    },
+    {
+      "general": 3.575087070465088,
+      "gradient_norm": 7.652059078216553,
+      "step": 71,
+      "tasks": 1.459153950214386,
+      "weighted_loss": 2.517120510339737
+    },
+    {
+      "general": 3.6947070360183716,
+      "gradient_norm": 10.885711669921875,
+      "step": 72,
+      "tasks": 1.818286418914795,
+      "weighted_loss": 2.7564967274665833
+    },
+    {
+      "general": 3.159182071685791,
+      "gradient_norm": 15.448203086853027,
+      "step": 73,
+      "tasks": 1.821463704109192,
+      "weighted_loss": 2.4903228878974915
+    },
+    {
+      "general": 3.1559091210365295,
+      "gradient_norm": 11.281207084655762,
+      "step": 74,
+      "tasks": 1.295245885848999,
+      "weighted_loss": 2.2255775034427643
+    },
+    {
+      "general": 3.808450222015381,
+      "gradient_norm": 14.602254867553711,
+      "step": 75,
+      "tasks": 2.8617618083953857,
+      "weighted_loss": 3.3351060152053833
+    },
+    {
+      "general": 3.2842804193496704,
+      "gradient_norm": 15.26705265045166,
+      "step": 76,
+      "tasks": 1.435218334197998,
+      "weighted_loss": 2.3597493767738342
+    },
+    {
+      "general": 2.9572784304618835,
+      "gradient_norm": 12.099949836730957,
+      "step": 77,
+      "tasks": 1.7372960150241852,
+      "weighted_loss": 2.3472872227430344
+    },
+    {
+      "general": 3.4384310245513916,
+      "gradient_norm": 6.5058674812316895,
+      "step": 78,
+      "tasks": 1.6758770942687988,
+      "weighted_loss": 2.557154059410095
+    },
+    {
+      "general": 3.888639450073242,
+      "gradient_norm": 7.077457427978516,
+      "step": 79,
+      "tasks": 0.7628417611122131,
+      "weighted_loss": 2.3257406055927277
+    },
+    {
+      "general": 3.5921003818511963,
+      "gradient_norm": 12.660497665405273,
+      "step": 80,
+      "tasks": 2.8141376972198486,
+      "weighted_loss": 3.2031190395355225
+    },
+    {
+      "general": 3.0642489194869995,
+      "gradient_norm": 15.765536308288574,
+      "step": 81,
+      "tasks": 1.9130300283432007,
+      "weighted_loss": 2.4886394739151
+    },
+    {
+      "general": 2.7437426447868347,
+      "gradient_norm": 11.084794998168945,
+      "step": 82,
+      "tasks": 2.2946582436561584,
+      "weighted_loss": 2.5192004442214966
+    },
+    {
+      "general": 2.3073596358299255,
+      "gradient_norm": 10.908679008483887,
+      "step": 83,
+      "tasks": 1.7992843985557556,
+      "weighted_loss": 2.0533220171928406
+    },
+    {
+      "general": 2.9630355834960938,
+      "gradient_norm": 11.296862602233887,
+      "step": 84,
+      "tasks": 1.173883467912674,
+      "weighted_loss": 2.068459525704384
+    },
+    {
+      "general": 3.3717647790908813,
+      "gradient_norm": 7.5804972648620605,
+      "step": 85,
+      "tasks": 2.652342915534973,
+      "weighted_loss": 3.0120538473129272
+    },
+    {
+      "general": 3.4191462993621826,
+      "gradient_norm": 8.846689224243164,
+      "step": 86,
+      "tasks": 1.5167312622070312,
+      "weighted_loss": 2.467938780784607
+    },
+    {
+      "general": 3.612402558326721,
+      "gradient_norm": 7.786664962768555,
+      "step": 87,
+      "tasks": 2.063784569501877,
+      "weighted_loss": 2.838093563914299
+    },
+    {
+      "general": 3.654219388961792,
+      "gradient_norm": 37.405269622802734,
+      "step": 88,
+      "tasks": 2.735234260559082,
+      "weighted_loss": 3.194726824760437
+    },
+    {
+      "general": 3.4084384441375732,
+      "gradient_norm": 5.651342391967773,
+      "step": 89,
+      "tasks": 0.9130223393440247,
+      "weighted_loss": 2.160730391740799
+    },
+    {
+      "general": 2.811139941215515,
+      "gradient_norm": 8.209338188171387,
+      "step": 90,
+      "tasks": 2.57058322429657,
+      "weighted_loss": 2.6908615827560425
+    },
+    {
+      "general": 3.15636670589447,
+      "gradient_norm": 7.286612510681152,
+      "step": 91,
+      "tasks": 1.5514211654663086,
+      "weighted_loss": 2.3538939356803894
+    },
+    {
+      "general": 3.30199134349823,
+      "gradient_norm": 21.77877426147461,
+      "step": 92,
+      "tasks": 3.141750931739807,
+      "weighted_loss": 3.2218711376190186
+    },
+    {
+      "general": 3.005381941795349,
+      "gradient_norm": 7.215336322784424,
+      "step": 93,
+      "tasks": 1.6952343583106995,
+      "weighted_loss": 2.3503081500530243
+    },
+    {
+      "general": 3.4213335514068604,
+      "gradient_norm": 8.359321594238281,
+      "step": 94,
+      "tasks": 1.1501529812812805,
+      "weighted_loss": 2.2857432663440704
+    },
+    {
+      "general": 3.4744380712509155,
+      "gradient_norm": 10.137584686279297,
+      "step": 95,
+      "tasks": 3.287853956222534,
+      "weighted_loss": 3.381146013736725
+    },
+    {
+      "general": 3.453752636909485,
+      "gradient_norm": 12.72590160369873,
+      "step": 96,
+      "tasks": 1.6140003204345703,
+      "weighted_loss": 2.5338764786720276
+    },
+    {
+      "general": 2.9336538314819336,
+      "gradient_norm": 8.97449779510498,
+      "step": 97,
+      "tasks": 2.008883535861969,
+      "weighted_loss": 2.4712686836719513
+    },
+    {
+      "general": 2.4440149068832397,
+      "gradient_norm": 6.456239700317383,
+      "step": 98,
+      "tasks": 1.6039087772369385,
+      "weighted_loss": 2.023961842060089
+    },
+    {
+      "general": 3.397200345993042,
+      "gradient_norm": 6.726032257080078,
+      "step": 99,
+      "tasks": 1.0310156643390656,
+      "weighted_loss": 2.2141080051660538
+    },
+    {
+      "general": 2.649841785430908,
+      "gradient_norm": 14.652554512023926,
+      "step": 100,
+      "tasks": 2.5881102085113525,
+      "weighted_loss": 2.6189759969711304
+    },
+    {
+      "general": 2.4465655088424683,
+      "gradient_norm": 6.704534530639648,
+      "step": 101,
+      "tasks": 1.4482996463775635,
+      "weighted_loss": 1.9474325776100159
+    },
+    {
+      "general": 3.4431666135787964,
+      "gradient_norm": 7.229343891143799,
+      "step": 102,
+      "tasks": 2.139093041419983,
+      "weighted_loss": 2.7911298274993896
+    },
+    {
+      "general": 3.2259042263031006,
+      "gradient_norm": 15.079087257385254,
+      "step": 103,
+      "tasks": 2.1295392513275146,
+      "weighted_loss": 2.6777217388153076
+    },
+    {
+      "general": 2.921121597290039,
+      "gradient_norm": 6.219761371612549,
+      "step": 104,
+      "tasks": 0.9516842365264893,
+      "weighted_loss": 1.9364029169082642
+    },
+    {
+      "general": 3.1228474378585815,
+      "gradient_norm": 18.447099685668945,
+      "step": 105,
+      "tasks": 3.1209585666656494,
+      "weighted_loss": 3.1219030022621155
+    },
+    {
+      "general": 2.4538031816482544,
+      "gradient_norm": 6.588706970214844,
+      "step": 106,
+      "tasks": 1.1838471293449402,
+      "weighted_loss": 1.8188251554965973
+    },
+    {
+      "general": 2.6274102926254272,
+      "gradient_norm": 8.448969841003418,
+      "step": 107,
+      "tasks": 1.822366863489151,
+      "weighted_loss": 2.224888578057289
+    },
+    {
+      "general": 3.3838635087013245,
+      "gradient_norm": 7.337215900421143,
+      "step": 108,
+      "tasks": 1.7386010885238647,
+      "weighted_loss": 2.5612322986125946
+    },
+    {
+      "general": 2.6918187141418457,
+      "gradient_norm": 7.411320686340332,
+      "step": 109,
+      "tasks": 1.1835669875144958,
+      "weighted_loss": 1.9376928508281708
+    },
+    {
+      "general": 3.063702344894409,
+      "gradient_norm": 8.435550689697266,
+      "step": 110,
+      "tasks": 2.6919294595718384,
+      "weighted_loss": 2.877815902233124
+    },
+    {
+      "general": 3.0952924489974976,
+      "gradient_norm": 7.406274795532227,
+      "step": 111,
+      "tasks": 1.4077897667884827,
+      "weighted_loss": 2.25154110789299
+    },
+    {
+      "general": 2.661257743835449,
+      "gradient_norm": 18.62791633605957,
+      "step": 112,
+      "tasks": 3.0070548057556152,
+      "weighted_loss": 2.8341562747955322
+    },
+    {
+      "general": 2.6396430134773254,
+      "gradient_norm": 22.242263793945312,
+      "step": 113,
+      "tasks": 2.662745952606201,
+      "weighted_loss": 2.6511944830417633
+    },
+    {
+      "general": 2.519499719142914,
+      "gradient_norm": 15.471373558044434,
+      "step": 114,
+      "tasks": 2.5629621744155884,
+      "weighted_loss": 2.541230946779251
+    },
+    {
+      "general": 3.1317596435546875,
+      "gradient_norm": 10.077800750732422,
+      "step": 115,
+      "tasks": 2.131180167198181,
+      "weighted_loss": 2.6314699053764343
+    },
+    {
+      "general": 2.3052875995635986,
+      "gradient_norm": 7.805096626281738,
+      "step": 116,
+      "tasks": 1.3936929106712341,
+      "weighted_loss": 1.8494902551174164
+    },
+    {
+      "general": 1.790527105331421,
+      "gradient_norm": 11.457072257995605,
+      "step": 117,
+      "tasks": 1.8089169561862946,
+      "weighted_loss": 1.7997220307588577
+    },
+    {
+      "general": 2.5896196365356445,
+      "gradient_norm": 7.678091526031494,
+      "step": 118,
+      "tasks": 1.6178208589553833,
+      "weighted_loss": 2.103720247745514
+    },
+    {
+      "general": 2.4589014649391174,
+      "gradient_norm": 8.491835594177246,
+      "step": 119,
+      "tasks": 0.8928330540657043,
+      "weighted_loss": 1.6758672595024109
+    },
+    {
+      "general": 2.4622955918312073,
+      "gradient_norm": 31.75952911376953,
+      "step": 120,
+      "tasks": 2.9154083728790283,
+      "weighted_loss": 2.688851982355118
+    },
+    {
+      "general": 2.2736421823501587,
+      "gradient_norm": 9.05164909362793,
+      "step": 121,
+      "tasks": 1.515839397907257,
+      "weighted_loss": 1.8947407901287079
+    },
+    {
+      "general": 2.5687790513038635,
+      "gradient_norm": 12.211628913879395,
+      "step": 122,
+      "tasks": 2.3835389614105225,
+      "weighted_loss": 2.476159006357193
+    },
+    {
+      "general": 2.5310128331184387,
+      "gradient_norm": 7.7337822914123535,
+      "step": 123,
+      "tasks": 1.798934519290924,
+      "weighted_loss": 2.1649736762046814
+    },
+    {
+      "general": 3.025200366973877,
+      "gradient_norm": 6.890570163726807,
+      "step": 124,
+      "tasks": 1.188298225402832,
+      "weighted_loss": 2.1067492961883545
+    },
+    {
+      "general": 1.937377154827118,
+      "gradient_norm": 7.211664199829102,
+      "step": 125,
+      "tasks": 2.5768555402755737,
+      "weighted_loss": 2.257116347551346
+    },
+    {
+      "general": 2.120672881603241,
+      "gradient_norm": 7.0056471824646,
+      "step": 126,
+      "tasks": 1.4423927068710327,
+      "weighted_loss": 1.7815327942371368
+    },
+    {
+      "general": 2.5897387266159058,
+      "gradient_norm": 9.3836030960083,
+      "step": 127,
+      "tasks": 2.0053460001945496,
+      "weighted_loss": 2.2975423634052277
+    },
+    {
+      "general": 2.807812452316284,
+      "gradient_norm": 6.561395645141602,
+      "step": 128,
+      "tasks": 1.7839199304580688,
+      "weighted_loss": 2.2958661913871765
+    },
+    {
+      "general": 3.0472365617752075,
+      "gradient_norm": 8.498090744018555,
+      "step": 129,
+      "tasks": 1.044327735900879,
+      "weighted_loss": 2.045782148838043
+    },
+    {
+      "general": 2.3141961097717285,
+      "gradient_norm": 8.116472244262695,
+      "step": 130,
+      "tasks": 2.350066304206848,
+      "weighted_loss": 2.3321312069892883
+    },
+    {
+      "general": 2.883526921272278,
+      "gradient_norm": 7.540277004241943,
+      "step": 131,
+      "tasks": 1.6489299535751343,
+      "weighted_loss": 2.266228437423706
+    },
+    {
+      "general": 2.38955020904541,
+      "gradient_norm": 11.031817436218262,
+      "step": 132,
+      "tasks": 2.3475392758846283,
+      "weighted_loss": 2.3685447424650192
+    },
+    {
+      "general": 3.231917977333069,
+      "gradient_norm": 7.1320390701293945,
+      "step": 133,
+      "tasks": 1.693942666053772,
+      "weighted_loss": 2.4629303216934204
+    },
+    {
+      "general": 2.934036374092102,
+      "gradient_norm": 20.07438087463379,
+      "step": 134,
+      "tasks": 1.4300186038017273,
+      "weighted_loss": 2.1820274889469147
+    },
+    {
+      "general": 2.025119185447693,
+      "gradient_norm": 13.4632568359375,
+      "step": 135,
+      "tasks": 2.8354010581970215,
+      "weighted_loss": 2.430260121822357
+    },
+    {
+      "general": 3.2666383385658264,
+      "gradient_norm": 7.643298149108887,
+      "step": 136,
+      "tasks": 1.236879825592041,
+      "weighted_loss": 2.2517590820789337
+    },
+    {
+      "general": 2.63421767950058,
+      "gradient_norm": 12.4232816696167,
+      "step": 137,
+      "tasks": 2.782557487487793,
+      "weighted_loss": 2.7083875834941864
+    },
+    {
+      "general": 2.822990298271179,
+      "gradient_norm": 13.300695419311523,
+      "step": 138,
+      "tasks": 1.7911601066589355,
+      "weighted_loss": 2.3070752024650574
+    },
+    {
+      "general": 2.6403872072696686,
+      "gradient_norm": 5.6677703857421875,
+      "step": 139,
+      "tasks": 0.8104315996170044,
+      "weighted_loss": 1.7254094034433365
+    },
+    {
+      "general": 2.19888174533844,
+      "gradient_norm": 15.562782287597656,
+      "step": 140,
+      "tasks": 2.7001367807388306,
+      "weighted_loss": 2.4495092630386353
+    },
+    {
+      "general": 2.2616782188415527,
+      "gradient_norm": 16.2703800201416,
+      "step": 141,
+      "tasks": 1.9049447774887085,
+      "weighted_loss": 2.0833114981651306
+    },
+    {
+      "general": 2.7876508235931396,
+      "gradient_norm": 7.039222240447998,
+      "step": 142,
+      "tasks": 1.6967862844467163,
+      "weighted_loss": 2.242218554019928
+    },
+    {
+      "general": 2.668553590774536,
+      "gradient_norm": 7.587365627288818,
+      "step": 143,
+      "tasks": 1.6005571484565735,
+      "weighted_loss": 2.134555369615555
+    },
+    {
+      "general": 2.0899214148521423,
+      "gradient_norm": 7.979666233062744,
+      "step": 144,
+      "tasks": 1.146633267402649,
+      "weighted_loss": 1.6182773411273956
+    },
+    {
+      "general": 2.588340938091278,
+      "gradient_norm": 13.0446195602417,
+      "step": 145,
+      "tasks": 2.73471599817276,
+      "weighted_loss": 2.661528468132019
+    },
+    {
+      "general": 2.6108741760253906,
+      "gradient_norm": 6.907003879547119,
+      "step": 146,
+      "tasks": 1.3901957273483276,
+      "weighted_loss": 2.000534951686859
+    },
+    {
+      "general": 2.5774766206741333,
+      "gradient_norm": 6.905416488647461,
+      "step": 147,
+      "tasks": 1.6235097646713257,
+      "weighted_loss": 2.1004931926727295
+    },
+    {
+      "general": 2.6138267517089844,
+      "gradient_norm": 6.778417110443115,
+      "step": 148,
+      "tasks": 1.6786324977874756,
+      "weighted_loss": 2.14622962474823
+    },
+    {
+      "general": 1.999805212020874,
+      "gradient_norm": 6.0136919021606445,
+      "step": 149,
+      "tasks": 0.8495672047138214,
+      "weighted_loss": 1.4246862083673477
+    },
+    {
+      "general": 2.357977867126465,
+      "gradient_norm": 13.277400016784668,
+      "step": 150,
+      "tasks": 2.3273972272872925,
+      "weighted_loss": 2.3426875472068787
+    },
+    {
+      "general": 3.1928290724754333,
+      "gradient_norm": 7.732680797576904,
+      "step": 151,
+      "tasks": 1.4370306134223938,
+      "weighted_loss": 2.3149298429489136
+    },
+    {
+      "general": 2.181716024875641,
+      "gradient_norm": 9.738632202148438,
+      "step": 152,
+      "tasks": 1.8144124746322632,
+      "weighted_loss": 1.998064249753952
+    },
+    {
+      "general": 1.9861907958984375,
+      "gradient_norm": 14.953825950622559,
+      "step": 153,
+      "tasks": 1.8899648785591125,
+      "weighted_loss": 1.938077837228775
+    },
+    {
+      "general": 2.5696494579315186,
+      "gradient_norm": 7.836860179901123,
+      "step": 154,
+      "tasks": 0.8933559060096741,
+      "weighted_loss": 1.7315026819705963
+    },
+    {
+      "general": 2.1657386422157288,
+      "gradient_norm": 10.639365196228027,
+      "step": 155,
+      "tasks": 2.107429265975952,
+      "weighted_loss": 2.1365839540958405
+    },
+    {
+      "general": 1.7180071473121643,
+      "gradient_norm": 7.0297932624816895,
+      "step": 156,
+      "tasks": 1.3041246235370636,
+      "weighted_loss": 1.511065885424614
+    },
+    {
+      "general": 2.3670600056648254,
+      "gradient_norm": 10.727862358093262,
+      "step": 157,
+      "tasks": 2.021767735481262,
+      "weighted_loss": 2.194413870573044
+    },
+    {
+      "general": 2.046121835708618,
+      "gradient_norm": 8.131348609924316,
+      "step": 158,
+      "tasks": 1.6245553493499756,
+      "weighted_loss": 1.8353385925292969
+    },
+    {
+      "general": 2.7378652691841125,
+      "gradient_norm": 10.533454895019531,
+      "step": 159,
+      "tasks": 1.1344393491744995,
+      "weighted_loss": 1.936152309179306
+    },
+    {
+      "general": 2.487713634967804,
+      "gradient_norm": 7.283326625823975,
+      "step": 160,
+      "tasks": 2.025888979434967,
+      "weighted_loss": 2.2568013072013855
+    },
+    {
+      "general": 3.040088176727295,
+      "gradient_norm": 6.897440433502197,
+      "step": 161,
+      "tasks": 1.2440341711044312,
+      "weighted_loss": 2.142061173915863
+    },
+    {
+      "general": 1.6588162779808044,
+      "gradient_norm": 8.213006973266602,
+      "step": 162,
+      "tasks": 1.7932914197444916,
+      "weighted_loss": 1.726053848862648
+    },
+    {
+      "general": 2.3859254121780396,
+      "gradient_norm": 7.1329874992370605,
+      "step": 163,
+      "tasks": 1.4939138889312744,
+      "weighted_loss": 1.939919650554657
+    },
+    {
+      "general": 1.9161754846572876,
+      "gradient_norm": 8.377034187316895,
+      "step": 164,
+      "tasks": 1.6345907151699066,
+      "weighted_loss": 1.775383099913597
+    },
+    {
+      "general": 1.5793579816818237,
+      "gradient_norm": 9.846216201782227,
+      "step": 165,
+      "tasks": 2.2437387704849243,
+      "weighted_loss": 1.911548376083374
+    },
+    {
+      "general": 2.0684377551078796,
+      "gradient_norm": 6.178047180175781,
+      "step": 166,
+      "tasks": 1.1902778148651123,
+      "weighted_loss": 1.629357784986496
+    },
+    {
+      "general": 1.5372042655944824,
+      "gradient_norm": 15.428372383117676,
+      "step": 167,
+      "tasks": 1.6910264194011688,
+      "weighted_loss": 1.6141153424978256
+    },
+    {
+      "general": 2.3190377950668335,
+      "gradient_norm": 8.610657691955566,
+      "step": 168,
+      "tasks": 2.1316471099853516,
+      "weighted_loss": 2.2253424525260925
+    },
+    {
+      "general": 2.654562830924988,
+      "gradient_norm": 6.4347429275512695,
+      "step": 169,
+      "tasks": 0.8490881323814392,
+      "weighted_loss": 1.7518254816532135
+    },
+    {
+      "general": 2.3517150282859802,
+      "gradient_norm": 8.971969604492188,
+      "step": 170,
+      "tasks": 2.023164987564087,
+      "weighted_loss": 2.1874400079250336
+    },
+    {
+      "general": 2.0185652375221252,
+      "gradient_norm": 7.359739303588867,
+      "step": 171,
+      "tasks": 1.2868390083312988,
+      "weighted_loss": 1.652702122926712
+    },
+    {
+      "general": 2.0959630608558655,
+      "gradient_norm": 6.992233753204346,
+      "step": 172,
+      "tasks": 1.4423590898513794,
+      "weighted_loss": 1.7691610753536224
+    },
+    {
+      "general": 2.2687296867370605,
+      "gradient_norm": 7.427595615386963,
+      "step": 173,
+      "tasks": 1.8021567463874817,
+      "weighted_loss": 2.035443216562271
+    },
+    {
+      "general": 2.398539423942566,
+      "gradient_norm": 6.222202777862549,
+      "step": 174,
+      "tasks": 0.7574527859687805,
+      "weighted_loss": 1.5779961049556732
+    },
+    {
+      "general": 2.051950454711914,
+      "gradient_norm": 8.449919700622559,
+      "step": 175,
+      "tasks": 1.863124966621399,
+      "weighted_loss": 1.9575377106666565
+    },
+    {
+      "general": 1.709909439086914,
+      "gradient_norm": 7.409256935119629,
+      "step": 176,
+      "tasks": 1.5262477397918701,
+      "weighted_loss": 1.618078589439392
+    },
+    {
+      "general": 2.334892153739929,
+      "gradient_norm": 12.351235389709473,
+      "step": 177,
+      "tasks": 1.9747459292411804,
+      "weighted_loss": 2.154819041490555
+    },
+    {
+      "general": 1.9565148949623108,
+      "gradient_norm": 7.814009189605713,
+      "step": 178,
+      "tasks": 1.8887176513671875,
+      "weighted_loss": 1.9226162731647491
+    },
+    {
+      "general": 2.0097271502017975,
+      "gradient_norm": 7.909826278686523,
+      "step": 179,
+      "tasks": 1.018739491701126,
+      "weighted_loss": 1.5142333209514618
+    },
+    {
+      "general": 1.8714432120323181,
+      "gradient_norm": 17.777414321899414,
+      "step": 180,
+      "tasks": 2.005186676979065,
+      "weighted_loss": 1.9383149445056915
+    },
+    {
+      "general": 1.4857993125915527,
+      "gradient_norm": 6.753122329711914,
+      "step": 181,
+      "tasks": 1.3906484544277191,
+      "weighted_loss": 1.438223883509636
+    },
+    {
+      "general": 1.9819950461387634,
+      "gradient_norm": 7.992688179016113,
+      "step": 182,
+      "tasks": 1.3997082710266113,
+      "weighted_loss": 1.6908516585826874
+    },
+    {
+      "general": 1.8392580151557922,
+      "gradient_norm": 5.932326316833496,
+      "step": 183,
+      "tasks": 1.4399744868278503,
+      "weighted_loss": 1.6396162509918213
+    },
+    {
+      "general": 2.810823917388916,
+      "gradient_norm": 5.134917736053467,
+      "step": 184,
+      "tasks": 0.6333284229040146,
+      "weighted_loss": 1.7220761701464653
+    },
+    {
+      "general": 1.841077297925949,
+      "gradient_norm": 8.49750804901123,
+      "step": 185,
+      "tasks": 2.0472991466522217,
+      "weighted_loss": 1.9441882222890854
+    },
+    {
+      "general": 2.0317223072052,
+      "gradient_norm": 7.296173572540283,
+      "step": 186,
+      "tasks": 1.6759464740753174,
+      "weighted_loss": 1.8538343906402588
+    },
+    {
+      "general": 1.6478333473205566,
+      "gradient_norm": 6.770572662353516,
+      "step": 187,
+      "tasks": 1.4554321467876434,
+      "weighted_loss": 1.5516327470541
+    },
+    {
+      "general": 1.6617614030838013,
+      "gradient_norm": 5.78214168548584,
+      "step": 188,
+      "tasks": 1.463313341140747,
+      "weighted_loss": 1.5625373721122742
+    },
+    {
+      "general": 1.2672057747840881,
+      "gradient_norm": 7.135683536529541,
+      "step": 189,
+      "tasks": 0.8406476974487305,
+      "weighted_loss": 1.0539267361164093
+    },
+    {
+      "general": 1.8238947987556458,
+      "gradient_norm": 8.674875259399414,
+      "step": 190,
+      "tasks": 1.940009593963623,
+      "weighted_loss": 1.8819521963596344
+    },
+    {
+      "general": 1.8372290134429932,
+      "gradient_norm": 7.2067131996154785,
+      "step": 191,
+      "tasks": 1.3323649764060974,
+      "weighted_loss": 1.5847969949245453
+    },
+    {
+      "general": 1.988560676574707,
+      "gradient_norm": 9.92800521850586,
+      "step": 192,
+      "tasks": 1.6215943545103073,
+      "weighted_loss": 1.8050775155425072
+    },
+    {
+      "general": 2.8563328981399536,
+      "gradient_norm": 8.889747619628906,
+      "step": 193,
+      "tasks": 1.7116689085960388,
+      "weighted_loss": 2.284000903367996
+    },
+    {
+      "general": 1.8652172684669495,
+      "gradient_norm": 7.320313453674316,
+      "step": 194,
+      "tasks": 0.566697284579277,
+      "weighted_loss": 1.2159572765231133
+    },
+    {
+      "general": 1.3062406480312347,
+      "gradient_norm": 12.957710266113281,
+      "step": 195,
+      "tasks": 2.151755452156067,
+      "weighted_loss": 1.7289980500936508
+    },
+    {
+      "general": 2.2832415103912354,
+      "gradient_norm": 6.595148086547852,
+      "step": 196,
+      "tasks": 1.5327277183532715,
+      "weighted_loss": 1.9079846143722534
+    },
+    {
+      "general": 1.861992061138153,
+      "gradient_norm": 6.707760810852051,
+      "step": 197,
+      "tasks": 1.7139919102191925,
+      "weighted_loss": 1.7879919856786728
+    },
+    {
+      "general": 1.4829104244709015,
+      "gradient_norm": 8.90423583984375,
+      "step": 198,
+      "tasks": 1.6249642968177795,
+      "weighted_loss": 1.5539373606443405
+    },
+    {
+      "general": 1.8236911296844482,
+      "gradient_norm": 6.05069637298584,
+      "step": 199,
+      "tasks": 0.649162083864212,
+      "weighted_loss": 1.2364266067743301
+    },
+    {
+      "general": 1.9933022260665894,
+      "gradient_norm": 7.3240437507629395,
+      "step": 200,
+      "tasks": 1.7302521467208862,
+      "weighted_loss": 1.8617771863937378
+    },
+    {
+      "general": 2.6640957593917847,
+      "gradient_norm": 11.312487602233887,
+      "step": 201,
+      "tasks": 1.099611908197403,
+      "weighted_loss": 1.8818538337945938
+    },
+    {
+      "general": 1.6909742951393127,
+      "gradient_norm": 9.626805305480957,
+      "step": 202,
+      "tasks": 1.6163432002067566,
+      "weighted_loss": 1.6536587476730347
+    },
+    {
+      "general": 1.8301935195922852,
+      "gradient_norm": 6.064548015594482,
+      "step": 203,
+      "tasks": 1.6653258800506592,
+      "weighted_loss": 1.7477596998214722
+    },
+    {
+      "general": 1.6452674269676208,
+      "gradient_norm": 8.957120895385742,
+      "step": 204,
+      "tasks": 1.4838963747024536,
+      "weighted_loss": 1.5645819008350372
+    },
+    {
+      "general": 1.9122639894485474,
+      "gradient_norm": 7.50628662109375,
+      "step": 205,
+      "tasks": 2.1973024010658264,
+      "weighted_loss": 2.054783195257187
+    },
+    {
+      "general": 1.4996527135372162,
+      "gradient_norm": 8.395992279052734,
+      "step": 206,
+      "tasks": 1.4086506366729736,
+      "weighted_loss": 1.454151675105095
+    },
+    {
+      "general": 1.7613880634307861,
+      "gradient_norm": 7.895527362823486,
+      "step": 207,
+      "tasks": 1.3542191833257675,
+      "weighted_loss": 1.5578036233782768
+    },
+    {
+      "general": 2.062691330909729,
+      "gradient_norm": 8.374456405639648,
+      "step": 208,
+      "tasks": 1.869860053062439,
+      "weighted_loss": 1.966275691986084
+    },
+    {
+      "general": 2.2111960649490356,
+      "gradient_norm": 12.8206148147583,
+      "step": 209,
+      "tasks": 0.7827336937189102,
+      "weighted_loss": 1.496964879333973
+    },
+    {
+      "general": 2.0057952404022217,
+      "gradient_norm": 7.088769435882568,
+      "step": 210,
+      "tasks": 2.17274010181427,
+      "weighted_loss": 2.089267671108246
+    },
+    {
+      "general": 1.242344081401825,
+      "gradient_norm": 9.381255149841309,
+      "step": 211,
+      "tasks": 1.5478638410568237,
+      "weighted_loss": 1.3951039612293243
+    },
+    {
+      "general": 1.3435571193695068,
+      "gradient_norm": 5.595259189605713,
+      "step": 212,
+      "tasks": 1.6115509122610092,
+      "weighted_loss": 1.477554015815258
+    },
+    {
+      "general": 1.4688628911972046,
+      "gradient_norm": 7.329554557800293,
+      "step": 213,
+      "tasks": 1.982943832874298,
+      "weighted_loss": 1.7259033620357513
+    },
+    {
+      "general": 2.4769729375839233,
+      "gradient_norm": 5.37769889831543,
+      "step": 214,
+      "tasks": 0.5362367630004883,
+      "weighted_loss": 1.5066048502922058
+    },
+    {
+      "general": 0.9190803468227386,
+      "gradient_norm": 14.446455001831055,
+      "step": 215,
+      "tasks": 1.773742914199829,
+      "weighted_loss": 1.3464116305112839
+    },
+    {
+      "general": 1.9024702310562134,
+      "gradient_norm": 5.219353675842285,
+      "step": 216,
+      "tasks": 1.1944568157196045,
+      "weighted_loss": 1.548463523387909
+    },
+    {
+      "general": 1.3290822207927704,
+      "gradient_norm": 5.885416030883789,
+      "step": 217,
+      "tasks": 1.216672658920288,
+      "weighted_loss": 1.2728774398565292
+    },
+    {
+      "general": 1.4121254086494446,
+      "gradient_norm": 10.253172874450684,
+      "step": 218,
+      "tasks": 1.4811681509017944,
+      "weighted_loss": 1.4466467797756195
+    },
+    {
+      "general": 1.5289957523345947,
+      "gradient_norm": 5.822786331176758,
+      "step": 219,
+      "tasks": 0.8132098019123077,
+      "weighted_loss": 1.1711027771234512
+    },
+    {
+      "general": 1.508789747953415,
+      "gradient_norm": 16.192073822021484,
+      "step": 220,
+      "tasks": 1.9625542163848877,
+      "weighted_loss": 1.7356719821691513
+    },
+    {
+      "general": 1.5528623312711716,
+      "gradient_norm": 5.781821250915527,
+      "step": 221,
+      "tasks": 1.0900688767433167,
+      "weighted_loss": 1.321465604007244
+    },
+    {
+      "general": 1.9440959692001343,
+      "gradient_norm": 9.193719863891602,
+      "step": 222,
+      "tasks": 1.4686714708805084,
+      "weighted_loss": 1.7063837200403214
+    },
+    {
+      "general": 1.9798526167869568,
+      "gradient_norm": 7.058570384979248,
+      "step": 223,
+      "tasks": 1.5348590016365051,
+      "weighted_loss": 1.757355809211731
+    },
+    {
+      "general": 1.7834495902061462,
+      "gradient_norm": 9.330564498901367,
+      "step": 224,
+      "tasks": 1.1516043543815613,
+      "weighted_loss": 1.4675269722938538
+    },
+    {
+      "general": 1.8785112500190735,
+      "gradient_norm": 12.227560043334961,
+      "step": 225,
+      "tasks": 2.2696882486343384,
+      "weighted_loss": 2.074099749326706
+    },
+    {
+      "general": 1.3371632099151611,
+      "gradient_norm": 5.786725997924805,
+      "step": 226,
+      "tasks": 1.2125163972377777,
+      "weighted_loss": 1.2748398035764694
+    },
+    {
+      "general": 1.5139127969741821,
+      "gradient_norm": 11.788328170776367,
+      "step": 227,
+      "tasks": 1.7440584301948547,
+      "weighted_loss": 1.6289856135845184
+    },
+    {
+      "general": 2.736059606075287,
+      "gradient_norm": 7.9219183921813965,
+      "step": 228,
+      "tasks": 1.489400863647461,
+      "weighted_loss": 2.112730234861374
+    },
+    {
+      "general": 0.8261046707630157,
+      "gradient_norm": 4.902993679046631,
+      "step": 229,
+      "tasks": 0.5480359643697739,
+      "weighted_loss": 0.6870703175663948
+    },
+    {
+      "general": 1.4023987650871277,
+      "gradient_norm": 13.940629005432129,
+      "step": 230,
+      "tasks": 1.8202576637268066,
+      "weighted_loss": 1.6113282144069672
+    },
+    {
+      "general": 1.5744134187698364,
+      "gradient_norm": 8.588713645935059,
+      "step": 231,
+      "tasks": 1.1837316751480103,
+      "weighted_loss": 1.3790725469589233
+    },
+    {
+      "general": 1.5198307037353516,
+      "gradient_norm": 9.104923248291016,
+      "step": 232,
+      "tasks": 1.623529314994812,
+      "weighted_loss": 1.5716800093650818
+    },
+    {
+      "general": 1.270026296377182,
+      "gradient_norm": 18.63065528869629,
+      "step": 233,
+      "tasks": 2.066889524459839,
+      "weighted_loss": 1.6684579104185104
+    },
+    {
+      "general": 1.7113513350486755,
+      "gradient_norm": 5.044422626495361,
+      "step": 234,
+      "tasks": 0.6281288266181946,
+      "weighted_loss": 1.169740080833435
+    },
+    {
+      "general": 1.3049436211585999,
+      "gradient_norm": 17.65395164489746,
+      "step": 235,
+      "tasks": 2.1206181049346924,
+      "weighted_loss": 1.7127808630466461
+    },
+    {
+      "general": 1.5993801951408386,
+      "gradient_norm": 24.55647850036621,
+      "step": 236,
+      "tasks": 1.3695289492607117,
+      "weighted_loss": 1.4844545722007751
+    },
+    {
+      "general": 1.4772089719772339,
+      "gradient_norm": 9.556634902954102,
+      "step": 237,
+      "tasks": 1.341259092092514,
+      "weighted_loss": 1.409234032034874
+    },
+    {
+      "general": 1.1791281998157501,
+      "gradient_norm": 14.989072799682617,
+      "step": 238,
+      "tasks": 1.8313751220703125,
+      "weighted_loss": 1.5052516609430313
+    },
+    {
+      "general": 1.5539615750312805,
+      "gradient_norm": 4.88520622253418,
+      "step": 239,
+      "tasks": 0.5775434672832489,
+      "weighted_loss": 1.0657525211572647
+    },
+    {
+      "general": 1.353529155254364,
+      "gradient_norm": 11.650598526000977,
+      "step": 240,
+      "tasks": 1.7722686529159546,
+      "weighted_loss": 1.5628989040851593
+    },
+    {
+      "general": 1.1089838296175003,
+      "gradient_norm": 5.909726619720459,
+      "step": 241,
+      "tasks": 1.1482646465301514,
+      "weighted_loss": 1.1286242380738258
+    },
+    {
+      "general": 1.1809043288230896,
+      "gradient_norm": 7.976650714874268,
+      "step": 242,
+      "tasks": 1.393634706735611,
+      "weighted_loss": 1.2872695177793503
+    },
+    {
+      "general": 1.2804157435894012,
+      "gradient_norm": 17.396257400512695,
+      "step": 243,
+      "tasks": 1.6019886136054993,
+      "weighted_loss": 1.4412021785974503
+    },
+    {
+      "general": 1.808746099472046,
+      "gradient_norm": 13.1942138671875,
+      "step": 244,
+      "tasks": 1.9458338022232056,
+      "weighted_loss": 1.8772899508476257
+    },
+    {
+      "general": 1.4743220806121826,
+      "gradient_norm": 13.892576217651367,
+      "step": 245,
+      "tasks": 2.074392795562744,
+      "weighted_loss": 1.7743574380874634
+    },
+    {
+      "general": 1.3554372787475586,
+      "gradient_norm": 7.883459091186523,
+      "step": 246,
+      "tasks": 1.649666965007782,
+      "weighted_loss": 1.5025521218776703
+    },
+    {
+      "general": 0.988366574048996,
+      "gradient_norm": 15.784324645996094,
+      "step": 247,
+      "tasks": 1.7592984288930893,
+      "weighted_loss": 1.3738325014710426
+    },
+    {
+      "general": 1.4301391243934631,
+      "gradient_norm": 6.821895599365234,
+      "step": 248,
+      "tasks": 1.4522449374198914,
+      "weighted_loss": 1.4411920309066772
+    },
+    {
+      "general": 2.18850314617157,
+      "gradient_norm": 7.259991645812988,
+      "step": 249,
+      "tasks": 0.8707033097743988,
+      "weighted_loss": 1.5296032279729843
+    },
+    {
+      "general": 1.8097795248031616,
+      "gradient_norm": 9.103941917419434,
+      "step": 250,
+      "tasks": 1.718245506286621,
+      "weighted_loss": 1.7640125155448914
+    },
+    {
+      "general": 1.4100123643875122,
+      "gradient_norm": 11.372647285461426,
+      "step": 251,
+      "tasks": 1.45486718416214,
+      "weighted_loss": 1.432439774274826
+    },
+    {
+      "general": 1.328291654586792,
+      "gradient_norm": 14.288883209228516,
+      "step": 252,
+      "tasks": 1.2912035137414932,
+      "weighted_loss": 1.3097475841641426
+    },
+    {
+      "general": 1.1476133167743683,
+      "gradient_norm": 6.901663303375244,
+      "step": 253,
+      "tasks": 1.518766164779663,
+      "weighted_loss": 1.3331897407770157
+    },
+    {
+      "general": 1.7067988514900208,
+      "gradient_norm": 5.700326919555664,
+      "step": 254,
+      "tasks": 0.7090072631835938,
+      "weighted_loss": 1.2079030573368073
+    },
+    {
+      "general": 1.1400311291217804,
+      "gradient_norm": 10.063910484313965,
+      "step": 255,
+      "tasks": 2.053998589515686,
+      "weighted_loss": 1.5970148593187332
+    },
+    {
+      "general": 1.0109911262989044,
+      "gradient_norm": 7.113318920135498,
+      "step": 256,
+      "tasks": 1.2466904520988464,
+      "weighted_loss": 1.1288407891988754
+    },
+    {
+      "general": 1.9628592133522034,
+      "gradient_norm": 6.626208305358887,
+      "step": 257,
+      "tasks": 1.0072212368249893,
+      "weighted_loss": 1.4850402250885963
+    },
+    {
+      "general": 1.4415216445922852,
+      "gradient_norm": 8.482574462890625,
+      "step": 258,
+      "tasks": 1.5847431421279907,
+      "weighted_loss": 1.513132393360138
+    },
+    {
+      "general": 1.1752038300037384,
+      "gradient_norm": 5.565260410308838,
+      "step": 259,
+      "tasks": 0.7283074855804443,
+      "weighted_loss": 0.9517556577920914
+    },
+    {
+      "general": 1.0583264827728271,
+      "gradient_norm": 15.001517295837402,
+      "step": 260,
+      "tasks": 1.8252664804458618,
+      "weighted_loss": 1.4417964816093445
+    },
+    {
+      "general": 1.4006213247776031,
+      "gradient_norm": 9.2784423828125,
+      "step": 261,
+      "tasks": 1.2973179817199707,
+      "weighted_loss": 1.348969653248787
+    },
+    {
+      "general": 1.5774531364440918,
+      "gradient_norm": 8.774420738220215,
+      "step": 262,
+      "tasks": 1.1980091333389282,
+      "weighted_loss": 1.38773113489151
+    },
+    {
+      "general": 0.9882998764514923,
+      "gradient_norm": 7.239962100982666,
+      "step": 263,
+      "tasks": 1.9330061078071594,
+      "weighted_loss": 1.4606529921293259
+    },
+    {
+      "general": 1.1946150362491608,
+      "gradient_norm": 6.211112976074219,
+      "step": 264,
+      "tasks": 0.8314195871353149,
+      "weighted_loss": 1.0130173116922379
+    },
+    {
+      "general": 1.0869282633066177,
+      "gradient_norm": 11.91841983795166,
+      "step": 265,
+      "tasks": 2.323055386543274,
+      "weighted_loss": 1.7049918249249458
+    },
+    {
+      "general": 1.1869585514068604,
+      "gradient_norm": 6.87354040145874,
+      "step": 266,
+      "tasks": 1.029524803161621,
+      "weighted_loss": 1.1082416772842407
+    },
+    {
+      "general": 1.3817275762557983,
+      "gradient_norm": 12.987737655639648,
+      "step": 267,
+      "tasks": 2.9648561477661133,
+      "weighted_loss": 2.173291862010956
+    },
+    {
+      "general": 1.126291275024414,
+      "gradient_norm": 20.03714370727539,
+      "step": 268,
+      "tasks": 2.275707423686981,
+      "weighted_loss": 1.7009993493556976
+    },
+    {
+      "general": 0.9594968259334564,
+      "gradient_norm": 8.161698341369629,
+      "step": 269,
+      "tasks": 1.1984021365642548,
+      "weighted_loss": 1.0789494812488556
+    },
+    {
+      "general": 0.8753708302974701,
+      "gradient_norm": 8.200855255126953,
+      "step": 270,
+      "tasks": 2.078682541847229,
+      "weighted_loss": 1.4770266860723495
+    },
+    {
+      "general": 2.025442957878113,
+      "gradient_norm": 6.988086223602295,
+      "step": 271,
+      "tasks": 1.0968366265296936,
+      "weighted_loss": 1.5611397922039032
+    },
+    {
+      "general": 1.3161581754684448,
+      "gradient_norm": 8.365045547485352,
+      "step": 272,
+      "tasks": 1.580359697341919,
+      "weighted_loss": 1.4482589364051819
+    },
+    {
+      "general": 1.1739998757839203,
+      "gradient_norm": 7.208799839019775,
+      "step": 273,
+      "tasks": 1.5449174046516418,
+      "weighted_loss": 1.359458640217781
+    },
+    {
+      "general": 1.0860982835292816,
+      "gradient_norm": 7.498100757598877,
+      "step": 274,
+      "tasks": 1.0910082459449768,
+      "weighted_loss": 1.0885532647371292
+    },
+    {
+      "general": 1.032347321510315,
+      "gradient_norm": 6.011297225952148,
+      "step": 275,
+      "tasks": 1.8816100358963013,
+      "weighted_loss": 1.456978678703308
+    },
+    {
+      "general": 1.0926799774169922,
+      "gradient_norm": 6.46646785736084,
+      "step": 276,
+      "tasks": 1.3422504663467407,
+      "weighted_loss": 1.2174652218818665
+    },
+    {
+      "general": 1.1629169285297394,
+      "gradient_norm": 8.806633949279785,
+      "step": 277,
+      "tasks": 1.9439905881881714,
+      "weighted_loss": 1.5534537583589554
+    },
+    {
+      "general": 1.2348638772964478,
+      "gradient_norm": 7.0681538581848145,
+      "step": 278,
+      "tasks": 1.6317917108535767,
+      "weighted_loss": 1.4333277940750122
+    },
+    {
+      "general": 1.4545656442642212,
+      "gradient_norm": 15.668004989624023,
+      "step": 279,
+      "tasks": 1.2325980961322784,
+      "weighted_loss": 1.3435818701982498
+    },
+    {
+      "general": 0.7844784259796143,
+      "gradient_norm": 6.279142379760742,
+      "step": 280,
+      "tasks": 1.893822968006134,
+      "weighted_loss": 1.3391506969928741
+    },
+    {
+      "general": 1.1017971634864807,
+      "gradient_norm": 7.603784561157227,
+      "step": 281,
+      "tasks": 1.2037681937217712,
+      "weighted_loss": 1.152782678604126
+    },
+    {
+      "general": 1.008486121892929,
+      "gradient_norm": 21.029991149902344,
+      "step": 282,
+      "tasks": 2.037257134914398,
+      "weighted_loss": 1.5228716284036636
+    },
+    {
+      "general": 0.6729680895805359,
+      "gradient_norm": 21.512643814086914,
+      "step": 283,
+      "tasks": 1.7836886644363403,
+      "weighted_loss": 1.228328377008438
+    },
+    {
+      "general": 1.123765379190445,
+      "gradient_norm": 6.276763916015625,
+      "step": 284,
+      "tasks": 0.8558990359306335,
+      "weighted_loss": 0.9898322075605392
+    },
+    {
+      "general": 1.5632357001304626,
+      "gradient_norm": 13.045785903930664,
+      "step": 285,
+      "tasks": 2.1143898367881775,
+      "weighted_loss": 1.83881276845932
+    },
+    {
+      "general": 1.7738136053085327,
+      "gradient_norm": 6.102789878845215,
+      "step": 286,
+      "tasks": 1.1560207605361938,
+      "weighted_loss": 1.4649171829223633
+    },
+    {
+      "general": 1.448173850774765,
+      "gradient_norm": 8.017826080322266,
+      "step": 287,
+      "tasks": 1.2510671615600586,
+      "weighted_loss": 1.3496205061674118
+    },
+    {
+      "general": 1.712343692779541,
+      "gradient_norm": 7.036688804626465,
+      "step": 288,
+      "tasks": 1.5547918677330017,
+      "weighted_loss": 1.6335677802562714
+    },
+    {
+      "general": 1.297417938709259,
+      "gradient_norm": 7.571012020111084,
+      "step": 289,
+      "tasks": 0.8659186065196991,
+      "weighted_loss": 1.081668272614479
+    },
+    {
+      "general": 1.0577957034111023,
+      "gradient_norm": 9.51447868347168,
+      "step": 290,
+      "tasks": 1.984317660331726,
+      "weighted_loss": 1.5210566818714142
+    },
+    {
+      "general": 1.3279320895671844,
+      "gradient_norm": 14.127219200134277,
+      "step": 291,
+      "tasks": 1.2942432761192322,
+      "weighted_loss": 1.3110876828432083
+    },
+    {
+      "general": 1.4828770160675049,
+      "gradient_norm": 14.29352855682373,
+      "step": 292,
+      "tasks": 2.2821544408798218,
+      "weighted_loss": 1.8825157284736633
+    },
+    {
+      "general": 1.349489152431488,
+      "gradient_norm": 23.684616088867188,
+      "step": 293,
+      "tasks": 1.6798161268234253,
+      "weighted_loss": 1.5146526396274567
+    },
+    {
+      "general": 0.6152714341878891,
+      "gradient_norm": 5.694391250610352,
+      "step": 294,
+      "tasks": 0.7671364545822144,
+      "weighted_loss": 0.6912039443850517
+    },
+    {
+      "general": 0.7558472752571106,
+      "gradient_norm": 6.787744522094727,
+      "step": 295,
+      "tasks": 1.8442047834396362,
+      "weighted_loss": 1.3000260293483734
+    },
+    {
+      "general": 0.5784316956996918,
+      "gradient_norm": 8.174093246459961,
+      "step": 296,
+      "tasks": 1.5191304683685303,
+      "weighted_loss": 1.048781082034111
+    },
+    {
+      "general": 1.1068240702152252,
+      "gradient_norm": 7.227303504943848,
+      "step": 297,
+      "tasks": 1.632217526435852,
+      "weighted_loss": 1.3695207983255386
+    },
+    {
+      "general": 0.9505147635936737,
+      "gradient_norm": 6.9591169357299805,
+      "step": 298,
+      "tasks": 1.580213189125061,
+      "weighted_loss": 1.2653639763593674
+    },
+    {
+      "general": 1.3511325120925903,
+      "gradient_norm": 34.43466567993164,
+      "step": 299,
+      "tasks": 1.0517193675041199,
+      "weighted_loss": 1.201425939798355
+    },
+    {
+      "general": 0.65993732213974,
+      "gradient_norm": 9.719432830810547,
+      "step": 300,
+      "tasks": 1.9181900024414062,
+      "weighted_loss": 1.2890636622905731
+    },
+    {
+      "general": 0.8353871703147888,
+      "gradient_norm": 5.074682235717773,
+      "step": 301,
+      "tasks": 1.144732028245926,
+      "weighted_loss": 0.9900595992803574
+    },
+    {
+      "general": 1.3822154998779297,
+      "gradient_norm": 17.59071159362793,
+      "step": 302,
+      "tasks": 2.40925133228302,
+      "weighted_loss": 1.8957334160804749
+    },
+    {
+      "general": 1.0016471445560455,
+      "gradient_norm": 14.472243309020996,
+      "step": 303,
+      "tasks": 1.4923311471939087,
+      "weighted_loss": 1.2469891458749771
+    },
+    {
+      "general": 0.7172530591487885,
+      "gradient_norm": 5.084696292877197,
+      "step": 304,
+      "tasks": 0.5577925443649292,
+      "weighted_loss": 0.6375228017568588
+    },
+    {
+      "general": 1.6323593258857727,
+      "gradient_norm": 9.410867691040039,
+      "step": 305,
+      "tasks": 2.0490118265151978,
+      "weighted_loss": 1.8406855762004852
+    },
+    {
+      "general": 1.5825811624526978,
+      "gradient_norm": 6.722763538360596,
+      "step": 306,
+      "tasks": 1.0408580005168915,
+      "weighted_loss": 1.3117195814847946
+    },
+    {
+      "general": 0.7876011431217194,
+      "gradient_norm": 6.722654342651367,
+      "step": 307,
+      "tasks": 1.371713101863861,
+      "weighted_loss": 1.0796571224927902
+    },
+    {
+      "general": 1.4748618453741074,
+      "gradient_norm": 8.571843147277832,
+      "step": 308,
+      "tasks": 1.6927544474601746,
+      "weighted_loss": 1.583808146417141
+    },
+    {
+      "general": 1.2353414297103882,
+      "gradient_norm": 7.81665563583374,
+      "step": 309,
+      "tasks": 1.2424298226833344,
+      "weighted_loss": 1.2388856261968613
+    },
+    {
+      "general": 1.6436212062835693,
+      "gradient_norm": 10.75676441192627,
+      "step": 310,
+      "tasks": 1.6678215861320496,
+      "weighted_loss": 1.6557213962078094
+    },
+    {
+      "general": 0.551303431391716,
+      "gradient_norm": 4.921323776245117,
+      "step": 311,
+      "tasks": 1.15349280834198,
+      "weighted_loss": 0.852398119866848
+    },
+    {
+      "general": 1.4693157076835632,
+      "gradient_norm": 9.634891510009766,
+      "step": 312,
+      "tasks": 1.3204248547554016,
+      "weighted_loss": 1.3948702812194824
+    },
+    {
+      "general": 1.1175801157951355,
+      "gradient_norm": 7.809857368469238,
+      "step": 313,
+      "tasks": 1.5042924880981445,
+      "weighted_loss": 1.31093630194664
+    },
+    {
+      "general": 1.3829835653305054,
+      "gradient_norm": 22.864402770996094,
+      "step": 314,
+      "tasks": 1.4001175165176392,
+      "weighted_loss": 1.3915505409240723
+    },
+    {
+      "general": 0.6569726765155792,
+      "gradient_norm": 6.759218692779541,
+      "step": 315,
+      "tasks": 1.7758589386940002,
+      "weighted_loss": 1.2164158076047897
+    },
+    {
+      "general": 0.3183879926800728,
+      "gradient_norm": 10.745396614074707,
+      "step": 316,
+      "tasks": 1.1576562225818634,
+      "weighted_loss": 0.7380221076309681
+    },
+    {
+      "general": 1.0481711775064468,
+      "gradient_norm": 11.85401439666748,
+      "step": 317,
+      "tasks": 1.6997179985046387,
+      "weighted_loss": 1.3739445880055428
+    },
+    {
+      "general": 1.040951430797577,
+      "gradient_norm": 7.313385963439941,
+      "step": 318,
+      "tasks": 1.7679945230484009,
+      "weighted_loss": 1.404472976922989
+    },
+    {
+      "general": 1.2668125927448273,
+      "gradient_norm": 5.264410495758057,
+      "step": 319,
+      "tasks": 0.618546724319458,
+      "weighted_loss": 0.9426796585321426
+    },
+    {
+      "general": 0.9548709392547607,
+      "gradient_norm": 7.181114673614502,
+      "step": 320,
+      "tasks": 1.4167312383651733,
+      "weighted_loss": 1.185801088809967
+    },
+    {
+      "general": 0.9166631996631622,
+      "gradient_norm": 9.960611343383789,
+      "step": 321,
+      "tasks": 1.5728634595870972,
+      "weighted_loss": 1.2447633296251297
+    },
+    {
+      "general": 0.4868371933698654,
+      "gradient_norm": 6.3863959312438965,
+      "step": 322,
+      "tasks": 1.2692422270774841,
+      "weighted_loss": 0.8780397102236748
+    },
+    {
+      "general": 1.2256566286087036,
+      "gradient_norm": 6.449530601501465,
+      "step": 323,
+      "tasks": 1.222835898399353,
+      "weighted_loss": 1.2242462635040283
+    },
+    {
+      "general": 0.9143452048301697,
+      "gradient_norm": 6.613526344299316,
+      "step": 324,
+      "tasks": 0.7365714013576508,
+      "weighted_loss": 0.8254583030939102
+    },
+    {
+      "general": 0.2815953940153122,
+      "gradient_norm": 8.125142097473145,
+      "step": 325,
+      "tasks": 1.7473998665809631,
+      "weighted_loss": 1.0144976302981377
+    },
+    {
+      "general": 1.3494718968868256,
+      "gradient_norm": 6.320207118988037,
+      "step": 326,
+      "tasks": 1.0337841510772705,
+      "weighted_loss": 1.191628023982048
+    },
+    {
+      "general": 1.6244015097618103,
+      "gradient_norm": 7.6296916007995605,
+      "step": 327,
+      "tasks": 1.2681358456611633,
+      "weighted_loss": 1.4462686777114868
+    },
+    {
+      "general": 1.0813051164150238,
+      "gradient_norm": 6.790831565856934,
+      "step": 328,
+      "tasks": 1.484322190284729,
+      "weighted_loss": 1.2828136533498764
+    },
+    {
+      "general": 0.9887456297874451,
+      "gradient_norm": 13.818558692932129,
+      "step": 329,
+      "tasks": 0.763007178902626,
+      "weighted_loss": 0.8758764043450356
+    },
+    {
+      "general": 1.2153261303901672,
+      "gradient_norm": 13.165066719055176,
+      "step": 330,
+      "tasks": 1.6446456909179688,
+      "weighted_loss": 1.429985910654068
+    },
+    {
+      "general": 0.7070425003767014,
+      "gradient_norm": 8.699201583862305,
+      "step": 331,
+      "tasks": 1.0508273541927338,
+      "weighted_loss": 0.8789349272847176
+    },
+    {
+      "general": 0.8209457397460938,
+      "gradient_norm": 6.963302135467529,
+      "step": 332,
+      "tasks": 1.0294901579618454,
+      "weighted_loss": 0.9252179488539696
+    },
+    {
+      "general": 0.8759791254997253,
+      "gradient_norm": 4.6688232421875,
+      "step": 333,
+      "tasks": 1.3179022073745728,
+      "weighted_loss": 1.096940666437149
+    },
+    {
+      "general": 0.7212351560592651,
+      "gradient_norm": 4.654051303863525,
+      "step": 334,
+      "tasks": 0.5853067338466644,
+      "weighted_loss": 0.6532709449529648
+    },
+    {
+      "general": 1.1034252047538757,
+      "gradient_norm": 7.779132843017578,
+      "step": 335,
+      "tasks": 1.4414260387420654,
+      "weighted_loss": 1.2724256217479706
+    },
+    {
+      "general": 0.7794808149337769,
+      "gradient_norm": 7.923000812530518,
+      "step": 336,
+      "tasks": 0.9996996223926544,
+      "weighted_loss": 0.8895902186632156
+    },
+    {
+      "general": 0.6912927627563477,
+      "gradient_norm": 9.279523849487305,
+      "step": 337,
+      "tasks": 1.13465978205204,
+      "weighted_loss": 0.9129762724041939
+    },
+    {
+      "general": 0.7372360825538635,
+      "gradient_norm": 6.788798809051514,
+      "step": 338,
+      "tasks": 1.5685597658157349,
+      "weighted_loss": 1.1528979241847992
+    },
+    {
+      "general": 0.5630022212862968,
+      "gradient_norm": 6.920599937438965,
+      "step": 339,
+      "tasks": 0.6241925060749054,
+      "weighted_loss": 0.5935973636806011
+    },
+    {
+      "general": 0.8148185312747955,
+      "gradient_norm": 9.709257125854492,
+      "step": 340,
+      "tasks": 1.534190833568573,
+      "weighted_loss": 1.1745046824216843
+    },
+    {
+      "general": 1.4721447825431824,
+      "gradient_norm": 10.216682434082031,
+      "step": 341,
+      "tasks": 1.3194833397865295,
+      "weighted_loss": 1.395814061164856
+    },
+    {
+      "general": 1.1155183613300323,
+      "gradient_norm": 6.7350239753723145,
+      "step": 342,
+      "tasks": 0.9767416939139366,
+      "weighted_loss": 1.0461300276219845
+    },
+    {
+      "general": 0.4621284455060959,
+      "gradient_norm": 6.720882892608643,
+      "step": 343,
+      "tasks": 1.4731025099754333,
+      "weighted_loss": 0.9676154777407646
+    },
+    {
+      "general": 0.785186156630516,
+      "gradient_norm": 6.909465312957764,
+      "step": 344,
+      "tasks": 0.7780762910842896,
+      "weighted_loss": 0.7816312238574028
+    },
+    {
+      "general": 1.0941958501935005,
+      "gradient_norm": 7.82961368560791,
+      "step": 345,
+      "tasks": 1.7239389419555664,
+      "weighted_loss": 1.4090673960745335
+    },
+    {
+      "general": 1.4184775948524475,
+      "gradient_norm": 5.83951473236084,
+      "step": 346,
+      "tasks": 1.1096937358379364,
+      "weighted_loss": 1.264085665345192
+    },
+    {
+      "general": 0.662192277610302,
+      "gradient_norm": 8.760955810546875,
+      "step": 347,
+      "tasks": 1.2221010774374008,
+      "weighted_loss": 0.9421466775238514
+    },
+    {
+      "general": 0.6542460322380066,
+      "gradient_norm": 6.627857208251953,
+      "step": 348,
+      "tasks": 1.6594911217689514,
+      "weighted_loss": 1.156868577003479
+    },
+    {
+      "general": 0.7506953775882721,
+      "gradient_norm": 8.370279312133789,
+      "step": 349,
+      "tasks": 0.9017397165298462,
+      "weighted_loss": 0.8262175470590591
+    },
+    {
+      "general": 0.5549714043736458,
+      "gradient_norm": 8.037827491760254,
+      "step": 350,
+      "tasks": 1.5523279309272766,
+      "weighted_loss": 1.0536496676504612
+    },
+    {
+      "general": 0.7444258630275726,
+      "gradient_norm": 6.469360828399658,
+      "step": 351,
+      "tasks": 1.0875829458236694,
+      "weighted_loss": 0.916004404425621
+    },
+    {
+      "general": 0.3835330158472061,
+      "gradient_norm": 20.355039596557617,
+      "step": 352,
+      "tasks": 1.1134662926197052,
+      "weighted_loss": 0.7484996542334557
+    },
+    {
+      "general": 0.6864950954914093,
+      "gradient_norm": 28.52267837524414,
+      "step": 353,
+      "tasks": 1.4986504912376404,
+      "weighted_loss": 1.0925727933645248
+    },
+    {
+      "general": 1.0626651421189308,
+      "gradient_norm": 9.408227920532227,
+      "step": 354,
+      "tasks": 1.7589614391326904,
+      "weighted_loss": 1.4108132906258106
+    },
+    {
+      "general": 0.7587311118841171,
+      "gradient_norm": 9.329325675964355,
+      "step": 355,
+      "tasks": 1.621084451675415,
+      "weighted_loss": 1.189907781779766
+    },
+    {
+      "general": 0.7099710702896118,
+      "gradient_norm": 6.337562084197998,
+      "step": 356,
+      "tasks": 1.0583712756633759,
+      "weighted_loss": 0.8841711729764938
+    },
+    {
+      "general": 0.6006568670272827,
+      "gradient_norm": 17.583471298217773,
+      "step": 357,
+      "tasks": 2.25671124458313,
+      "weighted_loss": 1.4286840558052063
+    },
+    {
+      "general": 1.184830665588379,
+      "gradient_norm": 7.316960334777832,
+      "step": 358,
+      "tasks": 1.366078495979309,
+      "weighted_loss": 1.275454580783844
+    },
+    {
+      "general": 1.1389539241790771,
+      "gradient_norm": 7.460739612579346,
+      "step": 359,
+      "tasks": 0.6453640311956406,
+      "weighted_loss": 0.8921589776873589
+    },
+    {
+      "general": 0.7092744708061218,
+      "gradient_norm": 8.87126636505127,
+      "step": 360,
+      "tasks": 1.5732715129852295,
+      "weighted_loss": 1.1412729918956757
+    },
+    {
+      "general": 0.3903605043888092,
+      "gradient_norm": 6.29794979095459,
+      "step": 361,
+      "tasks": 1.0446055829524994,
+      "weighted_loss": 0.7174830436706543
+    },
+    {
+      "general": 0.6458801627159119,
+      "gradient_norm": 9.994552612304688,
+      "step": 362,
+      "tasks": 2.118222236633301,
+      "weighted_loss": 1.3820511996746063
+    },
+    {
+      "general": 0.6045699119567871,
+      "gradient_norm": 8.305283546447754,
+      "step": 363,
+      "tasks": 1.570110023021698,
+      "weighted_loss": 1.0873399674892426
+    },
+    {
+      "general": 0.7462413534522057,
+      "gradient_norm": 6.946996688842773,
+      "step": 364,
+      "tasks": 0.8032384216785431,
+      "weighted_loss": 0.7747398875653744
+    },
+    {
+      "general": 0.978715717792511,
+      "gradient_norm": 17.623008728027344,
+      "step": 365,
+      "tasks": 1.6742002367973328,
+      "weighted_loss": 1.3264579772949219
+    },
+    {
+      "general": 0.5256346464157104,
+      "gradient_norm": 5.760315418243408,
+      "step": 366,
+      "tasks": 1.0054743885993958,
+      "weighted_loss": 0.7655545175075531
+    },
+    {
+      "general": 0.75296550989151,
+      "gradient_norm": 6.425752639770508,
+      "step": 367,
+      "tasks": 1.3652085959911346,
+      "weighted_loss": 1.0590870529413223
+    },
+    {
+      "general": 0.47345593571662903,
+      "gradient_norm": 8.141364097595215,
+      "step": 368,
+      "tasks": 1.7790684700012207,
+      "weighted_loss": 1.1262622028589249
+    },
+    {
+      "general": 0.583545982837677,
+      "gradient_norm": 7.996522426605225,
+      "step": 369,
+      "tasks": 0.8851982653141022,
+      "weighted_loss": 0.7343721240758896
+    },
+    {
+      "general": 0.5003932416439056,
+      "gradient_norm": 6.798182964324951,
+      "step": 370,
+      "tasks": 1.621471107006073,
+      "weighted_loss": 1.0609321743249893
+    },
+    {
+      "general": 0.8076939582824707,
+      "gradient_norm": 6.014028072357178,
+      "step": 371,
+      "tasks": 1.025762140750885,
+      "weighted_loss": 0.9167280495166779
+    },
+    {
+      "general": 1.140202820301056,
+      "gradient_norm": 6.267249584197998,
+      "step": 372,
+      "tasks": 1.2341920286417007,
+      "weighted_loss": 1.1871974244713783
+    },
+    {
+      "general": 0.751086488366127,
+      "gradient_norm": 6.375375270843506,
+      "step": 373,
+      "tasks": 1.467946708202362,
+      "weighted_loss": 1.1095165982842445
+    },
+    {
+      "general": 0.933220699429512,
+      "gradient_norm": 4.790253162384033,
+      "step": 374,
+      "tasks": 0.5614823400974274,
+      "weighted_loss": 0.7473515197634697
+    },
+    {
+      "general": 0.5640016496181488,
+      "gradient_norm": 6.4387898445129395,
+      "step": 375,
+      "tasks": 1.7691764831542969,
+      "weighted_loss": 1.1665890663862228
+    },
+    {
+      "general": 0.9169898927211761,
+      "gradient_norm": 5.901446342468262,
+      "step": 376,
+      "tasks": 1.0362051725387573,
+      "weighted_loss": 0.9765975326299667
+    },
+    {
+      "general": 1.0443991422653198,
+      "gradient_norm": 15.630448341369629,
+      "step": 377,
+      "tasks": 1.185882568359375,
+      "weighted_loss": 1.1151408553123474
+    },
+    {
+      "general": 1.4068093299865723,
+      "gradient_norm": 6.997191905975342,
+      "step": 378,
+      "tasks": 1.3358073234558105,
+      "weighted_loss": 1.3713083267211914
+    },
+    {
+      "general": 0.7008663564920425,
+      "gradient_norm": 12.766602516174316,
+      "step": 379,
+      "tasks": 1.0870217084884644,
+      "weighted_loss": 0.8939440324902534
+    },
+    {
+      "general": 0.8928812146186829,
+      "gradient_norm": 10.449593544006348,
+      "step": 380,
+      "tasks": 1.8449661135673523,
+      "weighted_loss": 1.3689236640930176
+    },
+    {
+      "general": 0.5859765410423279,
+      "gradient_norm": 7.721927642822266,
+      "step": 381,
+      "tasks": 1.120780885219574,
+      "weighted_loss": 0.8533787131309509
+    },
+    {
+      "general": 1.1841195225715637,
+      "gradient_norm": 7.352625846862793,
+      "step": 382,
+      "tasks": 1.2843806743621826,
+      "weighted_loss": 1.2342500984668732
+    },
+    {
+      "general": 0.5215392410755157,
+      "gradient_norm": 7.013160228729248,
+      "step": 383,
+      "tasks": 1.2816436290740967,
+      "weighted_loss": 0.9015914350748062
+    },
+    {
+      "general": 0.6480771601200104,
+      "gradient_norm": 4.64723014831543,
+      "step": 384,
+      "tasks": 0.5664647072553635,
+      "weighted_loss": 0.6072709336876869
+    },
+    {
+      "general": 0.9529337882995605,
+      "gradient_norm": 12.711766242980957,
+      "step": 385,
+      "tasks": 1.578346610069275,
+      "weighted_loss": 1.2656401991844177
+    },
+    {
+      "general": 0.9507057964801788,
+      "gradient_norm": 8.853857040405273,
+      "step": 386,
+      "tasks": 0.9815493822097778,
+      "weighted_loss": 0.9661275893449783
+    },
+    {
+      "general": 0.7255347371101379,
+      "gradient_norm": 7.4212565422058105,
+      "step": 387,
+      "tasks": 1.403785079717636,
+      "weighted_loss": 1.064659908413887
+    },
+    {
+      "general": 0.24796821922063828,
+      "gradient_norm": 6.181302547454834,
+      "step": 388,
+      "tasks": 1.5796549320220947,
+      "weighted_loss": 0.9138115756213665
+    },
+    {
+      "general": 0.8425868265330791,
+      "gradient_norm": 4.584943771362305,
+      "step": 389,
+      "tasks": 0.546239510178566,
+      "weighted_loss": 0.6944131683558226
+    },
+    {
+      "general": 0.7973237335681915,
+      "gradient_norm": 6.402275562286377,
+      "step": 390,
+      "tasks": 1.6964969635009766,
+      "weighted_loss": 1.246910348534584
+    },
+    {
+      "general": 0.4411226958036423,
+      "gradient_norm": 7.745579242706299,
+      "step": 391,
+      "tasks": 1.1943154335021973,
+      "weighted_loss": 0.8177190646529198
+    },
+    {
+      "general": 0.683540940284729,
+      "gradient_norm": 9.12707805633545,
+      "step": 392,
+      "tasks": 1.309573471546173,
+      "weighted_loss": 0.996557205915451
+    },
+    {
+      "general": 0.9507982432842255,
+      "gradient_norm": 9.65334701538086,
+      "step": 393,
+      "tasks": 1.596496343612671,
+      "weighted_loss": 1.2736472934484482
+    },
+    {
+      "general": 0.26116132736206055,
+      "gradient_norm": 6.80836296081543,
+      "step": 394,
+      "tasks": 0.7887239158153534,
+      "weighted_loss": 0.524942621588707
+    },
+    {
+      "general": 0.2841848358511925,
+      "gradient_norm": 7.410012722015381,
+      "step": 395,
+      "tasks": 1.3652637600898743,
+      "weighted_loss": 0.8247242979705334
+    },
+    {
+      "general": 0.9160959720611572,
+      "gradient_norm": 5.595616340637207,
+      "step": 396,
+      "tasks": 0.9099656045436859,
+      "weighted_loss": 0.9130307883024216
+    },
+    {
+      "general": 0.8182282596826553,
+      "gradient_norm": 15.376578330993652,
+      "step": 397,
+      "tasks": 1.3739889860153198,
+      "weighted_loss": 1.0961086228489876
+    },
+    {
+      "general": 0.6982262879610062,
+      "gradient_norm": 8.330546379089355,
+      "step": 398,
+      "tasks": 1.4271944761276245,
+      "weighted_loss": 1.0627103820443153
+    },
+    {
+      "general": 0.6705547571182251,
+      "gradient_norm": 7.263477325439453,
+      "step": 399,
+      "tasks": 1.384415626525879,
+      "weighted_loss": 1.027485191822052
+    },
+    {
+      "general": 0.48395030200481415,
+      "gradient_norm": 8.175158500671387,
+      "step": 400,
+      "tasks": 1.7528624534606934,
+      "weighted_loss": 1.1184063777327538
+    },
+    {
+      "general": 1.0321651995182037,
+      "gradient_norm": 6.305952072143555,
+      "step": 401,
+      "tasks": 1.2915472984313965,
+      "weighted_loss": 1.1618562489748
+    },
+    {
+      "general": 0.4422024190425873,
+      "gradient_norm": 6.420506000518799,
+      "step": 402,
+      "tasks": 1.3379124402999878,
+      "weighted_loss": 0.8900574296712875
+    },
+    {
+      "general": 0.39964623004198074,
+      "gradient_norm": 7.967658519744873,
+      "step": 403,
+      "tasks": 1.5643248558044434,
+      "weighted_loss": 0.981985542923212
+    },
+    {
+      "general": 0.6181425303220749,
+      "gradient_norm": 6.012153625488281,
+      "step": 404,
+      "tasks": 0.7206906378269196,
+      "weighted_loss": 0.6694165840744972
+    },
+    {
+      "general": 0.6195254325866699,
+      "gradient_norm": 7.609827041625977,
+      "step": 405,
+      "tasks": 1.5066322088241577,
+      "weighted_loss": 1.0630788207054138
+    },
+    {
+      "general": 0.32222041487693787,
+      "gradient_norm": 10.466926574707031,
+      "step": 406,
+      "tasks": 1.327483594417572,
+      "weighted_loss": 0.8248520046472549
+    },
+    {
+      "general": 0.6319239437580109,
+      "gradient_norm": 8.385313034057617,
+      "step": 407,
+      "tasks": 1.243838906288147,
+      "weighted_loss": 0.9378814250230789
+    },
+    {
+      "general": 0.36047032475471497,
+      "gradient_norm": 6.312321186065674,
+      "step": 408,
+      "tasks": 1.2416853308677673,
+      "weighted_loss": 0.8010778278112411
+    },
+    {
+      "general": 0.9763242602348328,
+      "gradient_norm": 5.400118827819824,
+      "step": 409,
+      "tasks": 0.6907828152179718,
+      "weighted_loss": 0.8335535377264023
+    },
+    {
+      "general": 0.2781977355480194,
+      "gradient_norm": 12.08246898651123,
+      "step": 410,
+      "tasks": 1.6179162859916687,
+      "weighted_loss": 0.948057010769844
+    },
+    {
+      "general": 0.5875304788351059,
+      "gradient_norm": 7.698126316070557,
+      "step": 411,
+      "tasks": 1.2150359153747559,
+      "weighted_loss": 0.9012831971049309
+    },
+    {
+      "general": 0.5091612637042999,
+      "gradient_norm": 11.970196723937988,
+      "step": 412,
+      "tasks": 2.05133455991745,
+      "weighted_loss": 1.280247911810875
+    },
+    {
+      "general": 0.5560551285743713,
+      "gradient_norm": 8.752299308776855,
+      "step": 413,
+      "tasks": 1.6047025918960571,
+      "weighted_loss": 1.0803788602352142
+    },
+    {
+      "general": 0.8132680654525757,
+      "gradient_norm": 6.067697525024414,
+      "step": 414,
+      "tasks": 0.7448021173477173,
+      "weighted_loss": 0.7790350914001465
+    },
+    {
+      "general": 0.25051143392920494,
+      "gradient_norm": 7.026800155639648,
+      "step": 415,
+      "tasks": 1.6705952882766724,
+      "weighted_loss": 0.9605533611029387
+    },
+    {
+      "general": 0.9402039051055908,
+      "gradient_norm": 9.768453598022461,
+      "step": 416,
+      "tasks": 1.1430299878120422,
+      "weighted_loss": 1.0416169464588165
+    },
+    {
+      "general": 0.320473849773407,
+      "gradient_norm": 8.673779487609863,
+      "step": 417,
+      "tasks": 1.4993256330490112,
+      "weighted_loss": 0.9098997414112091
+    },
+    {
+      "general": 0.20815016329288483,
+      "gradient_norm": 6.945176601409912,
+      "step": 418,
+      "tasks": 1.2626739144325256,
+      "weighted_loss": 0.7354120388627052
+    },
+    {
+      "general": 0.24120192974805832,
+      "gradient_norm": 4.585841178894043,
+      "step": 419,
+      "tasks": 0.6502451300621033,
+      "weighted_loss": 0.4457235299050808
+    },
+    {
+      "general": 0.5197601914405823,
+      "gradient_norm": 5.872376918792725,
+      "step": 420,
+      "tasks": 1.7790083289146423,
+      "weighted_loss": 1.1493842601776123
+    },
+    {
+      "general": 0.5845585986971855,
+      "gradient_norm": 5.840861797332764,
+      "step": 421,
+      "tasks": 0.9515638947486877,
+      "weighted_loss": 0.7680612467229366
+    },
+    {
+      "general": 0.49093304574489594,
+      "gradient_norm": 10.798789024353027,
+      "step": 422,
+      "tasks": 1.7082355618476868,
+      "weighted_loss": 1.0995843037962914
+    },
+    {
+      "general": 0.6649143621325493,
+      "gradient_norm": 9.762603759765625,
+      "step": 423,
+      "tasks": 1.6172812581062317,
+      "weighted_loss": 1.1410978101193905
+    },
+    {
+      "general": 0.5393945276737213,
+      "gradient_norm": 7.674035549163818,
+      "step": 424,
+      "tasks": 0.607830822467804,
+      "weighted_loss": 0.5736126750707626
+    },
+    {
+      "general": 0.6719217449426651,
+      "gradient_norm": 10.630331993103027,
+      "step": 425,
+      "tasks": 2.0238377451896667,
+      "weighted_loss": 1.347879745066166
+    },
+    {
+      "general": 0.6590753197669983,
+      "gradient_norm": 8.92650318145752,
+      "step": 426,
+      "tasks": 1.3216316103935242,
+      "weighted_loss": 0.9903534650802612
+    },
+    {
+      "general": 0.879720151424408,
+      "gradient_norm": 6.93443489074707,
+      "step": 427,
+      "tasks": 1.2287935614585876,
+      "weighted_loss": 1.0542568564414978
+    },
+    {
+      "general": 0.41645438969135284,
+      "gradient_norm": 7.037380218505859,
+      "step": 428,
+      "tasks": 1.554971158504486,
+      "weighted_loss": 0.9857127740979195
+    },
+    {
+      "general": 0.6920891404151917,
+      "gradient_norm": 12.649247169494629,
+      "step": 429,
+      "tasks": 1.7773053646087646,
+      "weighted_loss": 1.2346972525119781
+    },
+    {
+      "general": 0.5298793315887451,
+      "gradient_norm": 6.223905563354492,
+      "step": 430,
+      "tasks": 1.4954226613044739,
+      "weighted_loss": 1.0126509964466095
+    },
+    {
+      "general": 0.5727706998586655,
+      "gradient_norm": 17.703561782836914,
+      "step": 431,
+      "tasks": 1.6085999011993408,
+      "weighted_loss": 1.0906853005290031
+    },
+    {
+      "general": 0.32679619640111923,
+      "gradient_norm": 6.079161643981934,
+      "step": 432,
+      "tasks": 1.1664564907550812,
+      "weighted_loss": 0.7466263435781002
+    },
+    {
+      "general": 0.4012185111641884,
+      "gradient_norm": 6.364226341247559,
+      "step": 433,
+      "tasks": 1.2862545847892761,
+      "weighted_loss": 0.8437365479767323
+    },
+    {
+      "general": 1.169375240802765,
+      "gradient_norm": 10.4293794631958,
+      "step": 434,
+      "tasks": 0.6446277499198914,
+      "weighted_loss": 0.9070014953613281
+    },
+    {
+      "general": 0.42211686074733734,
+      "gradient_norm": 12.335749626159668,
+      "step": 435,
+      "tasks": 1.6832043528556824,
+      "weighted_loss": 1.0526606068015099
+    },
+    {
+      "general": 0.6461803317070007,
+      "gradient_norm": 8.355491638183594,
+      "step": 436,
+      "tasks": 1.1921292543411255,
+      "weighted_loss": 0.9191547930240631
+    },
+    {
+      "general": 0.37290311604738235,
+      "gradient_norm": 5.565301895141602,
+      "step": 437,
+      "tasks": 0.9521069675683975,
+      "weighted_loss": 0.6625050418078899
+    },
+    {
+      "general": 0.7238446176052094,
+      "gradient_norm": 10.914435386657715,
+      "step": 438,
+      "tasks": 1.7490280270576477,
+      "weighted_loss": 1.2364363223314285
+    },
+    {
+      "general": 0.40983179211616516,
+      "gradient_norm": 6.120641231536865,
+      "step": 439,
+      "tasks": 0.6916757225990295,
+      "weighted_loss": 0.5507537573575974
+    },
+    {
+      "general": 0.6137014329433441,
+      "gradient_norm": 12.702383041381836,
+      "step": 440,
+      "tasks": 1.9557257294654846,
+      "weighted_loss": 1.2847135812044144
+    },
+    {
+      "general": 0.5128703191876411,
+      "gradient_norm": 4.704446315765381,
+      "step": 441,
+      "tasks": 1.1931685507297516,
+      "weighted_loss": 0.8530194349586964
+    },
+    {
+      "general": 0.3686370998620987,
+      "gradient_norm": 13.525413513183594,
+      "step": 442,
+      "tasks": 1.1225002855062485,
+      "weighted_loss": 0.7455686926841736
+    },
+    {
+      "general": 0.264772966504097,
+      "gradient_norm": 7.221926212310791,
+      "step": 443,
+      "tasks": 1.4098119735717773,
+      "weighted_loss": 0.8372924700379372
+    },
+    {
+      "general": 0.4133455902338028,
+      "gradient_norm": 5.172881126403809,
+      "step": 444,
+      "tasks": 0.5596290528774261,
+      "weighted_loss": 0.48648732155561447
+    },
+    {
+      "general": 0.4000226557254791,
+      "gradient_norm": 6.262608528137207,
+      "step": 445,
+      "tasks": 1.6497933268547058,
+      "weighted_loss": 1.0249079912900925
+    },
+    {
+      "general": 0.2105441316962242,
+      "gradient_norm": 4.94825553894043,
+      "step": 446,
+      "tasks": 0.9597640037536621,
+      "weighted_loss": 0.5851540677249432
+    },
+    {
+      "general": 0.6538591384887695,
+      "gradient_norm": 6.442147731781006,
+      "step": 447,
+      "tasks": 1.0574233382940292,
+      "weighted_loss": 0.8556412383913994
+    },
+    {
+      "general": 0.4134937524795532,
+      "gradient_norm": 5.797725677490234,
+      "step": 448,
+      "tasks": 1.3748645782470703,
+      "weighted_loss": 0.8941791653633118
+    },
+    {
+      "general": 0.606814868748188,
+      "gradient_norm": 4.155063152313232,
+      "step": 449,
+      "tasks": 0.39798250794410706,
+      "weighted_loss": 0.5023986883461475
+    },
+    {
+      "general": 0.47163454443216324,
+      "gradient_norm": 6.442996501922607,
+      "step": 450,
+      "tasks": 1.459225356578827,
+      "weighted_loss": 0.9654299505054951
+    },
+    {
+      "general": 0.30080708488821983,
+      "gradient_norm": 10.339314460754395,
+      "step": 451,
+      "tasks": 1.3001773357391357,
+      "weighted_loss": 0.8004922103136778
+    },
+    {
+      "general": 0.4182310551404953,
+      "gradient_norm": 7.935534477233887,
+      "step": 452,
+      "tasks": 1.0996652245521545,
+      "weighted_loss": 0.7589481398463249
+    },
+    {
+      "general": 0.6091989576816559,
+      "gradient_norm": 7.326842784881592,
+      "step": 453,
+      "tasks": 1.2731149196624756,
+      "weighted_loss": 0.9411569386720657
+    },
+    {
+      "general": 0.6357401609420776,
+      "gradient_norm": 3.688249111175537,
+      "step": 454,
+      "tasks": 0.426947221159935,
+      "weighted_loss": 0.5313436910510063
+    },
+    {
+      "general": 0.3338537812232971,
+      "gradient_norm": 9.070305824279785,
+      "step": 455,
+      "tasks": 1.5736154913902283,
+      "weighted_loss": 0.9537346363067627
+    },
+    {
+      "general": 0.46889087557792664,
+      "gradient_norm": 6.930679798126221,
+      "step": 456,
+      "tasks": 1.0220457017421722,
+      "weighted_loss": 0.7454682886600494
+    },
+    {
+      "general": 0.7528365850448608,
+      "gradient_norm": 8.527505874633789,
+      "step": 457,
+      "tasks": 1.1820804625749588,
+      "weighted_loss": 0.9674585238099098
+    },
+    {
+      "general": 0.6521296054124832,
+      "gradient_norm": 11.528648376464844,
+      "step": 458,
+      "tasks": 1.7366836071014404,
+      "weighted_loss": 1.1944066062569618
+    },
+    {
+      "general": 0.7068851292133331,
+      "gradient_norm": 11.041772842407227,
+      "step": 459,
+      "tasks": 1.1321661472320557,
+      "weighted_loss": 0.9195256382226944
+    },
+    {
+      "general": 0.32345861941576004,
+      "gradient_norm": 7.834072113037109,
+      "step": 460,
+      "tasks": 1.5742679834365845,
+      "weighted_loss": 0.9488633014261723
+    },
+    {
+      "general": 0.3413553684949875,
+      "gradient_norm": 5.785811424255371,
+      "step": 461,
+      "tasks": 1.0402196943759918,
+      "weighted_loss": 0.6907875314354897
+    },
+    {
+      "general": 0.6342857033014297,
+      "gradient_norm": 6.215244770050049,
+      "step": 462,
+      "tasks": 1.1843479722738266,
+      "weighted_loss": 0.9093168377876282
+    },
+    {
+      "general": 0.2562473267316818,
+      "gradient_norm": 9.723601341247559,
+      "step": 463,
+      "tasks": 1.5296750664710999,
+      "weighted_loss": 0.8929611966013908
+    },
+    {
+      "general": 0.5144065171480179,
+      "gradient_norm": 4.622010231018066,
+      "step": 464,
+      "tasks": 0.6489689946174622,
+      "weighted_loss": 0.58168775588274
+    },
+    {
+      "general": 0.28692930936813354,
+      "gradient_norm": 8.01200008392334,
+      "step": 465,
+      "tasks": 1.528277337551117,
+      "weighted_loss": 0.9076033234596252
+    },
+    {
+      "general": 0.43382391333580017,
+      "gradient_norm": 6.216962814331055,
+      "step": 466,
+      "tasks": 1.14223250746727,
+      "weighted_loss": 0.788028210401535
+    },
+    {
+      "general": 0.6485276222229004,
+      "gradient_norm": 7.3958845138549805,
+      "step": 467,
+      "tasks": 0.9881237596273422,
+      "weighted_loss": 0.8183256909251213
+    },
+    {
+      "general": 0.22921153903007507,
+      "gradient_norm": 5.093074321746826,
+      "step": 468,
+      "tasks": 1.328842580318451,
+      "weighted_loss": 0.779027059674263
+    },
+    {
+      "general": 0.14260823838412762,
+      "gradient_norm": 8.192041397094727,
+      "step": 469,
+      "tasks": 0.9362925589084625,
+      "weighted_loss": 0.5394503986462951
+    },
+    {
+      "general": 0.4022710472345352,
+      "gradient_norm": 6.114891529083252,
+      "step": 470,
+      "tasks": 1.2024702429771423,
+      "weighted_loss": 0.8023706451058388
+    },
+    {
+      "general": 0.3471183478832245,
+      "gradient_norm": 6.635435104370117,
+      "step": 471,
+      "tasks": 1.1389034390449524,
+      "weighted_loss": 0.7430108934640884
+    },
+    {
+      "general": 0.5303422212600708,
+      "gradient_norm": 9.251769065856934,
+      "step": 472,
+      "tasks": 1.7416617274284363,
+      "weighted_loss": 1.1360019743442535
+    },
+    {
+      "general": 0.7265267446637154,
+      "gradient_norm": 7.009684085845947,
+      "step": 473,
+      "tasks": 1.3825771808624268,
+      "weighted_loss": 1.054551962763071
+    },
+    {
+      "general": 0.3182447776198387,
+      "gradient_norm": 5.27872896194458,
+      "step": 474,
+      "tasks": 0.5222779959440231,
+      "weighted_loss": 0.4202613867819309
+    },
+    {
+      "general": 0.3857259750366211,
+      "gradient_norm": 8.449504852294922,
+      "step": 475,
+      "tasks": 1.6071720123291016,
+      "weighted_loss": 0.9964489936828613
+    },
+    {
+      "general": 0.4160410761833191,
+      "gradient_norm": 9.856221199035645,
+      "step": 476,
+      "tasks": 1.288430094718933,
+      "weighted_loss": 0.8522355854511261
+    },
+    {
+      "general": 0.44209393858909607,
+      "gradient_norm": 8.556839942932129,
+      "step": 477,
+      "tasks": 1.1242008805274963,
+      "weighted_loss": 0.7831474095582962
+    },
+    {
+      "general": 0.4976445585489273,
+      "gradient_norm": 5.855589389801025,
+      "step": 478,
+      "tasks": 1.2933749556541443,
+      "weighted_loss": 0.8955097571015358
+    },
+    {
+      "general": 0.5656414479017258,
+      "gradient_norm": 4.970437049865723,
+      "step": 479,
+      "tasks": 0.6030868738889694,
+      "weighted_loss": 0.5843641608953476
+    },
+    {
+      "general": 0.2199208214879036,
+      "gradient_norm": 9.240616798400879,
+      "step": 480,
+      "tasks": 1.3293869495391846,
+      "weighted_loss": 0.7746538855135441
+    },
+    {
+      "general": 0.39507055282592773,
+      "gradient_norm": 7.0533037185668945,
+      "step": 481,
+      "tasks": 0.9629162847995758,
+      "weighted_loss": 0.6789934188127518
+    },
+    {
+      "general": 0.6556703597307205,
+      "gradient_norm": 8.08021068572998,
+      "step": 482,
+      "tasks": 1.2419933676719666,
+      "weighted_loss": 0.9488318637013435
+    },
+    {
+      "general": 0.23874130100011826,
+      "gradient_norm": 9.29914379119873,
+      "step": 483,
+      "tasks": 1.4129188060760498,
+      "weighted_loss": 0.825830053538084
+    },
+    {
+      "general": 0.6774148792028427,
+      "gradient_norm": 9.672127723693848,
+      "step": 484,
+      "tasks": 0.4354066252708435,
+      "weighted_loss": 0.5564107522368431
+    },
+    {
+      "general": 0.2505294606089592,
+      "gradient_norm": 5.6193413734436035,
+      "step": 485,
+      "tasks": 1.403299629688263,
+      "weighted_loss": 0.8269145451486111
+    },
+    {
+      "general": 0.39312273263931274,
+      "gradient_norm": 19.78716468811035,
+      "step": 486,
+      "tasks": 1.1123705804347992,
+      "weighted_loss": 0.752746656537056
+    },
+    {
+      "general": 0.39378564804792404,
+      "gradient_norm": 7.329294204711914,
+      "step": 487,
+      "tasks": 0.7580728232860565,
+      "weighted_loss": 0.5759292356669903
+    },
+    {
+      "general": 0.1773291900753975,
+      "gradient_norm": 7.022160530090332,
+      "step": 488,
+      "tasks": 1.4573193192481995,
+      "weighted_loss": 0.8173242546617985
+    },
+    {
+      "general": 0.43754199147224426,
+      "gradient_norm": 4.921091556549072,
+      "step": 489,
+      "tasks": 0.40021976828575134,
+      "weighted_loss": 0.4188808798789978
+    },
+    {
+      "general": 0.5322272181510925,
+      "gradient_norm": 11.4222993850708,
+      "step": 490,
+      "tasks": 1.7746161222457886,
+      "weighted_loss": 1.1534216701984406
+    },
+    {
+      "general": 1.0170225501060486,
+      "gradient_norm": 8.638315200805664,
+      "step": 491,
+      "tasks": 1.1400245428085327,
+      "weighted_loss": 1.0785235464572906
+    },
+    {
+      "general": 0.26688262075185776,
+      "gradient_norm": 8.172937393188477,
+      "step": 492,
+      "tasks": 1.1265560388565063,
+      "weighted_loss": 0.696719329804182
+    },
+    {
+      "general": 0.5281606763601303,
+      "gradient_norm": 8.816937446594238,
+      "step": 493,
+      "tasks": 1.354603111743927,
+      "weighted_loss": 0.9413818940520287
+    },
+    {
+      "general": 0.22882036119699478,
+      "gradient_norm": 5.015299320220947,
+      "step": 494,
+      "tasks": 0.5022280812263489,
+      "weighted_loss": 0.36552422121167183
+    },
+    {
+      "general": 0.15540588274598122,
+      "gradient_norm": 9.289640426635742,
+      "step": 495,
+      "tasks": 1.6839091181755066,
+      "weighted_loss": 0.9196575004607439
+    },
+    {
+      "general": 0.39793942868709564,
+      "gradient_norm": 7.065005779266357,
+      "step": 496,
+      "tasks": 1.1398748755455017,
+      "weighted_loss": 0.7689071521162987
+    },
+    {
+      "general": 0.484244242310524,
+      "gradient_norm": 6.182481288909912,
+      "step": 497,
+      "tasks": 1.0170445516705513,
+      "weighted_loss": 0.7506443969905376
+    },
+    {
+      "general": 0.34863509237766266,
+      "gradient_norm": 6.947753429412842,
+      "step": 498,
+      "tasks": 1.726052463054657,
+      "weighted_loss": 1.0373437777161598
+    },
+    {
+      "general": 0.6072430312633514,
+      "gradient_norm": 4.54055643081665,
+      "step": 499,
+      "tasks": 0.41426534205675125,
+      "weighted_loss": 0.5107541866600513
+    },
+    {
+      "general": 0.5226777195930481,
+      "gradient_norm": 6.807013988494873,
+      "step": 500,
+      "tasks": 1.0926371812820435,
+      "weighted_loss": 0.8076574504375458
+    }
+  ]
+}

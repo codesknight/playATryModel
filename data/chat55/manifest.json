@@ -1,0 +1,143 @@
+{
+  "domain_record_counts_per_update": {
+    "general": 4,
+    "tasks": 4
+  },
+  "excluded_train": [
+    {
+      "id": "curriculum54:gcd:021",
+      "key": "numbers:[19, 37]",
+      "kind": "tasks",
+      "parent_group_id": "2567cb9585ee44ffa8e8ad5319ed33fb1ed47f69f9e4a622dc112730caa80cb4",
+      "reason": "protected_validation_equivalence_or_exact_prompt"
+    },
+    {
+      "id": "curriculum54:reverse:002",
+      "key": "text:云小河白",
+      "kind": "tasks",
+      "parent_group_id": "21b6917993aa68ea460e04f91c3184ff3f766803e03c107fe6847939feb7bbff",
+      "reason": "protected_validation_equivalence_or_exact_prompt"
+    },
+    {
+      "id": "curriculum54:reverse:065",
+      "key": "text:光光星星晨朵清滴花雨",
+      "kind": "tasks",
+      "parent_group_id": "aeb8810611965ad40de6ba4b1374c6e63d56218c50eed064bbe3044559666f32",
+      "reason": "protected_validation_equivalence_or_exact_prompt"
+    },
+    {
+      "id": "curriculum54:count:058",
+      "key": "text:春滴雨风",
+      "kind": "tasks",
+      "parent_group_id": "5350fc041b513be18ddbb15bf6a6bd8222bacbcdf5562353c901a22b3c3ef0f2",
+      "reason": "protected_validation_equivalence_or_exact_prompt"
+    }
+  ],
+  "families": [
+    "add",
+    "ascending",
+    "count",
+    "descending",
+    "gcd",
+    "minmax",
+    "multiply",
+    "reverse",
+    "subtract",
+    "unique"
+  ],
+  "files": {
+    "general_train.jsonl": "e834d1a745c0b203d2ff5a1475f691ac954b201103cc62684f47dca34d9052a5",
+    "general_validation.jsonl": "92de7d47328ec6385f237203716118c78e1690414b62f146a0dabe6f6523d739",
+    "tasks_train.jsonl": "f91c0639f139bb05f05cad8512c47e66ffab392686e519ce444523634f2f287d",
+    "tasks_validation.jsonl": "a17e4b5916188985ff875b1c3acd40f0580205ddcb3fe008520a0cd1d7b68d7b"
+  },
+  "format": "balanced_sft55_data_v1",
+  "limitations": "recognized arithmetic/sequence/text equivalence and exact prompts only; incomplete general semantic dedup; task validation shares known templates; old test unopened",
+  "loss_definition": "0.5 general valid-token mean + 0.5 mean of four per-task-record valid-token means; not a pooled-token objective",
+  "loss_weights": {
+    "general": 0.5,
+    "tasks": 0.5
+  },
+  "parent_catalog_sha256": "b548d054e3c9939ca6a744102d448e4364460ed83e33fb4192a24548da5fadef",
+  "parents": {
+    "general_train": {
+      "groups": 91,
+      "kind": "general",
+      "path": "data/chat53/frozen_v1/train.jsonl",
+      "rows": 117,
+      "sha256": "abace33b8b564929f859766f2e556929f791dc09389f730b8f6672d1382d1503"
+    },
+    "general_validation": {
+      "groups": 23,
+      "kind": "general",
+      "path": "data/chat53/frozen_v1/validation.jsonl",
+      "rows": 26,
+      "sha256": "b53e601fd63141f21d09e5d9db01ce153a1d31e120a78e7439a97689f23f0d2c"
+    },
+    "tasks_train": {
+      "groups": 636,
+      "kind": "verified_tasks",
+      "path": "data/chat54/curriculum/train.jsonl",
+      "rows": 639,
+      "sha256": "8952a3162dab7ee09ffa834efa5575fb5e78faf681f44ece024db75860125f07"
+    },
+    "tasks_validation": {
+      "groups": 159,
+      "kind": "verified_tasks",
+      "path": "data/chat54/curriculum/validation.jsonl",
+      "rows": 161,
+      "sha256": "afdb4caf96f59451b9ccae5bb660abfc677ecbb293b6b5c620b77bb36f954215"
+    }
+  },
+  "stats": {
+    "general_train": {
+      "equivalence_groups": 91,
+      "families": null,
+      "parent_groups": 91,
+      "rows": 117
+    },
+    "general_validation": {
+      "equivalence_groups": 23,
+      "families": null,
+      "parent_groups": 23,
+      "rows": 26
+    },
+    "tasks_train": {
+      "equivalence_groups": 625,
+      "families": {
+        "add": 59,
+        "ascending": 68,
+        "count": 62,
+        "descending": 68,
+        "gcd": 61,
+        "minmax": 65,
+        "multiply": 64,
+        "reverse": 64,
+        "subtract": 61,
+        "unique": 63
+      },
+      "parent_groups": 632,
+      "rows": 635
+    },
+    "tasks_validation": {
+      "equivalence_groups": 158,
+      "families": {
+        "add": 21,
+        "ascending": 12,
+        "count": 17,
+        "descending": 12,
+        "gcd": 18,
+        "minmax": 15,
+        "multiply": 16,
+        "reverse": 14,
+        "subtract": 19,
+        "unique": 17
+      },
+      "parent_groups": 159,
+      "rows": 161
+    }
+  },
+  "task_family_sampling": "four consecutive families per update, round-robin; ten families equal over five updates; within family shuffled records",
+  "tokenizer_sha256": "dea04ccce16908be18e12410bf44d94b8d636e097491e40fc6283fba3a8ed24a",
+  "validation_selection": "0.5 general token mean + 0.5 macro mean over ten family per-record CE means; candidate eligible only if both components no worse than initial"
+}

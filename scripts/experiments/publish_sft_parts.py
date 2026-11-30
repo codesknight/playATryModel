@@ -10,9 +10,9 @@ REPO = "codesknight/playATryModel"  # 只操作已授权的仓库。
 
 
 def main(publish=False, lesson=53):  # 大状态分8MiB片，单片失败不重传所有成功片。
-    assert lesson in (53, 54), "分片交付仅支持已实现课程"  # 不接受任意目录。
-    tag = "lesson53-sft-pilot" if lesson == 53 else "lesson54-pretrain-mix-pilot"  # 新语言阶段不覆盖SFT版本。
-    stage = "Chinese SFT" if lesson == 53 else "mixed Chinese language pretraining"  # 如实标明阶段。
+    assert lesson in (53, 54, 55), "分片交付仅支持已实现课程"  # 不接受任意目录。
+    tag = {53: "lesson53-sft-pilot", 54: "lesson54-pretrain-mix-pilot", 55: "lesson55-balanced-sft-pilot"}[lesson]  # 每阶段独立公开标签。
+    stage = {53: "Chinese SFT", 54: "mixed Chinese language pretraining", 55: "balanced general and verified-task SFT"}[lesson]  # 如实标明阶段。
     os.environ["GIT_TERMINAL_PROMPT"], os.environ["GCM_INTERACTIVE"] = "0", "Never"  # 不弹凭据窗口。
     result = subprocess.run(["git", "-c", "credential.interactive=false", "credential", "fill"], input="protocol=https\nhost=github.com\n\n", text=True, capture_output=True, check=True, timeout=30)  # 复用本仓库已有授权。
     fields = dict(line.split("=", 1) for line in result.stdout.splitlines() if "=" in line)  # 不打印或保存凭据。
@@ -105,6 +105,6 @@ def main(publish=False, lesson=53):  # 大状态分8MiB片，单片失败不重�
 if __name__ == "__main__":  # 导入不会访问凭据。
     parser = argparse.ArgumentParser()  # 显式发布选项。
     parser.add_argument("--publish", action="store_true")  # 默认只上传草稿。
-    parser.add_argument("--lesson", type=int, choices=(53, 54), default=53)  # 每课独立目录与公开标签。
+    parser.add_argument("--lesson", type=int, choices=(53, 54, 55), default=53)  # 每课独立目录与公开标签。
     args = parser.parse_args()  # 明确本次交付课程。
     main(args.publish, args.lesson)  # 网络失败可重跑，不重传成功分片。

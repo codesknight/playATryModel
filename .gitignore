@@ -85,3 +85,7 @@ data/chat54/language_v2/*.npy
 !model/lesson54/
 model/lesson54/*
 !model/lesson54/base_fp16.pt
+
+!model/lesson55/
+model/lesson55/*
+!model/lesson55/chat_fp16.pt

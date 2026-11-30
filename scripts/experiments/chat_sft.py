@@ -16,7 +16,7 @@ def main():  # 支持单问、追问和交互多轮。
     assert 0 < args.max_new_tokens <= 64, "本入口回答长度需在1到64之间"  # 不越过已验证短上下文场景。
     torch.set_num_threads(4)  # CPU模式限制线程。
     state = torch.load(args.model, map_location="cpu", weights_only=True)  # 不载入优化器或训练循环。
-    assert state["format"] == "chat_sft53_inference_v1", "请指定正式SFT推理文件"  # 不混用预训练续写入口。
+    assert state["format"] in ("chat_sft53_inference_v1", "chat_balanced55_inference_v1"), "请指定已验证的SFT推理文件"  # 默认旧课路径不变，新课需明确--model。
     assert state["tokenizer_sha256"] == sha((ROOT / "data/chat48/tokenizer/tokenizer.json").read_bytes()), "词表不匹配"  # 编号必须对应相同文本。
     tokenizer, device = load_tokenizer(), "cuda" if torch.cuda.is_available() else "cpu"  # 没有显卡也能加载约60MB文件。
     model = ChatLM(**state["model_config"]).to(device)  # 主存储使用FP32，导出文件是FP16。

@@ -101,5 +101,17 @@
     "new_tasks_sft_trained": false,
     "inference_bytes": 60078933,
     "full_state_delivery": "GitHub Release lesson54-pretrain-mix-pilot; 8MiB verified parts, best=last alias"
+  },
+  "actual_30m_balanced55": {
+    "report": "docs/training_runs/lesson55.json",
+    "source_pretrain_updates": 3020,
+    "sft_completed_updates": 500,
+    "sft_best_update": 200,
+    "general_validation_ce": 4.717134885138866,
+    "tasks_validation_macro_record_ce": 1.6909992549419244,
+    "inference_bytes": 60079061,
+    "stage_seconds": 147.5100253999699,
+    "stage": "balanced_sft_pilot_not_chat_acceptance",
+    "full_state_delivery": "GitHub Release lesson55-balanced-sft-pilot; best200 and last500 separate verified parts"
   }
 }

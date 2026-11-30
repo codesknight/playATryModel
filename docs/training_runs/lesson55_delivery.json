@@ -1,0 +1,13 @@
+{
+  "offline_reconstruction": {
+    "best_train.pt": {
+      "bytes": 360412347,
+      "sha256": "c41d57020c11b24485b591701960bb0bc7c3c34e3d190da552f9057ac5969fe8"
+    },
+    "last_train.pt": {
+      "bytes": 360412347,
+      "sha256": "00a2414e1e233a94ab717c4b093ffa1746591f42964ac9411b50c5b18d44be22"
+    }
+  },
+  "public_probe": "pending_publication"
+}

@@ -1,0 +1,7 @@
+{
+  "formal_checkpoint_sha256_unchanged": "00a2414e1e233a94ab717c4b093ffa1746591f42964ac9411b50c5b18d44be22",
+  "formal_checkpoint_step": 500,
+  "max_parameter_abs_diff": 0.0,
+  "optimizer_scaler_sampler_equal": true,
+  "verification_copy_updates": 2
+}

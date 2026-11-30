@@ -1,0 +1,708 @@
+{
+  "draft": true,
+  "files": {
+    "best_train.pt": {
+      "bytes": 360412347,
+      "parts": [
+        {
+          "asset_id": 811435993,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m001",
+          "remote_digest": "sha256:7009dd7c11a71937431f5b4fcad00ae736148fa2848c2e364e3bf89fb17339ed",
+          "sha256": "7009dd7c11a71937431f5b4fcad00ae736148fa2848c2e364e3bf89fb17339ed",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m001"
+        },
+        {
+          "asset_id": 811436058,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m002",
+          "remote_digest": "sha256:a81d4e28468011934fd62bf1fe082412e1585d3cf2ffcd0ca09dc88af04d2927",
+          "sha256": "a81d4e28468011934fd62bf1fe082412e1585d3cf2ffcd0ca09dc88af04d2927",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m002"
+        },
+        {
+          "asset_id": 811436060,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m003",
+          "remote_digest": "sha256:898923345c911966684b836e7695ae744265eb7656fb5bc1ad0db38ce7fbd2c2",
+          "sha256": "898923345c911966684b836e7695ae744265eb7656fb5bc1ad0db38ce7fbd2c2",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m003"
+        },
+        {
+          "asset_id": 811436122,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m004",
+          "remote_digest": "sha256:707f5b6c52944ec96f7569cc79dcf4b4afe104647653dc81658e31da91f26701",
+          "sha256": "707f5b6c52944ec96f7569cc79dcf4b4afe104647653dc81658e31da91f26701",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m004"
+        },
+        {
+          "asset_id": 811436175,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m005",
+          "remote_digest": "sha256:4d695aa2503251700f8136786e19f03939ea7eb27e5384806613c31acbdeaa4e",
+          "sha256": "4d695aa2503251700f8136786e19f03939ea7eb27e5384806613c31acbdeaa4e",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m005"
+        },
+        {
+          "asset_id": 811436186,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m006",
+          "remote_digest": "sha256:418f91dce9515e7a2f020bfea524e01cd85089f283d1f3724afd30acfff594e3",
+          "sha256": "418f91dce9515e7a2f020bfea524e01cd85089f283d1f3724afd30acfff594e3",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m006"
+        },
+        {
+          "asset_id": 811436212,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m007",
+          "remote_digest": "sha256:7319740d9374614b4c72afadc64284dd74842aa54c075038749f1dd48b27ff18",
+          "sha256": "7319740d9374614b4c72afadc64284dd74842aa54c075038749f1dd48b27ff18",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m007"
+        },
+        {
+          "asset_id": 811436260,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m008",
+          "remote_digest": "sha256:e4e27d7e2cd59808089b01de4cb4570b21811295833b37f93e21e2b2f0a01c40",
+          "sha256": "e4e27d7e2cd59808089b01de4cb4570b21811295833b37f93e21e2b2f0a01c40",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m008"
+        },
+        {
+          "asset_id": 811436271,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m009",
+          "remote_digest": "sha256:fe1c1cdab66f50d3c5e9b3f1fd0d28c2a533f50e1b8d630473f29474507be7c3",
+          "sha256": "fe1c1cdab66f50d3c5e9b3f1fd0d28c2a533f50e1b8d630473f29474507be7c3",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m009"
+        },
+        {
+          "asset_id": 811436298,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m010",
+          "remote_digest": "sha256:479575d917c13db16cc36dfa7d47b6434b21810db71c7a9442c891cc899657e3",
+          "sha256": "479575d917c13db16cc36dfa7d47b6434b21810db71c7a9442c891cc899657e3",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m010"
+        },
+        {
+          "asset_id": 811436340,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m011",
+          "remote_digest": "sha256:65eab8f7f8714c657c075ec2565c996b3e6262fc228a372bef5404c32415567f",
+          "sha256": "65eab8f7f8714c657c075ec2565c996b3e6262fc228a372bef5404c32415567f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m011"
+        },
+        {
+          "asset_id": 811436359,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m012",
+          "remote_digest": "sha256:cd216d8d7f68c1e42054799490d17dcafcd3b4bec2f7a6a4591ca1906f2f5e65",
+          "sha256": "cd216d8d7f68c1e42054799490d17dcafcd3b4bec2f7a6a4591ca1906f2f5e65",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m012"
+        },
+        {
+          "asset_id": 811436446,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m013",
+          "remote_digest": "sha256:6c26558d6b69ae56b3d5f3d529b81e202304b57df0bd86c6e13147048c1695e8",
+          "sha256": "6c26558d6b69ae56b3d5f3d529b81e202304b57df0bd86c6e13147048c1695e8",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m013"
+        },
+        {
+          "asset_id": 811436561,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m014",
+          "remote_digest": "sha256:56cb576b0f3390e781b4f6d91ccf50f3208f61051500fdf18ef346347b0bbbe7",
+          "sha256": "56cb576b0f3390e781b4f6d91ccf50f3208f61051500fdf18ef346347b0bbbe7",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m014"
+        },
+        {
+          "asset_id": 811436671,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m015",
+          "remote_digest": "sha256:0e033aa20dacc3c334a22a8f7e4a457a9a0cd55ac319261946312904a0b6c020",
+          "sha256": "0e033aa20dacc3c334a22a8f7e4a457a9a0cd55ac319261946312904a0b6c020",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m015"
+        },
+        {
+          "asset_id": 811436729,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m016",
+          "remote_digest": "sha256:235b8c979112e1bbc83ccfded8557cc5edfd14aa7e0efafe61c8c5b8718913c5",
+          "sha256": "235b8c979112e1bbc83ccfded8557cc5edfd14aa7e0efafe61c8c5b8718913c5",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m016"
+        },
+        {
+          "asset_id": 811436812,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m017",
+          "remote_digest": "sha256:4c74cda0406459fd4c3a6550540e13cd9fc8186f43c5242d16f5e4f175b0a4ec",
+          "sha256": "4c74cda0406459fd4c3a6550540e13cd9fc8186f43c5242d16f5e4f175b0a4ec",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m017"
+        },
+        {
+          "asset_id": 811436814,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m018",
+          "remote_digest": "sha256:3827722d2f9f09cab228778ac9dd8a7688ffc7438b6ba19c0ca627cd6dddaf18",
+          "sha256": "3827722d2f9f09cab228778ac9dd8a7688ffc7438b6ba19c0ca627cd6dddaf18",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m018"
+        },
+        {
+          "asset_id": 811436871,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m019",
+          "remote_digest": "sha256:27e4dbe36f57022db84f017b9d0bbec5e36db1624424c33f9f4cbe918f3f201e",
+          "sha256": "27e4dbe36f57022db84f017b9d0bbec5e36db1624424c33f9f4cbe918f3f201e",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m019"
+        },
+        {
+          "asset_id": 811436926,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m020",
+          "remote_digest": "sha256:f91f77f74e1eff88823e025682dc1e2c925bdfba30af83d6e9d373a0870a7c2f",
+          "sha256": "f91f77f74e1eff88823e025682dc1e2c925bdfba30af83d6e9d373a0870a7c2f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m020"
+        },
+        {
+          "asset_id": 811436933,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m021",
+          "remote_digest": "sha256:807c6bad6a96792005aebfc4dfe2269455134f60f7b9cdfaffd9a9649812d6cf",
+          "sha256": "807c6bad6a96792005aebfc4dfe2269455134f60f7b9cdfaffd9a9649812d6cf",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m021"
+        },
+        {
+          "asset_id": 811436984,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m022",
+          "remote_digest": "sha256:ae247c51da2fa140b0e88aeb38d352409238aeca8ae39acf5d765d0d853d58ac",
+          "sha256": "ae247c51da2fa140b0e88aeb38d352409238aeca8ae39acf5d765d0d853d58ac",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m022"
+        },
+        {
+          "asset_id": 811437047,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m023",
+          "remote_digest": "sha256:a1883d2404e590029cfde7090ddd0efce3029203bb47be7c3481acdb986e0d89",
+          "sha256": "a1883d2404e590029cfde7090ddd0efce3029203bb47be7c3481acdb986e0d89",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m023"
+        },
+        {
+          "asset_id": 811437078,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m024",
+          "remote_digest": "sha256:70825ad691b0b3f7b026a0381b68114b9be30bc14f861539c762f6e9af1cf0da",
+          "sha256": "70825ad691b0b3f7b026a0381b68114b9be30bc14f861539c762f6e9af1cf0da",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m024"
+        },
+        {
+          "asset_id": 811437080,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m025",
+          "remote_digest": "sha256:a932d61bb246d0e2980e35211ffb72e2c1d1a4c2fde5b193a25e75809d19f67b",
+          "sha256": "a932d61bb246d0e2980e35211ffb72e2c1d1a4c2fde5b193a25e75809d19f67b",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m025"
+        },
+        {
+          "asset_id": 811437160,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m026",
+          "remote_digest": "sha256:88fea0a16ce5485b87d1f96b897f4205126eb9a88013c5c04affbe6c4351a3ee",
+          "sha256": "88fea0a16ce5485b87d1f96b897f4205126eb9a88013c5c04affbe6c4351a3ee",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m026"
+        },
+        {
+          "asset_id": 811437201,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m027",
+          "remote_digest": "sha256:73cdc44ff2fcc8c2913837824e3d0a9de3f97d2ed6026c1840ea7825b7138e8d",
+          "sha256": "73cdc44ff2fcc8c2913837824e3d0a9de3f97d2ed6026c1840ea7825b7138e8d",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m027"
+        },
+        {
+          "asset_id": 811437204,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m028",
+          "remote_digest": "sha256:5675f99dd96370ca00cc69e9b6162e53dd0666798cdc59e24a5e6e944e11940c",
+          "sha256": "5675f99dd96370ca00cc69e9b6162e53dd0666798cdc59e24a5e6e944e11940c",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m028"
+        },
+        {
+          "asset_id": 811437263,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m029",
+          "remote_digest": "sha256:52a1d1cbdc7b553c4c767530ef3b968b3d86ebfd14e23315bc82dbb1c4355a34",
+          "sha256": "52a1d1cbdc7b553c4c767530ef3b968b3d86ebfd14e23315bc82dbb1c4355a34",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m029"
+        },
+        {
+          "asset_id": 811437319,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m030",
+          "remote_digest": "sha256:615c3967d6657a84baa23a9e597e90fb50266c8a1581c880210242158b3daefc",
+          "sha256": "615c3967d6657a84baa23a9e597e90fb50266c8a1581c880210242158b3daefc",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m030"
+        },
+        {
+          "asset_id": 811437393,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m031",
+          "remote_digest": "sha256:7f6960d4d6bc67d33603e0bd393d70ec13972998316c69b1933b7e3d4c6e66ca",
+          "sha256": "7f6960d4d6bc67d33603e0bd393d70ec13972998316c69b1933b7e3d4c6e66ca",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m031"
+        },
+        {
+          "asset_id": 811437394,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m032",
+          "remote_digest": "sha256:98c75b73eb27b12ac04d04176643c57badc5447e061cccc009a4b6d765c4c35f",
+          "sha256": "98c75b73eb27b12ac04d04176643c57badc5447e061cccc009a4b6d765c4c35f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m032"
+        },
+        {
+          "asset_id": 811437454,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m033",
+          "remote_digest": "sha256:c4e619ecdff6190841717ab06b12a4b0ab32def107ef423118e71518ea85d319",
+          "sha256": "c4e619ecdff6190841717ab06b12a4b0ab32def107ef423118e71518ea85d319",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m033"
+        },
+        {
+          "asset_id": 811437512,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m034",
+          "remote_digest": "sha256:826b35e9cbe392a5e60ec6b7b9a46462a2c919cd17d2f9e3a8b2683eb9a2a541",
+          "sha256": "826b35e9cbe392a5e60ec6b7b9a46462a2c919cd17d2f9e3a8b2683eb9a2a541",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m034"
+        },
+        {
+          "asset_id": 811437525,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m035",
+          "remote_digest": "sha256:63c89bdab8f4e77178fe0df8e218bf56639cc0b804948b4499a6ee89769faec3",
+          "sha256": "63c89bdab8f4e77178fe0df8e218bf56639cc0b804948b4499a6ee89769faec3",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m035"
+        },
+        {
+          "asset_id": 811437619,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m036",
+          "remote_digest": "sha256:ebea4b6d16bb1d34029e0e7b1ac4b3542b2d28e57abfbc6e1cc95617a58bb805",
+          "sha256": "ebea4b6d16bb1d34029e0e7b1ac4b3542b2d28e57abfbc6e1cc95617a58bb805",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m036"
+        },
+        {
+          "asset_id": 811437647,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m037",
+          "remote_digest": "sha256:9526884e4f6557895a5444c561aeb5000f2760a7dc55fceeb39359735e30d85c",
+          "sha256": "9526884e4f6557895a5444c561aeb5000f2760a7dc55fceeb39359735e30d85c",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m037"
+        },
+        {
+          "asset_id": 811437678,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m038",
+          "remote_digest": "sha256:231b58d8b8c9267297091999d56f7f6fb4081b30e550a68997bcc1ce0ec117d4",
+          "sha256": "231b58d8b8c9267297091999d56f7f6fb4081b30e550a68997bcc1ce0ec117d4",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m038"
+        },
+        {
+          "asset_id": 811437785,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m039",
+          "remote_digest": "sha256:b45b55db7f938f37a3b79af0c7d85877b5698f1461c8db63a9a13f0b23e20e7f",
+          "sha256": "b45b55db7f938f37a3b79af0c7d85877b5698f1461c8db63a9a13f0b23e20e7f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m039"
+        },
+        {
+          "asset_id": 811437784,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m040",
+          "remote_digest": "sha256:7492f8ac716b9312de844d569f2e42bb64401ef364db1ac3e07d8aa18459934c",
+          "sha256": "7492f8ac716b9312de844d569f2e42bb64401ef364db1ac3e07d8aa18459934c",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m040"
+        },
+        {
+          "asset_id": 811437860,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m041",
+          "remote_digest": "sha256:a6e6511aaa6f5326d45d3bd515551c6e7610930e1c4561140f85e16e55052580",
+          "sha256": "a6e6511aaa6f5326d45d3bd515551c6e7610930e1c4561140f85e16e55052580",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m041"
+        },
+        {
+          "asset_id": 811437869,
+          "bytes": 8388608,
+          "name": "best_train.pt.part8m042",
+          "remote_digest": "sha256:3062884dafe72753d127748927e29345959f43c65bc2f86c3850361dd318ee0f",
+          "sha256": "3062884dafe72753d127748927e29345959f43c65bc2f86c3850361dd318ee0f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m042"
+        },
+        {
+          "asset_id": 811437894,
+          "bytes": 8090811,
+          "name": "best_train.pt.part8m043",
+          "remote_digest": "sha256:2442157d9cbf75fc55970ac2286cb199c231bfef20fd6b88076d8b5192a4a222",
+          "sha256": "2442157d9cbf75fc55970ac2286cb199c231bfef20fd6b88076d8b5192a4a222",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/best_train.pt.part8m043"
+        }
+      ],
+      "sha256": "c41d57020c11b24485b591701960bb0bc7c3c34e3d190da552f9057ac5969fe8"
+    },
+    "last_train.pt": {
+      "bytes": 360412347,
+      "parts": [
+        {
+          "asset_id": 811433941,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m001",
+          "remote_digest": "sha256:c988a174c6e97c16317465d666744dd340f2844f9a9922e1eb611adb49d5cc25",
+          "sha256": "c988a174c6e97c16317465d666744dd340f2844f9a9922e1eb611adb49d5cc25",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m001"
+        },
+        {
+          "asset_id": 811433943,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m002",
+          "remote_digest": "sha256:8422f24ea332e29093697d2baf46de7fdd36dd6c0deadbcf749b6dde61e5c706",
+          "sha256": "8422f24ea332e29093697d2baf46de7fdd36dd6c0deadbcf749b6dde61e5c706",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m002"
+        },
+        {
+          "asset_id": 811433942,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m003",
+          "remote_digest": "sha256:5ac67b876e78c9d7d7ee8928958d2fb7cbecc85c2fcb20e78a6c62d8a511cbe2",
+          "sha256": "5ac67b876e78c9d7d7ee8928958d2fb7cbecc85c2fcb20e78a6c62d8a511cbe2",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m003"
+        },
+        {
+          "asset_id": 811434102,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m004",
+          "remote_digest": "sha256:048521f88a0377102d6f5a59b0123a8a903eda01b1fce8810112d7f7364aaeee",
+          "sha256": "048521f88a0377102d6f5a59b0123a8a903eda01b1fce8810112d7f7364aaeee",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m004"
+        },
+        {
+          "asset_id": 811434101,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m005",
+          "remote_digest": "sha256:da8c8643691ecd837bd3d609b65b6e5e0de3737ebfa7b7ae1786d6152fed1ce8",
+          "sha256": "da8c8643691ecd837bd3d609b65b6e5e0de3737ebfa7b7ae1786d6152fed1ce8",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m005"
+        },
+        {
+          "asset_id": 811434203,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m006",
+          "remote_digest": "sha256:e2367b04f5824d418b84a27ca526439fae6c279a6919ccdf90c9e7ddf83753fe",
+          "sha256": "e2367b04f5824d418b84a27ca526439fae6c279a6919ccdf90c9e7ddf83753fe",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m006"
+        },
+        {
+          "asset_id": 811434207,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m007",
+          "remote_digest": "sha256:db78079aa754b6c1879bb399a0616c7be3e37b72561d1b8c2ca6726d94928e34",
+          "sha256": "db78079aa754b6c1879bb399a0616c7be3e37b72561d1b8c2ca6726d94928e34",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m007"
+        },
+        {
+          "asset_id": 811434235,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m008",
+          "remote_digest": "sha256:8300b64003bca7b06213beaebadbc54d0b55735ad03a1625dc894314688e243c",
+          "sha256": "8300b64003bca7b06213beaebadbc54d0b55735ad03a1625dc894314688e243c",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m008"
+        },
+        {
+          "asset_id": 811434293,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m009",
+          "remote_digest": "sha256:d32922580d201958fbcb31452b0825b3824ad7eb6cade4dc697d3a908ff3435f",
+          "sha256": "d32922580d201958fbcb31452b0825b3824ad7eb6cade4dc697d3a908ff3435f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m009"
+        },
+        {
+          "asset_id": 811434294,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m010",
+          "remote_digest": "sha256:cb96155e1351b8cdb4f67cf48231aa55173a1899f47a22f4b207f12d7e7ca196",
+          "sha256": "cb96155e1351b8cdb4f67cf48231aa55173a1899f47a22f4b207f12d7e7ca196",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m010"
+        },
+        {
+          "asset_id": 811434344,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m011",
+          "remote_digest": "sha256:1a38026361597442880ed28893b2a4f15861069376ca94a57c42f6d8daeffcc9",
+          "sha256": "1a38026361597442880ed28893b2a4f15861069376ca94a57c42f6d8daeffcc9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m011"
+        },
+        {
+          "asset_id": 811434395,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m012",
+          "remote_digest": "sha256:84aa09001d173330f56e1730ca58c91a66529014c1090f7dec29d0169a25f6f2",
+          "sha256": "84aa09001d173330f56e1730ca58c91a66529014c1090f7dec29d0169a25f6f2",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m012"
+        },
+        {
+          "asset_id": 811434438,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m013",
+          "remote_digest": "sha256:52e7173809317b153f8b3878e1a42850cce8d2ed3b8a69d8f0546a52eeacf1e9",
+          "sha256": "52e7173809317b153f8b3878e1a42850cce8d2ed3b8a69d8f0546a52eeacf1e9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m013"
+        },
+        {
+          "asset_id": 811434501,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m014",
+          "remote_digest": "sha256:ca97c541270eb12da601f7bcca8f8d8608bf3cdc70d6077b4e9b0f7c915771ef",
+          "sha256": "ca97c541270eb12da601f7bcca8f8d8608bf3cdc70d6077b4e9b0f7c915771ef",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m014"
+        },
+        {
+          "asset_id": 811434577,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m015",
+          "remote_digest": "sha256:fd3b2b80bcbd7930fe5b7083003e90b924e77f01a917e77374ff3d4d89aecd06",
+          "sha256": "fd3b2b80bcbd7930fe5b7083003e90b924e77f01a917e77374ff3d4d89aecd06",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m015"
+        },
+        {
+          "asset_id": 811434623,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m016",
+          "remote_digest": "sha256:0abc03cc794ea35d9cc095c280dd09c5e8f3df086b157a5c59642841654063e3",
+          "sha256": "0abc03cc794ea35d9cc095c280dd09c5e8f3df086b157a5c59642841654063e3",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m016"
+        },
+        {
+          "asset_id": 811434683,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m017",
+          "remote_digest": "sha256:d381da13b12b8049afc7d7491de3a8f0d6bd2a7c91b45188855db72cc6192fab",
+          "sha256": "d381da13b12b8049afc7d7491de3a8f0d6bd2a7c91b45188855db72cc6192fab",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m017"
+        },
+        {
+          "asset_id": 811434696,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m018",
+          "remote_digest": "sha256:ded4ffbfb0b1687191fa96fcc1a59e35bb36b8c938a1ea541afb673ac4302a5b",
+          "sha256": "ded4ffbfb0b1687191fa96fcc1a59e35bb36b8c938a1ea541afb673ac4302a5b",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m018"
+        },
+        {
+          "asset_id": 811434750,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m019",
+          "remote_digest": "sha256:d0d2f20b64f2f3b609ca014ab1ae1f830d81daf7ac6d65ead4ce88800e1ce4d9",
+          "sha256": "d0d2f20b64f2f3b609ca014ab1ae1f830d81daf7ac6d65ead4ce88800e1ce4d9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m019"
+        },
+        {
+          "asset_id": 811434818,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m020",
+          "remote_digest": "sha256:5f1f4a34fc887b6f6707a7e955d8eaf422f34b0047dbd226405359617056b249",
+          "sha256": "5f1f4a34fc887b6f6707a7e955d8eaf422f34b0047dbd226405359617056b249",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m020"
+        },
+        {
+          "asset_id": 811434829,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m021",
+          "remote_digest": "sha256:d80f6e99b9f7a6968799eb9700a68427f3f636ad05a0066224016b53e4798dd5",
+          "sha256": "d80f6e99b9f7a6968799eb9700a68427f3f636ad05a0066224016b53e4798dd5",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m021"
+        },
+        {
+          "asset_id": 811434868,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m022",
+          "remote_digest": "sha256:3e52c1361c10b1549ae467bebf286938ad3858ba3875456ac85dae8739cf2398",
+          "sha256": "3e52c1361c10b1549ae467bebf286938ad3858ba3875456ac85dae8739cf2398",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m022"
+        },
+        {
+          "asset_id": 811434937,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m023",
+          "remote_digest": "sha256:c54e5ab9f2b5619658e8c1f978bebb08c1e88e80ef7b6122fe874a6b4be6c7cf",
+          "sha256": "c54e5ab9f2b5619658e8c1f978bebb08c1e88e80ef7b6122fe874a6b4be6c7cf",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m023"
+        },
+        {
+          "asset_id": 811434966,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m024",
+          "remote_digest": "sha256:ad2b37f3c6fc0c2fbc9988c1a178852c3afed6596b445a7fbdda54d3a05f7bcd",
+          "sha256": "ad2b37f3c6fc0c2fbc9988c1a178852c3afed6596b445a7fbdda54d3a05f7bcd",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m024"
+        },
+        {
+          "asset_id": 811435059,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m025",
+          "remote_digest": "sha256:1aeaa5b3aae83e71d9d573b3f43bb8d596382d30bbe54117b3d558b8d13c6b03",
+          "sha256": "1aeaa5b3aae83e71d9d573b3f43bb8d596382d30bbe54117b3d558b8d13c6b03",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m025"
+        },
+        {
+          "asset_id": 811435084,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m026",
+          "remote_digest": "sha256:bc7b7f7d65d8af91d554e28243b5b4a18b14ec25e393423b7268529eb3dc6108",
+          "sha256": "bc7b7f7d65d8af91d554e28243b5b4a18b14ec25e393423b7268529eb3dc6108",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m026"
+        },
+        {
+          "asset_id": 811435151,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m027",
+          "remote_digest": "sha256:9469b1eb5d37c0cdefd46162fc189ee240bfb1604542885aa98cb0fb1e3c9f9a",
+          "sha256": "9469b1eb5d37c0cdefd46162fc189ee240bfb1604542885aa98cb0fb1e3c9f9a",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m027"
+        },
+        {
+          "asset_id": 811435197,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m028",
+          "remote_digest": "sha256:9d889f3a5cc2172b13642e516adc25d92ff163354331313f7fd7806f4f22390f",
+          "sha256": "9d889f3a5cc2172b13642e516adc25d92ff163354331313f7fd7806f4f22390f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m028"
+        },
+        {
+          "asset_id": 811435280,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m029",
+          "remote_digest": "sha256:dcc122b6aaf76cf7219f06e35e401c917b401af98e13ff7054028521595efddc",
+          "sha256": "dcc122b6aaf76cf7219f06e35e401c917b401af98e13ff7054028521595efddc",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m029"
+        },
+        {
+          "asset_id": 811435299,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m030",
+          "remote_digest": "sha256:257a21205235a01e0cb03075108c86920eacc7659d8235fe11be52d844c1be74",
+          "sha256": "257a21205235a01e0cb03075108c86920eacc7659d8235fe11be52d844c1be74",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m030"
+        },
+        {
+          "asset_id": 811435339,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m031",
+          "remote_digest": "sha256:5357adf7d103d143a5c7a5c89b1a153430a4f9033a02e4d1404ab14970fe73a9",
+          "sha256": "5357adf7d103d143a5c7a5c89b1a153430a4f9033a02e4d1404ab14970fe73a9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m031"
+        },
+        {
+          "asset_id": 811435431,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m032",
+          "remote_digest": "sha256:9555a30f40fc393573c32d5b561996ee98af248af21116d1ef7cff83dd8a8047",
+          "sha256": "9555a30f40fc393573c32d5b561996ee98af248af21116d1ef7cff83dd8a8047",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m032"
+        },
+        {
+          "asset_id": 811435437,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m033",
+          "remote_digest": "sha256:e8377689154648cc7ee73b922c4f3efecb98507b16917a5ae88c7359ae4b9878",
+          "sha256": "e8377689154648cc7ee73b922c4f3efecb98507b16917a5ae88c7359ae4b9878",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m033"
+        },
+        {
+          "asset_id": 811435477,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m034",
+          "remote_digest": "sha256:c539f0d6d152e9daa8ce238420fed55685b48738717074af597ba989a65ac223",
+          "sha256": "c539f0d6d152e9daa8ce238420fed55685b48738717074af597ba989a65ac223",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m034"
+        },
+        {
+          "asset_id": 811435561,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m035",
+          "remote_digest": "sha256:27918310e819222103d28861652662eed0866e6cfddc83dad237d035e37f41ad",
+          "sha256": "27918310e819222103d28861652662eed0866e6cfddc83dad237d035e37f41ad",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m035"
+        },
+        {
+          "asset_id": 811435573,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m036",
+          "remote_digest": "sha256:2a0c3c8051a82ae87a9b8666a456416aedeeb048246af0781d9c8f178c436eff",
+          "sha256": "2a0c3c8051a82ae87a9b8666a456416aedeeb048246af0781d9c8f178c436eff",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m036"
+        },
+        {
+          "asset_id": 811435610,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m037",
+          "remote_digest": "sha256:926cd8539ca38bef7e6adeaad2fe4c3e4bfeb40306744f02e00de60c9fb978e3",
+          "sha256": "926cd8539ca38bef7e6adeaad2fe4c3e4bfeb40306744f02e00de60c9fb978e3",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m037"
+        },
+        {
+          "asset_id": 811435670,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m038",
+          "remote_digest": "sha256:b27ed1ead7e934fdeb3df7d2b2066d5b53f3cd437d416d296126a1a5065fe48f",
+          "sha256": "b27ed1ead7e934fdeb3df7d2b2066d5b53f3cd437d416d296126a1a5065fe48f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m038"
+        },
+        {
+          "asset_id": 811435691,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m039",
+          "remote_digest": "sha256:5de3f04927820746b798f808720c7d3aa776d728a25c87c05fbf35490e8a1506",
+          "sha256": "5de3f04927820746b798f808720c7d3aa776d728a25c87c05fbf35490e8a1506",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m039"
+        },
+        {
+          "asset_id": 811435710,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m040",
+          "remote_digest": "sha256:f5a78f6f57cf783ba0e5c7106d0cc1a68a7c344038263139cf7788fd05997495",
+          "sha256": "f5a78f6f57cf783ba0e5c7106d0cc1a68a7c344038263139cf7788fd05997495",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m040"
+        },
+        {
+          "asset_id": 811435825,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m041",
+          "remote_digest": "sha256:72a280c8d09e99bb36e974d1dbb32299c2a8623772f1a5baa1204b6016345ef5",
+          "sha256": "72a280c8d09e99bb36e974d1dbb32299c2a8623772f1a5baa1204b6016345ef5",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m041"
+        },
+        {
+          "asset_id": 811435872,
+          "bytes": 8388608,
+          "name": "last_train.pt.part8m042",
+          "remote_digest": "sha256:0d962a0a043a56cff0c5cf2c6646da361d2040e7f4da883701d0cde8fdf9546d",
+          "sha256": "0d962a0a043a56cff0c5cf2c6646da361d2040e7f4da883701d0cde8fdf9546d",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m042"
+        },
+        {
+          "asset_id": 811435956,
+          "bytes": 8090811,
+          "name": "last_train.pt.part8m043",
+          "remote_digest": "sha256:b3a24f8d231f1c9ea6afa15a8e1e5980fea35b1e08a43fc20a97e4139306de7a",
+          "sha256": "b3a24f8d231f1c9ea6afa15a8e1e5980fea35b1e08a43fc20a97e4139306de7a",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/untagged-20df0f6dad05b753f245/last_train.pt.part8m043"
+        }
+      ],
+      "sha256": "00a2414e1e233a94ab717c4b093ffa1746591f42964ac9411b50c5b18d44be22"
+    }
+  },
+  "format": "chat_model_release_parts_v1",
+  "tag": "lesson55-balanced-sft-pilot",
+  "url": "https://github.com/codesknight/playATryModel/releases/tag/lesson55-balanced-sft-pilot"
+}
