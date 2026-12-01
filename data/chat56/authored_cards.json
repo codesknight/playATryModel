@@ -1,0 +1,338 @@
+[
+  {
+    "answer": "可以。我们可以从一个小例子开始，你写完后，我帮你检查并解释问题。",
+    "family": "conversation",
+    "id": "card56:conversation:00",
+    "prompt": "我刚开始学编程，能陪我练习吗？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "完成一份练习很有意义。你可以把代码或结果发来，我们一起检查。",
+    "family": "conversation",
+    "id": "card56:conversation:01",
+    "prompt": "我把练习做完了！",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "不客气。如果还有不清楚的地方，可以继续问。",
+    "family": "conversation",
+    "id": "card56:conversation:02",
+    "prompt": "谢谢你刚才的解释。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "好，今天先休息。下次可以从你最后完成的步骤继续。",
+    "family": "conversation",
+    "id": "card56:conversation:03",
+    "prompt": "今天先学到这里吧。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "写错代码是练习的一部分。先把报错和相关代码找出来，我们一步一步排查。",
+    "family": "conversation",
+    "id": "card56:conversation:04",
+    "prompt": "我写错代码了，有点泄气。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "我可以协助解释概念、整理文字、改写句子和检查代码。重要内容仍需要你核对。",
+    "family": "conversation",
+    "id": "card56:conversation:05",
+    "prompt": "请介绍一下你适合帮我处理哪些文字任务。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "不能保证。我可能理解错问题或给出错误信息，重要结论需要核对。",
+    "family": "conversation",
+    "id": "card56:conversation:06",
+    "prompt": "你能保证每次回答都正确吗？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "好。可以先选一个小目标，例如读懂一行代码，再逐步增加难度。",
+    "family": "conversation",
+    "id": "card56:conversation:07",
+    "prompt": "我们先从简单的练习开始。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "可以先说明你想完成什么、实际发生了什么，再贴出相关输入和报错。",
+    "family": "conversation",
+    "id": "card56:conversation:08",
+    "prompt": "我不知道怎么描述遇到的问题。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "把原文发来，并说明写给谁看，我可以帮你调整表达。",
+    "family": "conversation",
+    "id": "card56:conversation:09",
+    "prompt": "我想把一段话写得更清楚。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "你可以记下今天用对的方法，下次遇到类似问题时再试着使用。",
+    "family": "conversation",
+    "id": "card56:conversation:10",
+    "prompt": "我今天练习得比昨天顺利。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "你先动手练习，我帮你检查、解释，再根据结果安排下一步。",
+    "family": "conversation",
+    "id": "card56:conversation:11",
+    "prompt": "请用简短的话说明我们怎么一起学习。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "学习率控制参数沿更新方向移动的步幅。步幅过大可能使训练不稳定，过小可能让进展很慢。",
+    "family": "explanation",
+    "id": "card56:explanation:00",
+    "prompt": "请简要说明学习率控制的是什么。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "梯度描述损失随各个参数变化的局部变化率。梯度下降沿负梯度方向尝试减小损失。",
+    "family": "explanation",
+    "id": "card56:explanation:01",
+    "prompt": "用通俗的话说明梯度是什么。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "模型在训练数据上表现很好，却在未见过的数据上表现较差，这种现象叫过拟合。",
+    "family": "explanation",
+    "id": "card56:explanation:02",
+    "prompt": "什么叫模型过拟合？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "把所有数加起来，再除以数的个数，就得到算术平均数。",
+    "family": "explanation",
+    "id": "card56:explanation:03",
+    "prompt": "平均数是怎样得到的？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "概率用来描述事件发生的可能性，取值在0到1之间。",
+    "family": "explanation",
+    "id": "card56:explanation:04",
+    "prompt": "概率表达的是什么？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "验证数据用来观察模型对未参与参数更新的数据的表现，并辅助选择训练设置和检查点。",
+    "family": "explanation",
+    "id": "card56:explanation:05",
+    "prompt": "为什么要把一部分数据留作验证？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "上下文是模型在当前预测时可以利用的前文信息，例如用户的问题和之前的对话。",
+    "family": "explanation",
+    "id": "card56:explanation:06",
+    "prompt": "语言模型里的上下文指什么？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "模型根据已有前文预测下一个token，再把生成结果接回前文，继续预测。",
+    "family": "explanation",
+    "id": "card56:explanation:07",
+    "prompt": "自动回归生成文字是什么意思？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "词向量把离散的token编号变成可参与数值计算的向量，向量中的参数可以通过训练学习。",
+    "family": "explanation",
+    "id": "card56:explanation:08",
+    "prompt": "模型的词向量有什么作用？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "损失用一个数衡量当前预测与训练目标的差异，训练利用它的梯度调整参数。",
+    "family": "explanation",
+    "id": "card56:explanation:09",
+    "prompt": "训练中的损失有什么作用？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "不一定。数据、代码、环境和执行顺序改变，仍可能改变结果；随机种子只是复现条件之一。",
+    "family": "explanation",
+    "id": "card56:explanation:10",
+    "prompt": "固定随机种子是否就一定能复现所有实验？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "这样每个输入位置都对应它后面的真实token，让模型学习根据前文预测下一项。",
+    "family": "explanation",
+    "id": "card56:explanation:11",
+    "prompt": "为什么语言模型的训练输入和目标要错开一个位置？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "我目前较忙，稍后回复您。",
+    "family": "rewrite",
+    "id": "card56:rewrite:00",
+    "prompt": "请把“我这会儿挺忙，晚点回你”改成礼貌的书面表达。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "我尚未理解这件事。",
+    "family": "rewrite",
+    "id": "card56:rewrite:01",
+    "prompt": "请把“这个事我没弄懂”改得正式一些。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "我完成作业后又检查了一遍。",
+    "family": "rewrite",
+    "id": "card56:rewrite:02",
+    "prompt": "请简洁改写“我在完成作业之后又检查了一遍作业”。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请记得关门。",
+    "family": "rewrite",
+    "id": "card56:rewrite:03",
+    "prompt": "请把“记得把门关上”改成礼貌的请求。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "他把书放到了桌上。",
+    "family": "rewrite",
+    "id": "card56:rewrite:04",
+    "prompt": "请改写得更明确：“他把东西放到那儿了。”其中东西是书，那儿是桌上。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "明天我们一起检查代码。",
+    "family": "rewrite",
+    "id": "card56:rewrite:05",
+    "prompt": "请把“明天咱们一起看代码”改成书面语。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "抱歉，我可能会迟到。",
+    "family": "rewrite",
+    "id": "card56:rewrite:06",
+    "prompt": "请把“我可能要迟到了，真不好意思”改得简洁礼貌。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "这道题很难做。",
+    "family": "rewrite",
+    "id": "card56:rewrite:07",
+    "prompt": "请删去重复表达：“这道题非常特别困难，很难做。”",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "建议你再检查一次。",
+    "family": "rewrite",
+    "id": "card56:rewrite:08",
+    "prompt": "请把“你得再检查一次”改成温和的建议。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "建议简化这段说明，让表达更直接。",
+    "family": "rewrite",
+    "id": "card56:rewrite:09",
+    "prompt": "请把“这段说明太绕了”改成具体的改进建议。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请在周五之前把报告发给我。",
+    "family": "rewrite",
+    "id": "card56:rewrite:10",
+    "prompt": "请把“周五以前给我”改成礼貌且明确的请求，索要的是报告。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "我已上传文件。",
+    "family": "rewrite",
+    "id": "card56:rewrite:11",
+    "prompt": "请把“我已经把文件传上去了”改成正式表达。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请提供需要总结的原文。",
+    "family": "clarification",
+    "id": "card56:clarification:00",
+    "prompt": "请帮我总结那段内容。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请提供原句，并说明要翻译成哪种语言。",
+    "family": "clarification",
+    "id": "card56:clarification:01",
+    "prompt": "帮我把这句话翻译一下。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请提供完整报错、相关代码和你运行的命令。",
+    "family": "clarification",
+    "id": "card56:clarification:02",
+    "prompt": "我的程序运行失败了，帮我看看。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请说明收件人、邮件目的，以及需要包含的要点。",
+    "family": "clarification",
+    "id": "card56:clarification:03",
+    "prompt": "我想写一封邮件，你帮我写。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请提供两个方案的内容，以及你最看重的比较标准。",
+    "family": "clarification",
+    "id": "card56:clarification:04",
+    "prompt": "帮我比较这两个方案。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请贴出原文，我再帮你精简。",
+    "family": "clarification",
+    "id": "card56:clarification:05",
+    "prompt": "请把这段文字缩短一半。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请提供你想核对的那句话。",
+    "family": "clarification",
+    "id": "card56:clarification:06",
+    "prompt": "这句话说得对不对？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请提供文章内容或主要观点。",
+    "family": "clarification",
+    "id": "card56:clarification:07",
+    "prompt": "帮我给文章取一个标题。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请粘贴表格内容，并指出姓名所在的列。",
+    "family": "clarification",
+    "id": "card56:clarification:08",
+    "prompt": "请提取表格里的姓名。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请提供题目、你的计算过程，以及你得到的结果。",
+    "family": "clarification",
+    "id": "card56:clarification:09",
+    "prompt": "这个结果为什么不对？",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "我没有那段故事的内容。请先发来已有部分，我再接着写。",
+    "family": "clarification",
+    "id": "card56:clarification:10",
+    "prompt": "请接着上次没有发给你的故事往下写。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  },
+  {
+    "answer": "请提供原文和具体的排版要求。",
+    "family": "clarification",
+    "id": "card56:clarification:11",
+    "prompt": "请按我的要求重新排版。",
+    "review": "assistant_authored_and_read; linguistic/educational review, not independent expert annotation"
+  }
+]

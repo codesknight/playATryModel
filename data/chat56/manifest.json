@@ -1,0 +1,112 @@
+{
+  "authored_cards_sha256": "c5547cd5092ed8273969acdd5678cfae9c3633099198c668a65c0be0097c8adb",
+  "files": {
+    "audit_old_train.json": "8635176e202deeb8a93f5690ec41a012d2cd2b6c6f6009d17eb9493073cad740",
+    "general_train.jsonl": "1d17bd1b42587a7c353358bf8785027f64acc00cda041d86fafdddbb1a0e85d4",
+    "general_validation_old.jsonl": "92de7d47328ec6385f237203716118c78e1690414b62f146a0dabe6f6523d739",
+    "new_train.jsonl": "eff4e3f2a9bddbd51ed86bb52d9b59e180e60e3ac50d6d2226ad3ff0ec7da017",
+    "new_validation.jsonl": "daa304aa0eba3ae29ba28f930d7d73290c90e0bf5d132bb5b57775df0e4af123",
+    "tasks_validation_old.jsonl": "a17e4b5916188985ff875b1c3acd40f0580205ddcb3fe008520a0cd1d7b68d7b"
+  },
+  "format": "general_sft56_data_v1",
+  "future_training": "not started; keep old-general, new-general-by-family, and verified-task validation separate; compare same3020 FP32 source, optimizer, LR, sampler, and update budget; do not mix old/new weighted scores across changed scopes",
+  "grouping": "64 fictional scenarios, each shared by four families; 48 individually authored cards; stratified deterministic group holdout; shared templates and lexical items, not unseen-template generalization",
+  "limitations": "small synthetic curriculum; incomplete semantic dedup with inherited data; known development failures informed categories; new holdout is not a blind test; no causal explanation of refusals from keyword counts",
+  "old_validation_sha256": {
+    "general": "92de7d47328ec6385f237203716118c78e1690414b62f146a0dabe6f6523d739",
+    "tasks": "a17e4b5916188985ff875b1c3acd40f0580205ddcb3fe008520a0cd1d7b68d7b"
+  },
+  "parent55_manifest_sha256": "4e40270f1e02a02d4f721fa4c5afc08a910ac5bf701c41519034fea077e690c1",
+  "review_scope": "assistant-authored/read language cards and template review, all deterministic supplied-fact labels checked; no independent human/expert annotation",
+  "stage": "data_preparation_only_no_model_updates",
+  "stats": {
+    "general_train": {
+      "assistant_targets": 7262,
+      "families": {
+        "clarification": 10,
+        "conversation": 10,
+        "explanation": 10,
+        "field_extract": 51,
+        "grounded_qa": 51,
+        "inherited_general": 111,
+        "memory_name": 51,
+        "memory_update": 51,
+        "rewrite": 10
+      },
+      "groups": 177,
+      "max_input_tokens": 112,
+      "records": 355,
+      "signal_conversations": {
+        "不能": 1,
+        "人工智能": 3,
+        "对不起": 0,
+        "抱歉": 1,
+        "无法": 0
+      }
+    },
+    "inherited_after_review": {
+      "assistant_targets": 2241,
+      "families": {
+        "inherited_general": 111
+      },
+      "groups": 86,
+      "max_input_tokens": 97,
+      "records": 111,
+      "signal_conversations": {
+        "不能": 0,
+        "人工智能": 3,
+        "对不起": 0,
+        "抱歉": 0,
+        "无法": 0
+      }
+    },
+    "new_train": {
+      "assistant_targets": 5021,
+      "families": {
+        "clarification": 10,
+        "conversation": 10,
+        "explanation": 10,
+        "field_extract": 51,
+        "grounded_qa": 51,
+        "memory_name": 51,
+        "memory_update": 51,
+        "rewrite": 10
+      },
+      "groups": 91,
+      "max_input_tokens": 112,
+      "records": 244,
+      "signal_conversations": {
+        "不能": 1,
+        "人工智能": 0,
+        "对不起": 0,
+        "抱歉": 1,
+        "无法": 0
+      }
+    },
+    "new_validation": {
+      "assistant_targets": 1204,
+      "families": {
+        "clarification": 2,
+        "conversation": 2,
+        "explanation": 2,
+        "field_extract": 13,
+        "grounded_qa": 13,
+        "memory_name": 13,
+        "memory_update": 13,
+        "rewrite": 2
+      },
+      "groups": 21,
+      "max_input_tokens": 108,
+      "records": 60,
+      "signal_conversations": {
+        "不能": 0,
+        "人工智能": 0,
+        "对不起": 0,
+        "抱歉": 0,
+        "无法": 0
+      }
+    }
+  },
+  "terms": "new cards/templates authored for this project; inherited sources and model retain upstream noncommercial educational research restrictions",
+  "tokenizer_sha256": "dea04ccce16908be18e12410bf44d94b8d636e097491e40fc6283fba3a8ed24a"
+}

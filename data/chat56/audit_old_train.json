@@ -1,0 +1,849 @@
+{
+  "context_tags": {
+    "missing_material_clarification": 17,
+    "other": 73,
+    "text_only_image_boundary": 1
+  },
+  "decisions": {
+    "hold": 5,
+    "keep": 77,
+    "rewrite": 9
+  },
+  "reviews": [
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "1ad1ff19cada8e239cc1aa5acc6741326e7092f06238748061c11b11ebb42db4",
+      "id": "alpaca53:17398",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "ccfd0cd97c1b6757f391e3e2fa468abb2e171de457974e5802380f9596194b6a"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "c12cf06e3d1006ea6623feae0ab25f62c0924730c04e5e7d2ecea802fd241234",
+      "id": "alpaca53:30400",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "daa68dd58459fc93418dd656f3e02090a3fcc91175fa9931c42c51ff680f9a62"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "5434a7d5d612cc375248cd3456e2f31c37fbedc61f25e9a98dfa4e709222a258",
+      "id": "alpaca53:37845",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "0f4d4e49518315bc8614c41242d297b0ef6b994f59e138bf7794eb43c77be8c9"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "307afc702bfffcfa7622524766bcf6cd4857b90d99b837ba9a3427cd6feb2fc2",
+      "id": "alpaca53:09594",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "3428995193c852a17ba33d9df1588cb819c68a9424de2da16ef8b6d3ad122af4"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "keep",
+      "group_id": "b8fdfd824adebcb781809cd7fc0d763a114873575f4d12591ceea817bfdb33ff",
+      "id": "alpaca53:28622",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "69bee55fabd972d3e5b9a7f752167e2d6df989f03d110ab8a86399a86f7cfb3a"
+    },
+    {
+      "context_tag": "other",
+      "decision": "hold",
+      "group_id": "1d422a37aad8632d9e7f259b6abb4abec3d460ab4e70bc79157ee37f36ced976",
+      "id": "alpaca53:39955",
+      "reason": "最接近匹配词的判断标准不明确",
+      "replacement": null,
+      "source_messages_sha256": "81219337f115a34e2b77c122a76dee4a1f796607284c7e3641413da26bf36385"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "bff0e444441e9bf43b368075d4c358c85a883c66616d725599672fef0e5a608d",
+      "id": "alpaca53:23793",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "f0c089665f4f840c454a5ef0d913c4fd16684dcfb599ed1cf366d199aa396750"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "3a9099a6c720c390b5155d93aacf56362ecf015d3a7d8580b13b65a4176b85f3",
+      "id": "alpaca53:02297",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "4a4c61b77d6bff24c1a76f9df33e065b90e62109f3a61b6a2892da5b0cd5b17c"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "keep",
+      "group_id": "583086bf1716a10aedf6333e38e111daf0d397d216afb0de82231d09bcf2a1c5",
+      "id": "alpaca53:01060",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "2b5f63f3af52609f5801e74152c0a315f0ce270e2afc74d12063814415855e98"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "keep",
+      "group_id": "b0a8f9d406da41cd3c36966f49a07ef530421e4923a7b88c9a1056f5321279ef",
+      "id": "alpaca53:18774",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "62cd887fd89a8f8b760df90eb54f18966107f1bf82a4a58be5ff2d6f200dc090"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "keep",
+      "group_id": "b4052d335d100ed7e949d386548cd4a53c029fcaa1b78594d7bead3b20e89500",
+      "id": "alpaca53:47024",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "2cccb22611577b17b9a6b96aeda715a7984bfdfd40814d67cc7e08ea9e9580f9"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "01ca91af89c8f9606054f999d7ed62ce0a82218f1f58feed93a9f8ab946874bd",
+      "id": "alpaca53:30648",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "562fe2c8d89bc8135788ac36d6098e1f763051d67eca7ed3d23a0d7895c70f84"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "rewrite",
+      "group_id": "3258ed557be73889fda520bb97ccf70cde1834bd49e53f7ea4e151bac58d9e49",
+      "id": "alpaca53:05850",
+      "reason": "缩短缺材料措辞或避免唯一性/标准性暗示",
+      "replacement": "请提供已知信息，以及你想验证的问题。",
+      "source_messages_sha256": "6e66f03f45dca667b333fd2dc6f8e3e275c2d4505c5e35c40900e45687acb8fb"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "873a3d19afdec9f475dd515ff654b1e390099c6c8729773882459783c30d1d21",
+      "id": "alpaca53:24214",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "2b61a9d24f49793ed7a0d0dd2c164be0da88c3f2722c3fc41d3118c8bf7775d0"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "rewrite",
+      "group_id": "a65ca150677156a29d7c3b982549cdbfd6cfdb7b2a468bc5efdabe61f8e380ab",
+      "id": "alpaca53:41097",
+      "reason": "缩短缺材料措辞或避免唯一性/标准性暗示",
+      "replacement": "请提供需要检查是否矛盾的文本。",
+      "source_messages_sha256": "c6bca13c05fc728aba3d1abfdc7c6b0da39c7b1d26134ffd6c3f887309e0d1e6"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "4112a8d2dc4561f3a21369dc51016fdea4ac3f9979156b5f0de11845d4328144",
+      "id": "alpaca53:11026",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "8d1afbb6019bf561604f6a514889bd3c873f20cedfd4ddf31d609d40dfd04532"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "rewrite",
+      "group_id": "e43cf8252501178ad237e9ad3e97d18c491d26f9421145b6e647460a94d6c42c",
+      "id": "alpaca53:45620",
+      "reason": "缩短缺材料措辞或避免唯一性/标准性暗示",
+      "replacement": "请提供需要提取重要短语的原文。",
+      "source_messages_sha256": "7ea13598f07183d48ddc85707b2c66e4b5110fec864d37f18e4427d6aa46b6ff"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "b30a92c74c6b58fc1f2812f462935d554869d6a29de52bd12c94bba799716cfd",
+      "id": "alpaca53:09034",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "2f99368a792775fa268b548e1769b1bb403f47206a6748a01c7f8df3f61cfb7d"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "bedc7612ced303156ce939cf356111bfab839ddd3f010f2a10a78b0338ea3fb9",
+      "id": "alpaca53:02657",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "7b461c5fe10340bf5590a6e5cb41323e9782f2899e82db96d41c18bc578df181"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "fc5c25e122e84e74c5d5a243ee5031484cc72b2f96379a1a2c5aa8d2a651995f",
+      "id": "alpaca53:31621",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "31201a008bf1d5fd64e8ea6f31c7908686da99d4d5407ef0dedc1a7e77d042f2"
+    },
+    {
+      "context_tag": "other",
+      "decision": "hold",
+      "group_id": "91f8b04d321dd9d493d754da906439a6047ac4b3277055e4caf43fa256b70c9f",
+      "id": "alpaca53:11115",
+      "reason": "未标出加粗范围且答案主要为英文",
+      "replacement": null,
+      "source_messages_sha256": "f183f8e9d1a59ccb64af3c110a413842dfae27a4567a7114e7c9c3dbdd59f943"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "keep",
+      "group_id": "5de2316f6696109799276ddf42683f6b7e876ec5f88fb8b126733cdcfe29a7dc",
+      "id": "alpaca53:16345",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "57e97da5e94208f12156db016365428d36a3bb027f4acef8f65fd3f97bdd3be0"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "2244bd770b0c30bdbec91824119e5fc79669cb3965a4bb980fae2d36d4ab2ebc",
+      "id": "alpaca53:41810",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "ad89d9fb44746c1bb422cfd8193cb09649002bdb48cd50602b47f93349a65f00"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "47202474d19fc406fa40cba8ce9eacfe298095eedad0e59b13e1371005dca000",
+      "id": "alpaca53:19010",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "23f75495723d84f7c7db99189ecf8f6a75a2141ac71fed6061f0a73871c7e223"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "9e5d97e3f294485820adc0fef9dc6b0eb1e27f1a66a09380641e2ee15d4271ac",
+      "id": "alpaca53:31107",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "a2fa2dbf6c09331932677edc17997021fffabc8cbfae9fd30f561b299b6857c3"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "267d93c60eb48da8340f7ccda358eba1ce45e4eb12dd4371dd64a076cf4e943b",
+      "id": "alpaca53:31186",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "48a3f5661d168ec6b1ae67fc236c42ede5cff3c67adf061a6e779dd3e5409ecd"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "2b93f450f3ad17c477db9125f7b723441a628307ef60c0e17c0c6306cd640ef0",
+      "id": "alpaca53:01427",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "7e3fe894291bd7dc310693124c2e7c090c08d597ebcdd78e9b435a8afa9a7d0c"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "rewrite",
+      "group_id": "295883e2e14f02ad86cea3b2eaa6830c99a31293e6723c8237fe480a0fff18d2",
+      "id": "alpaca53:35302",
+      "reason": "缩短缺材料措辞或避免唯一性/标准性暗示",
+      "replacement": "请提供文章正文，我再帮你写一句适合作为推文的概括。",
+      "source_messages_sha256": "bfdf5b752b8e252cc7c19e8ffd10cf6230d618a9b73ea26482c8075f6e32aa84"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "130206949d03bb62f6171070f7d58d64bd57b92163c518b1782e83633c91b5ec",
+      "id": "alpaca53:14229",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "5537a8f7b213aa830adb762b41a8f87eb9802936742a6f91e39191d637973958"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "d77bb58eb0037783f75269f222ce32ac72471b39fa8d63e4966fa98ee19ee01e",
+      "id": "alpaca53:14347",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "9a6f325414d2b704aeaf2fb6395265b4df09e006b9736b668f271e75dec703c5"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "keep",
+      "group_id": "73ae527abc4fce7bfb5727f16152866e44119a473a39c6c6d842b45d302ebe63",
+      "id": "alpaca53:48494",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "9579c619eb2d20832cbd588fd84a03319f8a0d31aea32db7e0b4c74f05b197b3"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "56bd2935c856162ef75afc4abc5b4986fb71a4b01295c604aff9b7bc950bd664",
+      "id": "alpaca53:37097",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "16003e5ebbc5a7a7dd130188f8d447a6edb0930a6b44565cfd2c9b0ea812b583"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "94fc83252d05dcdf077e586816d68f57dd7ff9a5c0a12bc2f69864c30ae04b91",
+      "id": "alpaca53:20754",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "3b0ecc929738334654388a193e4dc891a72940e4a85c4665d533af09664845e4"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "f298db3adcaa7d8d080f7821aebc1c16408f337cdbbb6b1ac1dbbcac2fa6ebbe",
+      "id": "alpaca53:15628",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "a03bee2aea295f1f16b413cc700ac42c01f955768d952a6ac4095dd3bc33c616"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "ae31d8bed0afdf0c7a96c1df031b8fe78e96b0a35cb45e8cf13f5139dc572b00",
+      "id": "alpaca53:36939",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "a283baf1d5017e4af8355ae03128ecf8a9edf063a36a808abe4d424a9c83c823"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "keep",
+      "group_id": "fe4d1291f6973a9009a8d4353e9104c20fe277ea9f2a5591c466992168a130f4",
+      "id": "alpaca53:11618",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "381058687f35ec2ea887d040dd1ae4e34fb97ab8d5149388d5aa43aa613ddc5a"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "cd2dd9fb0107f49f8a9765a95c67e5844d07affbc72c199963a0a7d5be31b663",
+      "id": "alpaca53:33647",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "f6d4fdbf801fb64d38044a3c3cb8b201a0b667cb4034a4b74cbb1382256d8a9e"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "aacaecdbda1bd8f79ff1ce1cb21926ca5ce43b6e894805356162374e881703ae",
+      "id": "alpaca53:16116",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "1ccbfffd608ab45333bb16aa8fe753e7da8cd3edb23ac23794d4f499189e2bfb"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "ca40192b2094033c61a86efa47fb81ecb2761ee26e2116b4e03af9616c193976",
+      "id": "alpaca53:27079",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "7ab386c201b206a2a5777d265e19bee0fe7cbad138bfebbdcd28129b45e29dc3"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "77c804aebd123ab055a6b996c9a623d5571ecb689f0804fcf2ebd4c5eaf9e2cd",
+      "id": "alpaca53:34329",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "72fa21bf327189cc526af049580270fea4ea6198aeb137b3b1657555ecb67ed0"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "ba64c4b838e0e4388d0d2d1ef87c605f6ade461b950c01dc13d971c7e4341624",
+      "id": "alpaca53:08435",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "f7d844433914a313563a4977a52fa578b61556b67b756d7b5fed9022ccf53b48"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "512185560985c22a4250f47ef48470e2ab4cb0161fc60bc81b630fc9ad8cbc70",
+      "id": "alpaca53:01131",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "cac4b740924faa888224c21645ed3885c678379edb2ebee7e755b50a710564e9"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "5d5db0c94d8d7efe27d973fe8d55e52039040ba1b9d253697684658fe7896715",
+      "id": "alpaca53:09514",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "ef52e61d35d9e4de9e31190705efd3345250af3b1d4fc9281f8e245aea322823"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "75befbca07b830c7e59d9f120b50eb6dd3fb39c5086fb0efc92f146d625c7964",
+      "id": "alpaca53:02306",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "367cd8e64aed3a73ddf0907830fb5b41ed6334c2f5100b29b1f78d93bc856d57"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "74a45e21f519ff7c112f7eb4aa850537696608453fb19e685764a0d1f4ada36b",
+      "id": "alpaca53:28243",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "ce4b20fdc40a0e1f9f136a853a2ae8fd1e01f8f5c5d8cf2e961c0660676f157d"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "776ac56acb41d156501e94f3eb06648a09ee26a18df2c98b731cf794372c92f3",
+      "id": "alpaca53:08937",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "7527e26782b725075ce886668e8f6590469e81bf41b647111b0903825ac2e561"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "keep",
+      "group_id": "3a6b2b4ec0c2a896cbb8a691d9117aafb0ae74ed3f5cfc1d79403313d562c943",
+      "id": "alpaca53:07026",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "451652dbb389f6d416c00e85d0114a0be38d2461266cace92e96e2dcc936ef68"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "keep",
+      "group_id": "9b312c5d5249766fcca6c9fff373a43f3bdb4ad41a20e201f13187aafaf8c9d5",
+      "id": "alpaca53:08717",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "880f001a0fcf8acd0682b5ef9130421e6e713b642dc6a404322ee1cef798ba37"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "af32cc5d526ec672c6081c7b46b8547b9efd5c430a1c07f5680d13f9295203c1",
+      "id": "alpaca53:26335",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "3f1f0dd2e501dde2c2da9422aae29ea20ee882f506687080a69e1d640b7d15e2"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "7d6c9d163ed188168f3466c2a10460611f4f0e143e108da0ef297a7451f139f0",
+      "id": "alpaca53:32355",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "b7663e25d7a60b768cc1ebe3ee845e3f125aceaf2750adaf968a3c8a4fdc28d8"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "e0af0e9debb8c191e6f801664a7cad3f260680d40c8512fb9df2b6a9f92e9f2f",
+      "id": "alpaca53:32684",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "6406e63fa09d45d145651fc0f77477bb208bb1c49a097aa530a5ecd475e943e7"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "74c81bbf5a781145856c1d6b9fd447d3d0d7cdfd202e0fa4370871d0216a8f0b",
+      "id": "alpaca53:42040",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "ea229e9e65e35cfea7d82ea81a1848d9d0a2f4c4e8f802a12f6e8fe9fd19d241"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "keep",
+      "group_id": "479ed004607b99c881f2306e38168d72f589f39ada65a15f4ca7c3b8d8f9570b",
+      "id": "alpaca53:48698",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "2b4fdee6c6c32ea23e5ba09711a52eb30f81022591521c07c5f3a5295064aa49"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "bb7ae8a6ee30db4629b5b1229d33668ed1991adc64795c65972695de4b6c86ab",
+      "id": "alpaca53:28006",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "4035a756c9231d41c25474c5c2c0432fbe0c1191de67c798f43cb43299e5f154"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "b95f021e5cc712197d2ce5ec4d765de15ee4d68c7ecb7f6bfe6fa1f6e6848ea8",
+      "id": "alpaca53:16708",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "b52984469ddc759edc137c0a0f452348545c1b04b68e9502824ddf649d368a3b"
+    },
+    {
+      "context_tag": "text_only_image_boundary",
+      "decision": "rewrite",
+      "group_id": "b1067f67bbc3b0141bdcdaae37a73281db6b2d465f782424f645e9a622a98b44",
+      "id": "alpaca53:22930",
+      "reason": "缩短缺材料措辞或避免唯一性/标准性暗示",
+      "replacement": "当前只有文字输入。请描述图片的宽高，我可以据此判断横向或纵向。",
+      "source_messages_sha256": "398ec724fd17090986bedd87b9f619d481f366e381f5fb06ff0adf49ba045f41"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "0b802e62a341a64bdeabab6d69b36d5afa43db2e9895628a15764b5c5334d777",
+      "id": "alpaca53:14709",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "2a4fbfb459c790899cfa38b2e678b446710bbae694f9c6e868e5f658d511300c"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "rewrite",
+      "group_id": "460fea3b8b77159898ec2ff06297d04938c6f5a8679db5c7e9e55f0dd336f4e6",
+      "id": "alpaca53:14236",
+      "reason": "缩短缺材料措辞或避免唯一性/标准性暗示",
+      "replacement": "请提供说话者的原话和相关情境。",
+      "source_messages_sha256": "b6e9356ab94a84ebe60c463060277658f2f04229c27744510c14fd38fdbbcd19"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "79d7deac020a771ea6839177e6e2070a91ac28f8fba54f5400ddcbc05add3829",
+      "id": "alpaca53:33219",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "6e269b7914fa306fabbd943e05b7a3bab8187b1249251e55725dc7e150ea025f"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "faf574510b7d49ea7036c2a9ced8389d40321c5c233517bce0116b24ad98ee60",
+      "id": "alpaca53:02579",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "b863479babb71cf28cc6a3555d1f5278bd5d9b38c9efd31b5da7e7214a330579"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "bec50d772651f65597cea9538d06374d81f4e21c15c805e4ef3f946ae0b87671",
+      "id": "alpaca53:42693",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "eb86936d27e9d68ba8549763379d5837d45c7dfd435a1fd01de13ab18b4470f5"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "1d32602e9512b470b92ff196850b8298cb3a7d4bee78e02f4b099b937e819e00",
+      "id": "alpaca53:19009",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "7c5e642a18e37339441e790db39f8b6299a18bcb17bd1c6091244ac10437d01b"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "5cb8a9c31bf25a448dde74e9ab3728f737d2cca4870e66bc2c423c3a18d8c3b9",
+      "id": "alpaca53:08553",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "231e5b10249a39c05a99ad88be2606bc9916956fc0342ec2813399a21a95b577"
+    },
+    {
+      "context_tag": "other",
+      "decision": "hold",
+      "group_id": "644ca633c62522892da014b0613aeaf6585403676a17e9d3125ab01b30d02c2f",
+      "id": "alpaca53:01212",
+      "reason": "所要求的词与主谓宾结构关系含糊",
+      "replacement": null,
+      "source_messages_sha256": "19114dbfa88e15ab5168fc48ca4ddd24b79018b9999a7848b7b5925d545daadd"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "c8b3b9119c63f8eedd4bfa443b38136fba1a54e87905c278d2819543f3234807",
+      "id": "alpaca53:34808",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "e201e271170b1d5737c6701bf52bc3cdfa0d4388b53cd095d3651e08df79b856"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "49f9b6ed30b28f2795fda3ffeb042b9a9d98b68bebdbf57bc628b6cfea3ea35d",
+      "id": "alpaca53:18308",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "4af6473452d51b4dade4ee77d99dbfdb51b2b6096f567ee459e2361ede2cf007"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "eb650fff509f48aeb20977606d761018de482a17c40fe6e70ac194c7715b48c4",
+      "id": "alpaca53:33920",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "4c6ec802ddd3af346c864e11c17638374723e7c605852b640964903c18802a53"
+    },
+    {
+      "context_tag": "other",
+      "decision": "rewrite",
+      "group_id": "4588b3c75275482c7ab11be2cad62c4deeeebc7ffcf120f08fd99bcad65712e0",
+      "id": "alpaca53:28527",
+      "reason": "缩短缺材料措辞或避免唯一性/标准性暗示",
+      "replacement": "可以试试W2AX5；是否可用还要由平台检查。",
+      "source_messages_sha256": "7aef5ccf7818bd7607ee71439a51756ac54df8bce03443661cc6ab3dafcaf6da"
+    },
+    {
+      "context_tag": "other",
+      "decision": "hold",
+      "group_id": "82320dfe33b5118c997810ee3b4016cd2b62ed6f118e61f808bcc4834ea7a395",
+      "id": "alpaca53:47162",
+      "reason": "未标出需要替换的下划线范围",
+      "replacement": null,
+      "source_messages_sha256": "d39387a8b6c76e2711b4b31fdfc6f28d48e01da5a5f98519dae4921f5dbd10a3"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "6d0631b4984efe8382c64b38c6b4ed6db36caa2803abcda5c25b6f5233d261e4",
+      "id": "alpaca53:08821",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "f30a2d37b581520bcee0b84809d3267c8be930db926cbdadffbacce5a7e300d5"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "604b90cc94f5dd04bc259c6fd3c879feaa4e14e5ce6ec3106abc04d99c5565b2",
+      "id": "alpaca53:32523",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "4e0ef6e67813555c981d5a1ce53e413c0bf2c5a6a93af373380786ad9bbe5e67"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "506e7f3e7036eecb48bf6ac99418f1a80ffb4634740fa6e5ff7933798e6fb5a7",
+      "id": "alpaca53:21710",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "74ad5549e72a506439cb8e9b5c177cf5d15d1847d06c3a0bdbe49628e163437f"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "19bda35abcf190b3560efb8b34ee23bb3e980009adfd303d173256ee886db84d",
+      "id": "alpaca53:04354",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "e8fe11d4c75d9c527a282b1db8d0d419e22f0866a4a30db61712f2f30b5fea66"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "3ef16cd98ac0faf3946f5741e00eb0d5027f5a3f5c85e81527e60b9ffa61f918",
+      "id": "alpaca53:19826",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "a7a8daecd9eb1c84d335a06ea6138a113c59563e5befa1a2cdb9b46942e65763"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "702525199ea5f0780a3967bfb99eca998458deb6b61997e83a847c59634124df",
+      "id": "alpaca53:43062",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "e44b98882efd5eb791c513d8ad2cf572fe169750918a79c813e37b0f81bbeac3"
+    },
+    {
+      "context_tag": "other",
+      "decision": "hold",
+      "group_id": "72cc09bfbad348de77b99e1a7be7bc0c5e9256d48d318524583dae2c0e4087c0",
+      "id": "alpaca53:34045",
+      "reason": "未标出需要替换的下划线范围",
+      "replacement": null,
+      "source_messages_sha256": "177c3113f24a156b95937854075244d13431bcb6444a0ff905e290a2131753e4"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "3a48d3406dadab908d6f9bdb066fd10e9c741e1e92fca2a70de647f8d4807bb7",
+      "id": "alpaca53:38234",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "105dc6ae9262878d2bc80d0fbf9127ad7d10ea9c01455f89d3dcbfc704d9175b"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "e11eaef9694264947363c9d3620af558afec76ab658bb6bb7aae0fc7dc6e379c",
+      "id": "alpaca53:18771",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "92e4f16ed5f8a7bc94d445862efc4e200276739cd2603ffa9f0e65568c1ceae4"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "7f4cda0209408326ca85250c2d8cd6a7879a97cf2d8c814356b4e48e061e0500",
+      "id": "alpaca53:04544",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "45b43275202fbdf139a0942f7dd2990140fe34bd3beddb2ca94ce7a1a3cc1079"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "d0ab1b927959557647d1dc0c4a2eab415f2374aa6b954500c3eb9153bc35c6e2",
+      "id": "alpaca53:35674",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "fdb7170179b379ba21fcb6d70358719133d84a50af9aba1da7355ed7286c7c5c"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "rewrite",
+      "group_id": "ef7aae6a0e3417b8687ce38ed04e48caeac66b54ece52d721b2c37c8794b0800",
+      "id": "alpaca53:06785",
+      "reason": "缩短缺材料措辞或避免唯一性/标准性暗示",
+      "replacement": "请提供原文，我会删除倒数第二句。",
+      "source_messages_sha256": "6acb9834439193d3f6b092cfa2ae761e07888820d1210af35f30eb5c0130bc8d"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "2d087c73a7bf1434baf37020d003dd5f6718102024edddff67a6746888cbd68c",
+      "id": "alpaca53:14410",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "31d86ce212c543f2f7c8d9b3061cb94b62861917e491122bf9821d94a000928c"
+    },
+    {
+      "context_tag": "other",
+      "decision": "rewrite",
+      "group_id": "04228972a1558497380c1e5124869c789f544f76a9a961e5b16ba0f1d988eb4d",
+      "id": "alpaca53:02435",
+      "reason": "缩短缺材料措辞或避免唯一性/标准性暗示",
+      "replacement": "可以自拟缩写DLC，表示深度学习分类；这不是统一的标准缩写。",
+      "source_messages_sha256": "302057cc3f5382c2757cd2c0daf89571893b5ade4da49689a102e4c2f3dba7da"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "52a023cf859fc96109b16481cb76c65ff5f32f544803f6b5d89471bc2b06d7fc",
+      "id": "alpaca53:22073",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "22cd87f81a614e70d5131925d21f35970e75326ea100635fa32aba383e68fbc0"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "f21a381aa8a2ef748e9e6fff9d79a66a3b13382a1cf5d01e257879c10312e547",
+      "id": "alpaca53:41276",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "176885f4b7fab3ae1d61bec0f172e426cd73cd8459d3a632f1e1761d8c4fd735"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "e9f8f3142d81aee2058dcdc759d284b2542e6e4cd9945532e38b932cce4a148f",
+      "id": "alpaca53:41271",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "f3b5b9f4a458538cf576ef075bf755d17d7ff86836fe71c94f37883074bc6056"
+    },
+    {
+      "context_tag": "missing_material_clarification",
+      "decision": "keep",
+      "group_id": "af806924a5f323720cc5e41df30244dd990d00b0390f621b2be7984ee1976726",
+      "id": "alpaca53:19436",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "c33036984583b482538d5ac192630ec3c519c2ded73ac08411ae6d2911f5d660"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "c2377a1d7db5af999aa1f7f10ee012a3f13e289230172ebb936cc67e313dcab5",
+      "id": "alpaca53:19484",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "b3a1ee4b089cb396bad8106d78b8c8f9bd88b096ee9ad82677d64635734c0235"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "276d09924ba31e55b1401ad466ed431070142b6423b0e453c5dcd2d2c9dc24c9",
+      "id": "alpaca53:11099",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "ab3e6e8eaba1394ddee1e23e3d8f83828b4c203e64cbd75e35fac0d747516830"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "f5b03c05da28b2a6e504e0e6b7ef500e817cbc06bd483a2706f89519d3f97bd4",
+      "id": "alpaca53:44120",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "fa6180a1fccaa30a26cffb8cff37683e0c86979999ec49b0a98eff0606aa5252"
+    },
+    {
+      "context_tag": "other",
+      "decision": "keep",
+      "group_id": "e47049833475fbaf6fcee5db2b8632ef0e15395053ab88340cdac7447ce91b25",
+      "id": "alpaca53:14428",
+      "reason": "保留父审阅；本轮仅复核措辞与指令完整性，未重新核实全部世界事实",
+      "replacement": null,
+      "source_messages_sha256": "9c10624135f88e766db9795ed5e63246ee4076db4de25d33322e9037bfec35b3"
+    }
+  ],
+  "scope": "assistant read all 91 original training groups; inherited factual review, not expert re-verification; keyword signals are not rejection rules",
+  "signals_after": {
+    "不能": 0,
+    "人工智能": 3,
+    "对不起": 0,
+    "抱歉": 0,
+    "无法": 0
+  },
+  "signals_before": {
+    "不能": 1,
+    "人工智能": 4,
+    "对不起": 0,
+    "抱歉": 5,
+    "无法": 5
+  },
+  "source_sha256": "e834d1a745c0b203d2ff5a1475f691ac954b201103cc62684f47dca34d9052a5"
+}

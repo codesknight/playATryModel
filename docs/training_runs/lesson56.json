@@ -1,0 +1,176 @@
+{
+  "after_signals": {
+    "不能": 0,
+    "人工智能": 3,
+    "对不起": 0,
+    "抱歉": 0,
+    "无法": 0
+  },
+  "before_signals": {
+    "不能": 1,
+    "人工智能": 4,
+    "对不起": 0,
+    "抱歉": 5,
+    "无法": 5
+  },
+  "checks": [
+    "all supplied-fact labels and original input consistency",
+    "wrong label rejection in four structured families",
+    "same wrong metadata and answer rejected",
+    "same scenario all variants in one split",
+    "old validation byte-for-byte unchanged",
+    "lesson55 inference SHA unchanged"
+  ],
+  "existing_sft_best_step": 200,
+  "existing_sft_completed_steps": 500,
+  "learner_status": "pending 36_inspect_general_data.py output",
+  "limitations": "small synthetic curriculum; incomplete semantic dedup with inherited data; known development failures informed categories; new holdout is not a blind test; no causal explanation of refusals from keyword counts",
+  "new_data_sft_trained": false,
+  "new_model_updates": 0,
+  "old_clarification_groups": {
+    "missing_material_clarification": 17,
+    "other": 73,
+    "text_only_image_boundary": 1
+  },
+  "old_train_review": {
+    "hold": 5,
+    "keep": 77,
+    "rewrite": 9
+  },
+  "parent_pretrain_step": 3020,
+  "prior_model_observation": {
+    "interpretation": "before balanced SFT, existing fixed samples already contain invalid decoded characters and an inability phrase; this observation does not isolate pretraining, template adaptation, generation, or SFT causes",
+    "source_report": "docs/training_runs/lesson55.json",
+    "source_report_sha256": "b7e0dabb731d97f1edd3898586eae31d9c4814db3c7cb3a6a23135d087d5cac1",
+    "stage0_general_samples": [
+      [
+        {
+          "prompt": "你好，请简单介绍你能做什么。",
+          "stop_reason": "max_new_tokens",
+          "text": "�������؝��؝��ٝ��ٝ��ٝ��ٝ��ٝ��ٝ��ٝ��ネ؝�",
+          "tokens": 48
+        }
+      ],
+      [
+        {
+          "prompt": "用一句话解释什么是梯度。",
+          "stop_reason": "max_new_tokens",
+          "text": "���是一种简单易懂的算法，它通常用于计算每个元素之间的相似度。在这种情况下，我们使用的是“数据”和“数据”的算法，然后将一个包含“数据”和“数据”的",
+          "tokens": 48
+        }
+      ],
+      [
+        {
+          "prompt": "把今天很开心改写得更正式一些。",
+          "stop_reason": "max_new_tokens",
+          "text": "�� = [1, 2, 2, 3, 3, 3, 3, 3, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8,",
+          "tokens": 48
+        }
+      ],
+      [
+        {
+          "prompt": "请记住：我叫小雨。",
+          "stop_reason": "eos",
+          "text": "��璃是我最喜欢的电影，我不知道你喜欢的电影。",
+          "tokens": 16
+        },
+        {
+          "prompt": "我叫什么名字？",
+          "stop_reason": "max_new_tokens",
+          "text": "���。根据这个文本，我不能提供任何主题或主题，例如“我”或“我”或“我”或“我”或“我”或“我”或“我”或“我”",
+          "tokens": 48
+        }
+      ]
+    ]
+  },
+  "stage": "no_model_updates",
+  "stats": {
+    "general_train": {
+      "assistant_targets": 7262,
+      "families": {
+        "clarification": 10,
+        "conversation": 10,
+        "explanation": 10,
+        "field_extract": 51,
+        "grounded_qa": 51,
+        "inherited_general": 111,
+        "memory_name": 51,
+        "memory_update": 51,
+        "rewrite": 10
+      },
+      "groups": 177,
+      "max_input_tokens": 112,
+      "records": 355,
+      "signal_conversations": {
+        "不能": 1,
+        "人工智能": 3,
+        "对不起": 0,
+        "抱歉": 1,
+        "无法": 0
+      }
+    },
+    "inherited_after_review": {
+      "assistant_targets": 2241,
+      "families": {
+        "inherited_general": 111
+      },
+      "groups": 86,
+      "max_input_tokens": 97,
+      "records": 111,
+      "signal_conversations": {
+        "不能": 0,
+        "人工智能": 3,
+        "对不起": 0,
+        "抱歉": 0,
+        "无法": 0
+      }
+    },
+    "new_train": {
+      "assistant_targets": 5021,
+      "families": {
+        "clarification": 10,
+        "conversation": 10,
+        "explanation": 10,
+        "field_extract": 51,
+        "grounded_qa": 51,
+        "memory_name": 51,
+        "memory_update": 51,
+        "rewrite": 10
+      },
+      "groups": 91,
+      "max_input_tokens": 112,
+      "records": 244,
+      "signal_conversations": {
+        "不能": 1,
+        "人工智能": 0,
+        "对不起": 0,
+        "抱歉": 1,
+        "无法": 0
+      }
+    },
+    "new_validation": {
+      "assistant_targets": 1204,
+      "families": {
+        "clarification": 2,
+        "conversation": 2,
+        "explanation": 2,
+        "field_extract": 13,
+        "grounded_qa": 13,
+        "memory_name": 13,
+        "memory_update": 13,
+        "rewrite": 2
+      },
+      "groups": 21,
+      "max_input_tokens": 108,
+      "records": 60,
+      "signal_conversations": {
+        "不能": 0,
+        "人工智能": 0,
+        "对不起": 0,
+        "抱歉": 0,
+        "无法": 0
+      }
+    }
+  },
+  "status": "data_preparation_completed"
+}

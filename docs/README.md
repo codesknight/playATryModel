@@ -68,3 +68,5 @@ python scripts/example/generate.py --model model/my_rnn.npz --prompt "你的开�
 当前实操：[第五十四课：语言混合与可验证任务扩展](lesson54_language_and_tasks.md)。800条/10类任务准备，全量标签核验；基础模型新增1000步至3020，三个固定语言验证域均改善，新任务尚未进行SFT。
 
 第五十五课：[3020步基础模型的平衡SFT](lesson55_balanced_sft.md)。实际500更新，选择200步，两类独立验证及原始回答保留；学习者运行scripts/learn/35_inspect_balanced_sft.py。模型尚不能可靠聊天。
+
+第五十六课：[一般问答诊断与扩充](lesson56_general_data.md)。审阅91旧原组、受控资料与开放卡片的检查边界、完整情境分组及多轮更正。学习者运行36_inspect_general_data.py；本课不训练模型。
