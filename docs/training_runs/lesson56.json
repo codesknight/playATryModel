@@ -23,7 +23,16 @@
   ],
   "existing_sft_best_step": 200,
   "existing_sft_completed_steps": 500,
-  "learner_status": "pending 36_inspect_general_data.py output",
+  "learner_acceptance": {
+    "assistant_targets": 45,
+    "conceptual_answer_received": false,
+    "date": "2026-12-01",
+    "input_tokens": 112,
+    "matches_frozen_data": true,
+    "new_model_updates": 0,
+    "script": "scripts/learn/36_inspect_general_data.py"
+  },
+  "learner_status": "read-only practical output accepted; conceptual answer pending",
   "limitations": "small synthetic curriculum; incomplete semantic dedup with inherited data; known development failures informed categories; new holdout is not a blind test; no causal explanation of refusals from keyword counts",
   "new_data_sft_trained": false,
   "new_model_updates": 0,
