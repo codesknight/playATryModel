@@ -111,3 +111,4 @@ jobs: # 定义需要执行的任务。
           python scripts/ci/check_chat54.py # 检查错误标签拒绝、三域曝光和每域四窗CPU验证。
           python scripts/ci/check_chat55.py # 检查平衡权重梯度、实际曝光、分项验证和最佳导出。
           python scripts/ci/check_chat56.py # 检查一般问答审阅、新情境分组及错误标签拒绝，不训练。
+          python scripts/ci/check_chat57.py # 核对两分支同任务流、分类采样及三范围验证，不重训。

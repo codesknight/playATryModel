@@ -1,0 +1,1409 @@
+{
+  "default_checkpoint": "stratified_best_train.pt",
+  "draft": false,
+  "files": {
+    "stratified_best_train.pt": {
+      "bytes": 360417163,
+      "parts": [
+        {
+          "asset_id": 821511207,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m001",
+          "remote_digest": "sha256:54ab9bf18833b28be0dc113937c645b04b2cb9fc117b4154a61a8c3bf87ec701",
+          "sha256": "54ab9bf18833b28be0dc113937c645b04b2cb9fc117b4154a61a8c3bf87ec701",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m001"
+        },
+        {
+          "asset_id": 821511210,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m002",
+          "remote_digest": "sha256:ce29b08817a30e151245cdcfd0b1ca12a03b9647096400b82b5db9f94effa127",
+          "sha256": "ce29b08817a30e151245cdcfd0b1ca12a03b9647096400b82b5db9f94effa127",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m002"
+        },
+        {
+          "asset_id": 821511817,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m003",
+          "remote_digest": "sha256:dee036cc19689086b316c17bfe9c2265227edcd78a36e0a3d7c43468b3d0c774",
+          "sha256": "dee036cc19689086b316c17bfe9c2265227edcd78a36e0a3d7c43468b3d0c774",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m003"
+        },
+        {
+          "asset_id": 821512673,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m004",
+          "remote_digest": "sha256:2e8104550587f58ecf02d301c2beddfaf327b77df37fa89648ee622d2efa02a6",
+          "sha256": "2e8104550587f58ecf02d301c2beddfaf327b77df37fa89648ee622d2efa02a6",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m004"
+        },
+        {
+          "asset_id": 821513518,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m005",
+          "remote_digest": "sha256:6511d164c08b9411933d0e3c5b6bd62965d358c8e4a7fd4d5a1efac6f444f684",
+          "sha256": "6511d164c08b9411933d0e3c5b6bd62965d358c8e4a7fd4d5a1efac6f444f684",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m005"
+        },
+        {
+          "asset_id": 821513747,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m006",
+          "remote_digest": "sha256:68a4f00b6eddc6dc68c7d40e0eea70493c909e5a2c756d301a76dad0f28f9f07",
+          "sha256": "68a4f00b6eddc6dc68c7d40e0eea70493c909e5a2c756d301a76dad0f28f9f07",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m006"
+        },
+        {
+          "asset_id": 821513751,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m007",
+          "remote_digest": "sha256:e40003cb42c44c332dfe8bcff02ee64f55cf6d8eeecb6b11b1c523a9a7c9cba0",
+          "sha256": "e40003cb42c44c332dfe8bcff02ee64f55cf6d8eeecb6b11b1c523a9a7c9cba0",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m007"
+        },
+        {
+          "asset_id": 821514056,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m008",
+          "remote_digest": "sha256:dc07dc93d51d41a3ee45627428d5d8e0da552798974ea2ecfe114fc65c6e99c0",
+          "sha256": "dc07dc93d51d41a3ee45627428d5d8e0da552798974ea2ecfe114fc65c6e99c0",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m008"
+        },
+        {
+          "asset_id": 821514324,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m009",
+          "remote_digest": "sha256:713b3c56c1e9468332aeaf926c3f59fa8af9deccd4e5ea87e9d9d87d4c53d848",
+          "sha256": "713b3c56c1e9468332aeaf926c3f59fa8af9deccd4e5ea87e9d9d87d4c53d848",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m009"
+        },
+        {
+          "asset_id": 821514373,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m010",
+          "remote_digest": "sha256:bedba7ae90c55350471d7f35e31a53b356ab8191b19d403a02c6dcc763905d49",
+          "sha256": "bedba7ae90c55350471d7f35e31a53b356ab8191b19d403a02c6dcc763905d49",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m010"
+        },
+        {
+          "asset_id": 821514936,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m011",
+          "remote_digest": "sha256:1bfa68e05e5e563240e377dadf0e87b1db73b59a60d35c9d20bf985f381dc14b",
+          "sha256": "1bfa68e05e5e563240e377dadf0e87b1db73b59a60d35c9d20bf985f381dc14b",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m011"
+        },
+        {
+          "asset_id": 821514988,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m012",
+          "remote_digest": "sha256:07030cec665768e01d42256783b4ac634d7d7d5a1d4f808fb009d1406f6014d9",
+          "sha256": "07030cec665768e01d42256783b4ac634d7d7d5a1d4f808fb009d1406f6014d9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m012"
+        },
+        {
+          "asset_id": 821515116,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m013",
+          "remote_digest": "sha256:005531b3c0bd672f749c4e56fe0dabca653b478a4ce21976cf8db6bc05307481",
+          "sha256": "005531b3c0bd672f749c4e56fe0dabca653b478a4ce21976cf8db6bc05307481",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m013"
+        },
+        {
+          "asset_id": 821515124,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m014",
+          "remote_digest": "sha256:e1f76dfcc46a87423df73891ce239ae19e032eda4f7dbb3d8db1cf43eee06ae1",
+          "sha256": "e1f76dfcc46a87423df73891ce239ae19e032eda4f7dbb3d8db1cf43eee06ae1",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m014"
+        },
+        {
+          "asset_id": 821515268,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m015",
+          "remote_digest": "sha256:a02f78b25c06999c4671b36a37730bc1fcc1abe4004b82b8034a70130d922592",
+          "sha256": "a02f78b25c06999c4671b36a37730bc1fcc1abe4004b82b8034a70130d922592",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m015"
+        },
+        {
+          "asset_id": 821515280,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m016",
+          "remote_digest": "sha256:02f8efa100bdac24497d2fa3e26e9eddc55ce334db55f2054bc2e32c74e7936c",
+          "sha256": "02f8efa100bdac24497d2fa3e26e9eddc55ce334db55f2054bc2e32c74e7936c",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m016"
+        },
+        {
+          "asset_id": 821515323,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m017",
+          "remote_digest": "sha256:18b4d66565468a94a1ce940a719f99c011588a0fb04bd828d337ea0d1745a940",
+          "sha256": "18b4d66565468a94a1ce940a719f99c011588a0fb04bd828d337ea0d1745a940",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m017"
+        },
+        {
+          "asset_id": 821515496,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m018",
+          "remote_digest": "sha256:18020dae4530dae4e08dc06c2bba75d964b76411c46841c885f3c4d75b8499f9",
+          "sha256": "18020dae4530dae4e08dc06c2bba75d964b76411c46841c885f3c4d75b8499f9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m018"
+        },
+        {
+          "asset_id": 821515500,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m019",
+          "remote_digest": "sha256:6badc155e6cb17bdd844223ef230c724b43dafd1584596166105e90bb4cec669",
+          "sha256": "6badc155e6cb17bdd844223ef230c724b43dafd1584596166105e90bb4cec669",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m019"
+        },
+        {
+          "asset_id": 821515730,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m020",
+          "remote_digest": "sha256:7d082ea142059dd75715326bb3b81cf9e5ef2241db3732051cabbf98ebaf257a",
+          "sha256": "7d082ea142059dd75715326bb3b81cf9e5ef2241db3732051cabbf98ebaf257a",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m020"
+        },
+        {
+          "asset_id": 821515871,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m021",
+          "remote_digest": "sha256:5fca735b4f603f5629ebc7788efc0fedbb29c3641900280101ebea7f814919ef",
+          "sha256": "5fca735b4f603f5629ebc7788efc0fedbb29c3641900280101ebea7f814919ef",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m021"
+        },
+        {
+          "asset_id": 821515922,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m022",
+          "remote_digest": "sha256:a74b9c97edf14c86d5a6df3f7249082613bb9a36e74042f9f94b88c9b358a9ff",
+          "sha256": "a74b9c97edf14c86d5a6df3f7249082613bb9a36e74042f9f94b88c9b358a9ff",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m022"
+        },
+        {
+          "asset_id": 821516041,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m023",
+          "remote_digest": "sha256:42ca777fc0f4b03252b94e73ce732b97a2b34819b930ac0d1d83109aeed256e1",
+          "sha256": "42ca777fc0f4b03252b94e73ce732b97a2b34819b930ac0d1d83109aeed256e1",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m023"
+        },
+        {
+          "asset_id": 821516146,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m024",
+          "remote_digest": "sha256:43db95965cefad38d646e2123cd2c56b1606922445ca0395182d5a2c5782bc5d",
+          "sha256": "43db95965cefad38d646e2123cd2c56b1606922445ca0395182d5a2c5782bc5d",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m024"
+        },
+        {
+          "asset_id": 821516212,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m025",
+          "remote_digest": "sha256:b3d4b6419e6d4fa5e2d28f31e55e7c02f936ccb336e4f12104bbb1131e74ba93",
+          "sha256": "b3d4b6419e6d4fa5e2d28f31e55e7c02f936ccb336e4f12104bbb1131e74ba93",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m025"
+        },
+        {
+          "asset_id": 821516225,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m026",
+          "remote_digest": "sha256:e228c2f6cbe2254f356178ce8b90ab07b4650baa112d65a209cec3cf35f9386d",
+          "sha256": "e228c2f6cbe2254f356178ce8b90ab07b4650baa112d65a209cec3cf35f9386d",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m026"
+        },
+        {
+          "asset_id": 821516306,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m027",
+          "remote_digest": "sha256:060860f70f72ad61e2194cd434ae46074e3c9ce3613def611dc5f7e584d85557",
+          "sha256": "060860f70f72ad61e2194cd434ae46074e3c9ce3613def611dc5f7e584d85557",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m027"
+        },
+        {
+          "asset_id": 821516381,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m028",
+          "remote_digest": "sha256:6046c21f53e82ecd3dbb62429e28aceb6540f3dce7f185c435d863138b6a2f0f",
+          "sha256": "6046c21f53e82ecd3dbb62429e28aceb6540f3dce7f185c435d863138b6a2f0f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m028"
+        },
+        {
+          "asset_id": 821516392,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m029",
+          "remote_digest": "sha256:62c962ead329abd17dfb67aefd7dd64beae853130cfb893977d038207eeaea5c",
+          "sha256": "62c962ead329abd17dfb67aefd7dd64beae853130cfb893977d038207eeaea5c",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m029"
+        },
+        {
+          "asset_id": 821516535,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m030",
+          "remote_digest": "sha256:e33ef3fb9555f604b6d0cec862e3234a1a2c745b3c45266c7d507978dcf92a1b",
+          "sha256": "e33ef3fb9555f604b6d0cec862e3234a1a2c745b3c45266c7d507978dcf92a1b",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m030"
+        },
+        {
+          "asset_id": 821516592,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m031",
+          "remote_digest": "sha256:c9dcec35b6b8cd78a5ff3d77a7e0587e3c0faad4d7b9092a1e529c7e62a4e1bb",
+          "sha256": "c9dcec35b6b8cd78a5ff3d77a7e0587e3c0faad4d7b9092a1e529c7e62a4e1bb",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m031"
+        },
+        {
+          "asset_id": 821516727,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m032",
+          "remote_digest": "sha256:5207132b74619a2195d31edab8ea06acedf6d3c95ef26f4c71db994f7b7186b3",
+          "sha256": "5207132b74619a2195d31edab8ea06acedf6d3c95ef26f4c71db994f7b7186b3",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m032"
+        },
+        {
+          "asset_id": 821516755,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m033",
+          "remote_digest": "sha256:572dffde3b0c19c43b9ced88df69e7192c5576e0cb1095159ce1b9d5c1e56468",
+          "sha256": "572dffde3b0c19c43b9ced88df69e7192c5576e0cb1095159ce1b9d5c1e56468",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m033"
+        },
+        {
+          "asset_id": 821516853,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m034",
+          "remote_digest": "sha256:5b9bf1241a5830a0f24d59c3f50b233b1368658c0a0bd74e1f30b4e8762bcad1",
+          "sha256": "5b9bf1241a5830a0f24d59c3f50b233b1368658c0a0bd74e1f30b4e8762bcad1",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m034"
+        },
+        {
+          "asset_id": 821516882,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m035",
+          "remote_digest": "sha256:7965780bf47e4b202faee992ac39dcfacff277acffa106eb6de9bfd28468f496",
+          "sha256": "7965780bf47e4b202faee992ac39dcfacff277acffa106eb6de9bfd28468f496",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m035"
+        },
+        {
+          "asset_id": 821516986,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m036",
+          "remote_digest": "sha256:ca422f21b9103a349b17fc059ce5c74a9936a3bf64632be15a8c10451b5a8981",
+          "sha256": "ca422f21b9103a349b17fc059ce5c74a9936a3bf64632be15a8c10451b5a8981",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m036"
+        },
+        {
+          "asset_id": 821517099,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m037",
+          "remote_digest": "sha256:dc85daafeb79d4bc1dc773d1a57bef7f316290db9252c23fad8762dfaaeac178",
+          "sha256": "dc85daafeb79d4bc1dc773d1a57bef7f316290db9252c23fad8762dfaaeac178",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m037"
+        },
+        {
+          "asset_id": 821517274,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m038",
+          "remote_digest": "sha256:02a2c280d3bd388a453b85baf4e05898ea40f7f68d9cfb2b2cdd35170b874392",
+          "sha256": "02a2c280d3bd388a453b85baf4e05898ea40f7f68d9cfb2b2cdd35170b874392",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m038"
+        },
+        {
+          "asset_id": 821517411,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m039",
+          "remote_digest": "sha256:c0ed806fbee4653c2fe25747b993836a98ac75c6f42bcae200ec7f73e6de05f7",
+          "sha256": "c0ed806fbee4653c2fe25747b993836a98ac75c6f42bcae200ec7f73e6de05f7",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m039"
+        },
+        {
+          "asset_id": 821517482,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m040",
+          "remote_digest": "sha256:66a66745c8dd4d8e67a7b96b495bcd2baebe3b0e3a3cbd8ffb5630fff9c2b411",
+          "sha256": "66a66745c8dd4d8e67a7b96b495bcd2baebe3b0e3a3cbd8ffb5630fff9c2b411",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m040"
+        },
+        {
+          "asset_id": 821517617,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m041",
+          "remote_digest": "sha256:e51159a9ead996e553f0eed3c3598cb9301da3fb1a8b4e91fc84dbe62ea079a2",
+          "sha256": "e51159a9ead996e553f0eed3c3598cb9301da3fb1a8b4e91fc84dbe62ea079a2",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m041"
+        },
+        {
+          "asset_id": 821517643,
+          "bytes": 8388608,
+          "name": "stratified_best_train.pt.part8m042",
+          "remote_digest": "sha256:e2fb00f5389e196415f493157e709fc9206fcad8a7e57538bb93b1ea1cc7dcd9",
+          "sha256": "e2fb00f5389e196415f493157e709fc9206fcad8a7e57538bb93b1ea1cc7dcd9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m042"
+        },
+        {
+          "asset_id": 821517684,
+          "bytes": 8095627,
+          "name": "stratified_best_train.pt.part8m043",
+          "remote_digest": "sha256:c806a831e0b3db6e5ebae1f5e0818ab021664afb8c4eef6dfd10d546735c94be",
+          "sha256": "c806a831e0b3db6e5ebae1f5e0818ab021664afb8c4eef6dfd10d546735c94be",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m043"
+        }
+      ],
+      "sha256": "bc425b4ce33c2669aba4a347208337fcd27bf9db7894c52b3f771632468e52b7"
+    },
+    "stratified_last_train.pt": {
+      "bytes": 360417163,
+      "parts": [
+        {
+          "asset_id": 821507279,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m001",
+          "remote_digest": "sha256:7441892cd3b06478c36d80525983078e50a09bd52eac5e2c2946ec056397180f",
+          "sha256": "7441892cd3b06478c36d80525983078e50a09bd52eac5e2c2946ec056397180f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m001"
+        },
+        {
+          "asset_id": 821507390,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m002",
+          "remote_digest": "sha256:1e9d3ed04fa606b8afa15e5ef73a704f7a0f0fd0204d26ebeb50cf0a3e0142c7",
+          "sha256": "1e9d3ed04fa606b8afa15e5ef73a704f7a0f0fd0204d26ebeb50cf0a3e0142c7",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m002"
+        },
+        {
+          "asset_id": 821507832,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m003",
+          "remote_digest": "sha256:60bc8dab5b271768d8985c37108d2d4e37cb2c64920d5d789f98831d170495d2",
+          "sha256": "60bc8dab5b271768d8985c37108d2d4e37cb2c64920d5d789f98831d170495d2",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m003"
+        },
+        {
+          "asset_id": 821507950,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m004",
+          "remote_digest": "sha256:2c91b95bf2c61055cd243871fe074dee4c26cdcbd5f5ee7c47759fc25b444364",
+          "sha256": "2c91b95bf2c61055cd243871fe074dee4c26cdcbd5f5ee7c47759fc25b444364",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m004"
+        },
+        {
+          "asset_id": 821508560,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m005",
+          "remote_digest": "sha256:a61b2c6c5041c4b6f5280a1259a95e877e57a9d9514685a01e875f59c3bf7128",
+          "sha256": "a61b2c6c5041c4b6f5280a1259a95e877e57a9d9514685a01e875f59c3bf7128",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m005"
+        },
+        {
+          "asset_id": 821508657,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m006",
+          "remote_digest": "sha256:cacf96530d37d838335cec5866d8fb5055b74e8ccecbff30e09ff8838d80fbab",
+          "sha256": "cacf96530d37d838335cec5866d8fb5055b74e8ccecbff30e09ff8838d80fbab",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m006"
+        },
+        {
+          "asset_id": 821508721,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m007",
+          "remote_digest": "sha256:6bbedc0d8167db65b22abbbe5fbb60714971d9d75c584e944d5d394334e23f1b",
+          "sha256": "6bbedc0d8167db65b22abbbe5fbb60714971d9d75c584e944d5d394334e23f1b",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m007"
+        },
+        {
+          "asset_id": 821508712,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m008",
+          "remote_digest": "sha256:4cb2612939cb84b12255e4f032e93d7c43c574453d57944a2175571aef6606f2",
+          "sha256": "4cb2612939cb84b12255e4f032e93d7c43c574453d57944a2175571aef6606f2",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m008"
+        },
+        {
+          "asset_id": 821508787,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m009",
+          "remote_digest": "sha256:ad147991e4eb3e36c3c05b4892b0f1435b4754fc90645caf833ed5803e6dbc90",
+          "sha256": "ad147991e4eb3e36c3c05b4892b0f1435b4754fc90645caf833ed5803e6dbc90",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m009"
+        },
+        {
+          "asset_id": 821508840,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m010",
+          "remote_digest": "sha256:c691b2dc9c981a904d2d6175afac6adfbd39455d499f18d39a13750f0e400710",
+          "sha256": "c691b2dc9c981a904d2d6175afac6adfbd39455d499f18d39a13750f0e400710",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m010"
+        },
+        {
+          "asset_id": 821508846,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m011",
+          "remote_digest": "sha256:49fb5173fcd3c5ddc3fa9001a14eab700f07bd171fbc3fde2d4dd6659cb45f5b",
+          "sha256": "49fb5173fcd3c5ddc3fa9001a14eab700f07bd171fbc3fde2d4dd6659cb45f5b",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m011"
+        },
+        {
+          "asset_id": 821508998,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m012",
+          "remote_digest": "sha256:3d99b16401dad6941f0fda51320a198757641fdaf22e258c59432bc725a17bcc",
+          "sha256": "3d99b16401dad6941f0fda51320a198757641fdaf22e258c59432bc725a17bcc",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m012"
+        },
+        {
+          "asset_id": 821509150,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m013",
+          "remote_digest": "sha256:dd8010151f10aebd8af22967f6aa03bdf8fe7f3ee84d4126de4f79b81934c03d",
+          "sha256": "dd8010151f10aebd8af22967f6aa03bdf8fe7f3ee84d4126de4f79b81934c03d",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m013"
+        },
+        {
+          "asset_id": 821509173,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m014",
+          "remote_digest": "sha256:3024ec639948df56535c48b3d6c1ed3bd06faa6141bb1ef35c7e872b2f42205e",
+          "sha256": "3024ec639948df56535c48b3d6c1ed3bd06faa6141bb1ef35c7e872b2f42205e",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m014"
+        },
+        {
+          "asset_id": 821509275,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m015",
+          "remote_digest": "sha256:1ed20555f13cb3855f0c5a65f6fbfb4b652f74a2e0dc2f916f8fdac8bb3572ce",
+          "sha256": "1ed20555f13cb3855f0c5a65f6fbfb4b652f74a2e0dc2f916f8fdac8bb3572ce",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m015"
+        },
+        {
+          "asset_id": 821509406,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m016",
+          "remote_digest": "sha256:81e228365420120688396a8f59f8f84e9218e65eeda040eeb69c224669fa8476",
+          "sha256": "81e228365420120688396a8f59f8f84e9218e65eeda040eeb69c224669fa8476",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m016"
+        },
+        {
+          "asset_id": 821509453,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m017",
+          "remote_digest": "sha256:1fa30e595ff04c6732cad3ca50d33d3db5cd37456543ac0f21007a69465c1937",
+          "sha256": "1fa30e595ff04c6732cad3ca50d33d3db5cd37456543ac0f21007a69465c1937",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m017"
+        },
+        {
+          "asset_id": 821509477,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m018",
+          "remote_digest": "sha256:3e9679ec5259d34914659cf52b945cdf94097dd5e2579e07a16476ff9dfce1fc",
+          "sha256": "3e9679ec5259d34914659cf52b945cdf94097dd5e2579e07a16476ff9dfce1fc",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m018"
+        },
+        {
+          "asset_id": 821509615,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m019",
+          "remote_digest": "sha256:cd8bc877582c02027937f3cf4232a2d58a44bbabeb392b2e8cb2a15b87ab57a0",
+          "sha256": "cd8bc877582c02027937f3cf4232a2d58a44bbabeb392b2e8cb2a15b87ab57a0",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m019"
+        },
+        {
+          "asset_id": 821509642,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m020",
+          "remote_digest": "sha256:de4f1cf1f8dd513a9cdd481fd1440530878486d04dc0d5afe17a4535d63dee60",
+          "sha256": "de4f1cf1f8dd513a9cdd481fd1440530878486d04dc0d5afe17a4535d63dee60",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m020"
+        },
+        {
+          "asset_id": 821509659,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m021",
+          "remote_digest": "sha256:f80249f0904d9baa8386a692fc9929c48187923016fa8f19457d29fd21d7a32e",
+          "sha256": "f80249f0904d9baa8386a692fc9929c48187923016fa8f19457d29fd21d7a32e",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m021"
+        },
+        {
+          "asset_id": 821509733,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m022",
+          "remote_digest": "sha256:2abec095ad66b1fd829de175ddba633a3a8050e64694c2963b44624574d74a08",
+          "sha256": "2abec095ad66b1fd829de175ddba633a3a8050e64694c2963b44624574d74a08",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m022"
+        },
+        {
+          "asset_id": 821509761,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m023",
+          "remote_digest": "sha256:f68174ff5a364cca4a7d1268bedf5dbda9f4b4fc946cf6eb0c5dd17f36143ed9",
+          "sha256": "f68174ff5a364cca4a7d1268bedf5dbda9f4b4fc946cf6eb0c5dd17f36143ed9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m023"
+        },
+        {
+          "asset_id": 821509860,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m024",
+          "remote_digest": "sha256:1810990f09c5215ddb5109cac3bef2663561b2a8c44ddaccbdd2dc2bf8b8be7f",
+          "sha256": "1810990f09c5215ddb5109cac3bef2663561b2a8c44ddaccbdd2dc2bf8b8be7f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m024"
+        },
+        {
+          "asset_id": 821509897,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m025",
+          "remote_digest": "sha256:a6aee04b15725f2d6c7c087f07ac46985eeb3004a41988495ed088eb0ece0a59",
+          "sha256": "a6aee04b15725f2d6c7c087f07ac46985eeb3004a41988495ed088eb0ece0a59",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m025"
+        },
+        {
+          "asset_id": 821509988,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m026",
+          "remote_digest": "sha256:97746d8903f58bf300e9800ff9e3369f1d05c3cbc488d0c312b3914e18ea94f0",
+          "sha256": "97746d8903f58bf300e9800ff9e3369f1d05c3cbc488d0c312b3914e18ea94f0",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m026"
+        },
+        {
+          "asset_id": 821510057,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m027",
+          "remote_digest": "sha256:9601a5893dd28bff207a119b650a70e75bf77581a7283c8df60643cbfb996165",
+          "sha256": "9601a5893dd28bff207a119b650a70e75bf77581a7283c8df60643cbfb996165",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m027"
+        },
+        {
+          "asset_id": 821510069,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m028",
+          "remote_digest": "sha256:5668ffcab471db02f605a377a68dfe46cccd98856dc7b4081d15f2fcce6be057",
+          "sha256": "5668ffcab471db02f605a377a68dfe46cccd98856dc7b4081d15f2fcce6be057",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m028"
+        },
+        {
+          "asset_id": 821510127,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m029",
+          "remote_digest": "sha256:bb6e8ab9bf0ec0565b1e23e633e8bcb1597318039ff134c5e2b96c370464d415",
+          "sha256": "bb6e8ab9bf0ec0565b1e23e633e8bcb1597318039ff134c5e2b96c370464d415",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m029"
+        },
+        {
+          "asset_id": 821510198,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m030",
+          "remote_digest": "sha256:f554d372f9bf367b80552ae11e78097cade88b1ef9af31021282238ca93845b9",
+          "sha256": "f554d372f9bf367b80552ae11e78097cade88b1ef9af31021282238ca93845b9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m030"
+        },
+        {
+          "asset_id": 821510215,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m031",
+          "remote_digest": "sha256:8d3894fae5494a60c032f2d24c3abb22eae2b7ea0d90190d7944ef6e9ee45c92",
+          "sha256": "8d3894fae5494a60c032f2d24c3abb22eae2b7ea0d90190d7944ef6e9ee45c92",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m031"
+        },
+        {
+          "asset_id": 821510261,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m032",
+          "remote_digest": "sha256:9bdd836d29aefe9475463214963179e4c1d588f70377dd983fd7741ecb78546f",
+          "sha256": "9bdd836d29aefe9475463214963179e4c1d588f70377dd983fd7741ecb78546f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m032"
+        },
+        {
+          "asset_id": 821510296,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m033",
+          "remote_digest": "sha256:5505648696ebe1b1fb884e6ffd69168a362d78e3c47e90c61779ea7c400c7cd4",
+          "sha256": "5505648696ebe1b1fb884e6ffd69168a362d78e3c47e90c61779ea7c400c7cd4",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m033"
+        },
+        {
+          "asset_id": 821510379,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m034",
+          "remote_digest": "sha256:ffa683cc1cd36b50fc433ffec6938697981ba2d3ec8fe97c2e427dac9157aac9",
+          "sha256": "ffa683cc1cd36b50fc433ffec6938697981ba2d3ec8fe97c2e427dac9157aac9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m034"
+        },
+        {
+          "asset_id": 821510462,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m035",
+          "remote_digest": "sha256:433d0b6f58adfe780f4c445e6e4278448dbcad86bd7be81693754d55ca4159a9",
+          "sha256": "433d0b6f58adfe780f4c445e6e4278448dbcad86bd7be81693754d55ca4159a9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m035"
+        },
+        {
+          "asset_id": 821510491,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m036",
+          "remote_digest": "sha256:96baf992e299480a8d2001a1652bc29bd71a013545c7b09d550e1f77b4316a87",
+          "sha256": "96baf992e299480a8d2001a1652bc29bd71a013545c7b09d550e1f77b4316a87",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m036"
+        },
+        {
+          "asset_id": 821510550,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m037",
+          "remote_digest": "sha256:ab00d24602e5b5840725bc79baa4d4082d23bbd1d965e4a84121cf4795e3a978",
+          "sha256": "ab00d24602e5b5840725bc79baa4d4082d23bbd1d965e4a84121cf4795e3a978",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m037"
+        },
+        {
+          "asset_id": 821510548,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m038",
+          "remote_digest": "sha256:fc2b0ca0f8c4afed01d2af5ae5558297f3b5b6c8087cca822237b427755ecb12",
+          "sha256": "fc2b0ca0f8c4afed01d2af5ae5558297f3b5b6c8087cca822237b427755ecb12",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m038"
+        },
+        {
+          "asset_id": 821510589,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m039",
+          "remote_digest": "sha256:fac031aa38def4370441e6b29759b5c35023ad25ca6992e3dec8b8d33ee31323",
+          "sha256": "fac031aa38def4370441e6b29759b5c35023ad25ca6992e3dec8b8d33ee31323",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m039"
+        },
+        {
+          "asset_id": 821510664,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m040",
+          "remote_digest": "sha256:c6bec71bfae900f37b830fd6ee30cc6fcc51f757681121a16b0c1af3dc0eb1dc",
+          "sha256": "c6bec71bfae900f37b830fd6ee30cc6fcc51f757681121a16b0c1af3dc0eb1dc",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m040"
+        },
+        {
+          "asset_id": 821510691,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m041",
+          "remote_digest": "sha256:106ab2fda2d69df4be14d6cb73cba9efeb491f4c1b3e355a4838aedeba15bbe7",
+          "sha256": "106ab2fda2d69df4be14d6cb73cba9efeb491f4c1b3e355a4838aedeba15bbe7",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m041"
+        },
+        {
+          "asset_id": 821510796,
+          "bytes": 8388608,
+          "name": "stratified_last_train.pt.part8m042",
+          "remote_digest": "sha256:cddb3df216303668a01d9c35f8fadf4ffe5711510a4efd4a1a87e07d03e3d54e",
+          "sha256": "cddb3df216303668a01d9c35f8fadf4ffe5711510a4efd4a1a87e07d03e3d54e",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m042"
+        },
+        {
+          "asset_id": 821511104,
+          "bytes": 8095627,
+          "name": "stratified_last_train.pt.part8m043",
+          "remote_digest": "sha256:c39f1b2d1c0bce8c868f15903a3ebfddca1a7a1d056d79705ce5ba5dc7c1aeca",
+          "sha256": "c39f1b2d1c0bce8c868f15903a3ebfddca1a7a1d056d79705ce5ba5dc7c1aeca",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_last_train.pt.part8m043"
+        }
+      ],
+      "sha256": "2b5abee2f9fac93449c0f37982677a9ee79c858eeba2a2a3e654e4fc8193be6e"
+    },
+    "uniform_best_train.pt": {
+      "bytes": 360416059,
+      "parts": [
+        {
+          "asset_id": 821500213,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m001",
+          "remote_digest": "sha256:b4975f5ce0a944083ce4dec1372c1dbf3eef51329a2c00aa5f8ee7cc7cfee455",
+          "sha256": "b4975f5ce0a944083ce4dec1372c1dbf3eef51329a2c00aa5f8ee7cc7cfee455",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m001"
+        },
+        {
+          "asset_id": 821500353,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m002",
+          "remote_digest": "sha256:de7c27f48123c8c4000a3f62e7e5dc817d1d1ca5dc936348efbeedfb99dce80f",
+          "sha256": "de7c27f48123c8c4000a3f62e7e5dc817d1d1ca5dc936348efbeedfb99dce80f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m002"
+        },
+        {
+          "asset_id": 821500372,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m003",
+          "remote_digest": "sha256:cf70e8b4444fa510a96170e72bfbdc7796c8297810ff184bae2f76db212b8c80",
+          "sha256": "cf70e8b4444fa510a96170e72bfbdc7796c8297810ff184bae2f76db212b8c80",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m003"
+        },
+        {
+          "asset_id": 821500449,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m004",
+          "remote_digest": "sha256:b636471e519976b8657d6e6c0a1fe134ab7c7c4ab6a978647df0eaf83402bed1",
+          "sha256": "b636471e519976b8657d6e6c0a1fe134ab7c7c4ab6a978647df0eaf83402bed1",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m004"
+        },
+        {
+          "asset_id": 821500590,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m005",
+          "remote_digest": "sha256:9cc60327c11c638f7b322c6ab515fa12058048b01d6ab7d2ef0a7cd882429fca",
+          "sha256": "9cc60327c11c638f7b322c6ab515fa12058048b01d6ab7d2ef0a7cd882429fca",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m005"
+        },
+        {
+          "asset_id": 821500594,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m006",
+          "remote_digest": "sha256:a14fc03df26986ff34f2db1d27e260fb56c4ce292fcbe4d62aab2239d71b1699",
+          "sha256": "a14fc03df26986ff34f2db1d27e260fb56c4ce292fcbe4d62aab2239d71b1699",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m006"
+        },
+        {
+          "asset_id": 821500701,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m007",
+          "remote_digest": "sha256:97e8c71acc3f7e890e967735be2a27e04fa5c32c50b89461683979b871eb5ef4",
+          "sha256": "97e8c71acc3f7e890e967735be2a27e04fa5c32c50b89461683979b871eb5ef4",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m007"
+        },
+        {
+          "asset_id": 821500837,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m008",
+          "remote_digest": "sha256:bcc652f321cb1804c1e3976760d894976773420bdecf49e761ef6589ee705ab9",
+          "sha256": "bcc652f321cb1804c1e3976760d894976773420bdecf49e761ef6589ee705ab9",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m008"
+        },
+        {
+          "asset_id": 821500853,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m009",
+          "remote_digest": "sha256:a065656d42e68af971a7f794a332835b5fd70d877b1214b996bd4e699fdfb429",
+          "sha256": "a065656d42e68af971a7f794a332835b5fd70d877b1214b996bd4e699fdfb429",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m009"
+        },
+        {
+          "asset_id": 821501182,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m010",
+          "remote_digest": "sha256:056f9f09531f59f0bea1de81f37b6a630763a58fd9ea5f4010ab15d7ec191a25",
+          "sha256": "056f9f09531f59f0bea1de81f37b6a630763a58fd9ea5f4010ab15d7ec191a25",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m010"
+        },
+        {
+          "asset_id": 821501373,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m011",
+          "remote_digest": "sha256:8d4fb942f3a27e9c4057a5468ba5f520f3e8e745cac44880b8f2b2782e1c7578",
+          "sha256": "8d4fb942f3a27e9c4057a5468ba5f520f3e8e745cac44880b8f2b2782e1c7578",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m011"
+        },
+        {
+          "asset_id": 821501472,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m012",
+          "remote_digest": "sha256:eb03b4024fb22a539868a5304ec3c623e55edabf9a92227eb626db3006363ba3",
+          "sha256": "eb03b4024fb22a539868a5304ec3c623e55edabf9a92227eb626db3006363ba3",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m012"
+        },
+        {
+          "asset_id": 821501557,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m013",
+          "remote_digest": "sha256:7f480e53aab1051dbb227b946219aa0bbc3d93c80aa4bde356060fcd77f34b22",
+          "sha256": "7f480e53aab1051dbb227b946219aa0bbc3d93c80aa4bde356060fcd77f34b22",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m013"
+        },
+        {
+          "asset_id": 821501577,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m014",
+          "remote_digest": "sha256:4ac67ab9f3af23101c8092d202b97ed6cd51a51185751367c3b3b6dbce8df9d8",
+          "sha256": "4ac67ab9f3af23101c8092d202b97ed6cd51a51185751367c3b3b6dbce8df9d8",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m014"
+        },
+        {
+          "asset_id": 821501612,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m015",
+          "remote_digest": "sha256:87cdaf36a7fca2ddad0ba69fcbabcfee90b8e081e73f96e55fa28e7918401355",
+          "sha256": "87cdaf36a7fca2ddad0ba69fcbabcfee90b8e081e73f96e55fa28e7918401355",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m015"
+        },
+        {
+          "asset_id": 821501683,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m016",
+          "remote_digest": "sha256:5d913023b8e1a6a73363c600ee00aca225e538a89f461dfb397bf14c8cb99ba8",
+          "sha256": "5d913023b8e1a6a73363c600ee00aca225e538a89f461dfb397bf14c8cb99ba8",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m016"
+        },
+        {
+          "asset_id": 821501838,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m017",
+          "remote_digest": "sha256:ec3f45656d1de2b44709754874bc5337e52d40ffd52bfa2988e704033e4df1b2",
+          "sha256": "ec3f45656d1de2b44709754874bc5337e52d40ffd52bfa2988e704033e4df1b2",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m017"
+        },
+        {
+          "asset_id": 821501893,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m018",
+          "remote_digest": "sha256:2c17bd88c54ce2acf0b071663c307a692d28f6d4b3a4da64f1119e04efe9a115",
+          "sha256": "2c17bd88c54ce2acf0b071663c307a692d28f6d4b3a4da64f1119e04efe9a115",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m018"
+        },
+        {
+          "asset_id": 821501996,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m019",
+          "remote_digest": "sha256:352a28826fb6a0df841670e5ce389921261416a788e88544dd7334e6a56fe3a1",
+          "sha256": "352a28826fb6a0df841670e5ce389921261416a788e88544dd7334e6a56fe3a1",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m019"
+        },
+        {
+          "asset_id": 821502390,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m020",
+          "remote_digest": "sha256:ddff5ba135c7f3b454c6f5131d1da3de2c86b301c5d8e320c522d851b7b21707",
+          "sha256": "ddff5ba135c7f3b454c6f5131d1da3de2c86b301c5d8e320c522d851b7b21707",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m020"
+        },
+        {
+          "asset_id": 821502746,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m021",
+          "remote_digest": "sha256:3d8bd97d6e89c482ec203e87afa96d7b4f6bf03c14dd2c8f6cf47d315ed2cee7",
+          "sha256": "3d8bd97d6e89c482ec203e87afa96d7b4f6bf03c14dd2c8f6cf47d315ed2cee7",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m021"
+        },
+        {
+          "asset_id": 821502874,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m022",
+          "remote_digest": "sha256:6f2b24524ddaf9119d35d917a4dd17d6fbe435b9661d9254c64520c6f9455dfd",
+          "sha256": "6f2b24524ddaf9119d35d917a4dd17d6fbe435b9661d9254c64520c6f9455dfd",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m022"
+        },
+        {
+          "asset_id": 821503062,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m023",
+          "remote_digest": "sha256:a84b2dc3dd664dcf42ccfbc5ba7a515710410bb754647cba30430a12939c257e",
+          "sha256": "a84b2dc3dd664dcf42ccfbc5ba7a515710410bb754647cba30430a12939c257e",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m023"
+        },
+        {
+          "asset_id": 821503129,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m024",
+          "remote_digest": "sha256:58d853c671751891d9ab3414abf5ceebb0e2fb28a3b9f751774c3bbeb02a27f0",
+          "sha256": "58d853c671751891d9ab3414abf5ceebb0e2fb28a3b9f751774c3bbeb02a27f0",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m024"
+        },
+        {
+          "asset_id": 821503146,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m025",
+          "remote_digest": "sha256:7b55f9dde0d2f839b6df4d1cda4b8ee3102fc0f375ab22309aa37005cf79c81c",
+          "sha256": "7b55f9dde0d2f839b6df4d1cda4b8ee3102fc0f375ab22309aa37005cf79c81c",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m025"
+        },
+        {
+          "asset_id": 821503244,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m026",
+          "remote_digest": "sha256:aca45a068d301bc0707fb0458ec2e5bd37576613a7e13d866335adb71496413f",
+          "sha256": "aca45a068d301bc0707fb0458ec2e5bd37576613a7e13d866335adb71496413f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m026"
+        },
+        {
+          "asset_id": 821503281,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m027",
+          "remote_digest": "sha256:05e8ad191e9ebfbdddde1ac242db8d51c83c773a3e4bcc6aa7546e972f888bee",
+          "sha256": "05e8ad191e9ebfbdddde1ac242db8d51c83c773a3e4bcc6aa7546e972f888bee",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m027"
+        },
+        {
+          "asset_id": 821503313,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m028",
+          "remote_digest": "sha256:a22b82250e3ac520816f5437464eded270d63bb4f205ab4d8211fb3aba86a098",
+          "sha256": "a22b82250e3ac520816f5437464eded270d63bb4f205ab4d8211fb3aba86a098",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m028"
+        },
+        {
+          "asset_id": 821503367,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m029",
+          "remote_digest": "sha256:49c516b69f53882ce3852507f783b1586665000b556d0f92b65d2b91e30aecfb",
+          "sha256": "49c516b69f53882ce3852507f783b1586665000b556d0f92b65d2b91e30aecfb",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m029"
+        },
+        {
+          "asset_id": 821503400,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m030",
+          "remote_digest": "sha256:b3b5a70108472f1eb34dc16fd4278cf3e3ef33c3db29bff8cb49e9153e2cab89",
+          "sha256": "b3b5a70108472f1eb34dc16fd4278cf3e3ef33c3db29bff8cb49e9153e2cab89",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m030"
+        },
+        {
+          "asset_id": 821503439,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m031",
+          "remote_digest": "sha256:2642073e88c864c392d6d1e11d9cca860c72c1624ca5933f9e4bbcf4be14add3",
+          "sha256": "2642073e88c864c392d6d1e11d9cca860c72c1624ca5933f9e4bbcf4be14add3",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m031"
+        },
+        {
+          "asset_id": 821503522,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m032",
+          "remote_digest": "sha256:9725da52ca57244af3e8e2baff4648c4e747ec79edd174ee1d1781e067d4ef3a",
+          "sha256": "9725da52ca57244af3e8e2baff4648c4e747ec79edd174ee1d1781e067d4ef3a",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m032"
+        },
+        {
+          "asset_id": 821503596,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m033",
+          "remote_digest": "sha256:8e6c7e736525885bdc05c3ff47a3a635a2727adf73fe14f6d6f7ac37349c75dc",
+          "sha256": "8e6c7e736525885bdc05c3ff47a3a635a2727adf73fe14f6d6f7ac37349c75dc",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m033"
+        },
+        {
+          "asset_id": 821503637,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m034",
+          "remote_digest": "sha256:a415ce595e710adc49954fff02db7d6361e2028f370f447c7321ea81d42ddd63",
+          "sha256": "a415ce595e710adc49954fff02db7d6361e2028f370f447c7321ea81d42ddd63",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m034"
+        },
+        {
+          "asset_id": 821503726,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m035",
+          "remote_digest": "sha256:dd6c16d8cf0b9c2e61ab86436471e5eeeb8b7de912950ae182f214d2e348c478",
+          "sha256": "dd6c16d8cf0b9c2e61ab86436471e5eeeb8b7de912950ae182f214d2e348c478",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m035"
+        },
+        {
+          "asset_id": 821506597,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m036",
+          "remote_digest": "sha256:70a2a86589c73d2343bce24b1531c9ab40ef45789ce24d31602eb528ceab6d5b",
+          "sha256": "70a2a86589c73d2343bce24b1531c9ab40ef45789ce24d31602eb528ceab6d5b",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m036"
+        },
+        {
+          "asset_id": 821506543,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m037",
+          "remote_digest": "sha256:dcf77f0b21b8028554a5169a2eb59eb3c4070bfe68eda5e9be390862c6fcf2f4",
+          "sha256": "dcf77f0b21b8028554a5169a2eb59eb3c4070bfe68eda5e9be390862c6fcf2f4",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m037"
+        },
+        {
+          "asset_id": 821506547,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m038",
+          "remote_digest": "sha256:37c9f71d41f7dcc81b21a2cb4f20a62f8e4a4d2e228ba9d22e9ff310a7a9a774",
+          "sha256": "37c9f71d41f7dcc81b21a2cb4f20a62f8e4a4d2e228ba9d22e9ff310a7a9a774",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m038"
+        },
+        {
+          "asset_id": 821506742,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m039",
+          "remote_digest": "sha256:4fbf7105ce6b4474636994356d7820a290793ff274836b2434762acfff9f73cf",
+          "sha256": "4fbf7105ce6b4474636994356d7820a290793ff274836b2434762acfff9f73cf",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m039"
+        },
+        {
+          "asset_id": 821506744,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m040",
+          "remote_digest": "sha256:ca94f9c9aef757458f04204858b4092d54b9bfa99f60ee14e67692daaf484d1e",
+          "sha256": "ca94f9c9aef757458f04204858b4092d54b9bfa99f60ee14e67692daaf484d1e",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m040"
+        },
+        {
+          "asset_id": 821506990,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m041",
+          "remote_digest": "sha256:c4b0acf7655123aa61eae0cbb768e21d022acfbe2c053cc7cd205b36a480f596",
+          "sha256": "c4b0acf7655123aa61eae0cbb768e21d022acfbe2c053cc7cd205b36a480f596",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m041"
+        },
+        {
+          "asset_id": 821507027,
+          "bytes": 8388608,
+          "name": "uniform_best_train.pt.part8m042",
+          "remote_digest": "sha256:36606db1d9b1be9ce95bbe4c704bc82297b54e834e737305a87a11723987f9c5",
+          "sha256": "36606db1d9b1be9ce95bbe4c704bc82297b54e834e737305a87a11723987f9c5",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m042"
+        },
+        {
+          "asset_id": 821507161,
+          "bytes": 8094523,
+          "name": "uniform_best_train.pt.part8m043",
+          "remote_digest": "sha256:d3d6ba7b159ebcf0f21059adf551e7ed6e7d5a97adb9a291f8fb6be58c861104",
+          "sha256": "d3d6ba7b159ebcf0f21059adf551e7ed6e7d5a97adb9a291f8fb6be58c861104",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_best_train.pt.part8m043"
+        }
+      ],
+      "sha256": "800f0d305d96202d2fbba4f64fb730054d2605580d21542274d0bcf32a9d8679"
+    },
+    "uniform_last_train.pt": {
+      "bytes": 360416059,
+      "parts": [
+        {
+          "asset_id": 821495861,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m001",
+          "remote_digest": "sha256:c34b240e860308c5bfad5e041f6fd4a8758fdceafb8bb5244290fc09483bd10e",
+          "sha256": "c34b240e860308c5bfad5e041f6fd4a8758fdceafb8bb5244290fc09483bd10e",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m001"
+        },
+        {
+          "asset_id": 821495880,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m002",
+          "remote_digest": "sha256:bc0d45e7d0bc538e8553b6f66411c8b5adf04ccd59c0e1b874dc254da804c140",
+          "sha256": "bc0d45e7d0bc538e8553b6f66411c8b5adf04ccd59c0e1b874dc254da804c140",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m002"
+        },
+        {
+          "asset_id": 821495864,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m003",
+          "remote_digest": "sha256:1d226560d0a9b2a7933a0c5638b3901cc56ddfa7dd1d498897c31257a3413126",
+          "sha256": "1d226560d0a9b2a7933a0c5638b3901cc56ddfa7dd1d498897c31257a3413126",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m003"
+        },
+        {
+          "asset_id": 821495959,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m004",
+          "remote_digest": "sha256:76a0c3c15117ef9dcfb3344c7f80a037630cb7bdcf12efe007fc2c23a955c483",
+          "sha256": "76a0c3c15117ef9dcfb3344c7f80a037630cb7bdcf12efe007fc2c23a955c483",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m004"
+        },
+        {
+          "asset_id": 821495960,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m005",
+          "remote_digest": "sha256:4021682d79ac8178205f324adb9278ff62e36385b93e4d5c4764020d0be620af",
+          "sha256": "4021682d79ac8178205f324adb9278ff62e36385b93e4d5c4764020d0be620af",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m005"
+        },
+        {
+          "asset_id": 821496034,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m006",
+          "remote_digest": "sha256:dbe2023c2b57c5e906cbc7db6f82085abbd7c36c4d540ed080e13d26db161182",
+          "sha256": "dbe2023c2b57c5e906cbc7db6f82085abbd7c36c4d540ed080e13d26db161182",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m006"
+        },
+        {
+          "asset_id": 821496076,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m007",
+          "remote_digest": "sha256:414b5c4dd4918e94371269fc762194e71a4de54bc072954353df5da9a47b1bfd",
+          "sha256": "414b5c4dd4918e94371269fc762194e71a4de54bc072954353df5da9a47b1bfd",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m007"
+        },
+        {
+          "asset_id": 821496147,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m008",
+          "remote_digest": "sha256:f5acae60d092a7b0668632b0680d8467099555d2b5b05c5eb22dbf6b46fa5417",
+          "sha256": "f5acae60d092a7b0668632b0680d8467099555d2b5b05c5eb22dbf6b46fa5417",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m008"
+        },
+        {
+          "asset_id": 821496141,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m009",
+          "remote_digest": "sha256:657a11d832a9d248902a64d48abaa5e506e33d1bc6610d91d7f6daa75fc8ceed",
+          "sha256": "657a11d832a9d248902a64d48abaa5e506e33d1bc6610d91d7f6daa75fc8ceed",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m009"
+        },
+        {
+          "asset_id": 821496222,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m010",
+          "remote_digest": "sha256:d9d5e38a5dc48f3e992d53ffcb019d2cbb71cb8a88c393f7614b94fcb372c473",
+          "sha256": "d9d5e38a5dc48f3e992d53ffcb019d2cbb71cb8a88c393f7614b94fcb372c473",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m010"
+        },
+        {
+          "asset_id": 821496326,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m011",
+          "remote_digest": "sha256:19f92dbeae827dfc92a45f4f2cc2c6b6f7fbc917bb4dc1aacbc0b0005ae2673d",
+          "sha256": "19f92dbeae827dfc92a45f4f2cc2c6b6f7fbc917bb4dc1aacbc0b0005ae2673d",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m011"
+        },
+        {
+          "asset_id": 821496337,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m012",
+          "remote_digest": "sha256:bc93c2c14a4545d893e4f60f51196e9850da3820df52c5062cbd58eae078d823",
+          "sha256": "bc93c2c14a4545d893e4f60f51196e9850da3820df52c5062cbd58eae078d823",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m012"
+        },
+        {
+          "asset_id": 821496352,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m013",
+          "remote_digest": "sha256:1778c8f5a402ac40300490ae735519f24c9958158e66f4a52d31c8ec83ae1f33",
+          "sha256": "1778c8f5a402ac40300490ae735519f24c9958158e66f4a52d31c8ec83ae1f33",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m013"
+        },
+        {
+          "asset_id": 821496478,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m014",
+          "remote_digest": "sha256:5b350f8720ccabdfede41de4b8ac0bc3856ebd6b23ae7a973918f3fc38732609",
+          "sha256": "5b350f8720ccabdfede41de4b8ac0bc3856ebd6b23ae7a973918f3fc38732609",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m014"
+        },
+        {
+          "asset_id": 821496665,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m015",
+          "remote_digest": "sha256:fa3cc7462445315cd03a65a49b5894b9129bcee6a3faf2307f2409378ea6ad5e",
+          "sha256": "fa3cc7462445315cd03a65a49b5894b9129bcee6a3faf2307f2409378ea6ad5e",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m015"
+        },
+        {
+          "asset_id": 821496827,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m016",
+          "remote_digest": "sha256:ec4a1fa6a8670bf2fc7ee18a19232586d95dc802a122bfb2355b9b2dca1fa933",
+          "sha256": "ec4a1fa6a8670bf2fc7ee18a19232586d95dc802a122bfb2355b9b2dca1fa933",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m016"
+        },
+        {
+          "asset_id": 821496895,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m017",
+          "remote_digest": "sha256:1214624af5fb440e7e3443765322ee1a7316b155534c87496cffbb8a41a5844c",
+          "sha256": "1214624af5fb440e7e3443765322ee1a7316b155534c87496cffbb8a41a5844c",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m017"
+        },
+        {
+          "asset_id": 821496936,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m018",
+          "remote_digest": "sha256:80f54bccde5bab22dfec4ff23a8cb04fb1ebf070463583d77e5aa186cb8bad74",
+          "sha256": "80f54bccde5bab22dfec4ff23a8cb04fb1ebf070463583d77e5aa186cb8bad74",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m018"
+        },
+        {
+          "asset_id": 821497004,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m019",
+          "remote_digest": "sha256:7d311c056d9b3811edd2327f0e7184bb231359c60bef8abfd8a2ae4c0e98b785",
+          "sha256": "7d311c056d9b3811edd2327f0e7184bb231359c60bef8abfd8a2ae4c0e98b785",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m019"
+        },
+        {
+          "asset_id": 821497114,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m020",
+          "remote_digest": "sha256:ce0207bdefd131f3312d74d3f4606d20ee81b8b87ab5a48bb97a43ae61171f0e",
+          "sha256": "ce0207bdefd131f3312d74d3f4606d20ee81b8b87ab5a48bb97a43ae61171f0e",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m020"
+        },
+        {
+          "asset_id": 821497119,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m021",
+          "remote_digest": "sha256:9b898a2e8f0e031ac150bc1648b7aa4f0eb01d4f63da19e19a456d2bf0c23547",
+          "sha256": "9b898a2e8f0e031ac150bc1648b7aa4f0eb01d4f63da19e19a456d2bf0c23547",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m021"
+        },
+        {
+          "asset_id": 821497254,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m022",
+          "remote_digest": "sha256:594f7685aa7a06cef705141f3b6a3e04f57dabc251691bddf44701978f8c9774",
+          "sha256": "594f7685aa7a06cef705141f3b6a3e04f57dabc251691bddf44701978f8c9774",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m022"
+        },
+        {
+          "asset_id": 821497276,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m023",
+          "remote_digest": "sha256:72b36f56a219d86a809347ef73b69d0f8bb923d4d7a42f81337ba6ddb40feaed",
+          "sha256": "72b36f56a219d86a809347ef73b69d0f8bb923d4d7a42f81337ba6ddb40feaed",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m023"
+        },
+        {
+          "asset_id": 821497300,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m024",
+          "remote_digest": "sha256:d6d7e4225fbd7d6eed5e000084b79e921a409630a734d2024913b1268256d1d4",
+          "sha256": "d6d7e4225fbd7d6eed5e000084b79e921a409630a734d2024913b1268256d1d4",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m024"
+        },
+        {
+          "asset_id": 821497408,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m025",
+          "remote_digest": "sha256:3a4517eb0e2cf362ae230e4ef6b3b3cf7d8d0e8f7159ac7da19c37a611eee40e",
+          "sha256": "3a4517eb0e2cf362ae230e4ef6b3b3cf7d8d0e8f7159ac7da19c37a611eee40e",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m025"
+        },
+        {
+          "asset_id": 821497471,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m026",
+          "remote_digest": "sha256:34d2a6a2ed117e6a7e60d0bc62f19c97c2fe06479385362cad953632319ecabc",
+          "sha256": "34d2a6a2ed117e6a7e60d0bc62f19c97c2fe06479385362cad953632319ecabc",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m026"
+        },
+        {
+          "asset_id": 821497495,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m027",
+          "remote_digest": "sha256:22733bebe7788cdf14f65b5b4a6c08b7687bcc16906a0ca1ea2b14fb7085214d",
+          "sha256": "22733bebe7788cdf14f65b5b4a6c08b7687bcc16906a0ca1ea2b14fb7085214d",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m027"
+        },
+        {
+          "asset_id": 821497569,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m028",
+          "remote_digest": "sha256:f9bd811a68cb101363fcc770069f9df75c8ed02c5ab68b5355ea30061727a587",
+          "sha256": "f9bd811a68cb101363fcc770069f9df75c8ed02c5ab68b5355ea30061727a587",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m028"
+        },
+        {
+          "asset_id": 821497617,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m029",
+          "remote_digest": "sha256:425dafd16a1d0eaf83df99f02004825c7baf3de07fbf7e05ba0c21053a6e10a3",
+          "sha256": "425dafd16a1d0eaf83df99f02004825c7baf3de07fbf7e05ba0c21053a6e10a3",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m029"
+        },
+        {
+          "asset_id": 821498667,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m030",
+          "remote_digest": "sha256:ec05f2b2694c2a7c60d57e7e7d366de19fede24482e75763e8254ad11dcc24df",
+          "sha256": "ec05f2b2694c2a7c60d57e7e7d366de19fede24482e75763e8254ad11dcc24df",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m030"
+        },
+        {
+          "asset_id": 821498834,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m031",
+          "remote_digest": "sha256:aef10bd5afbbfb5a3a9618096848c39ae8b97284f4f3051e05f7023b4b01e41f",
+          "sha256": "aef10bd5afbbfb5a3a9618096848c39ae8b97284f4f3051e05f7023b4b01e41f",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m031"
+        },
+        {
+          "asset_id": 821498881,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m032",
+          "remote_digest": "sha256:867b55c189def01168a1cf76c04976b68845a4e8f0fac6af206bfb3060b999ca",
+          "sha256": "867b55c189def01168a1cf76c04976b68845a4e8f0fac6af206bfb3060b999ca",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m032"
+        },
+        {
+          "asset_id": 821498908,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m033",
+          "remote_digest": "sha256:33d59373a7f1788c3a582dd5946d3bcee9fb541da4230ffb29d1df7795a742ea",
+          "sha256": "33d59373a7f1788c3a582dd5946d3bcee9fb541da4230ffb29d1df7795a742ea",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m033"
+        },
+        {
+          "asset_id": 821499028,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m034",
+          "remote_digest": "sha256:39c4785746d629f1ac67209d36289c33a7442d8f928154baeef4f27eb3408dd7",
+          "sha256": "39c4785746d629f1ac67209d36289c33a7442d8f928154baeef4f27eb3408dd7",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m034"
+        },
+        {
+          "asset_id": 821499055,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m035",
+          "remote_digest": "sha256:7091a8117ce8ec475be61eac0bbd5c8cc41efbab5edbebd1d3d9565c98610f8d",
+          "sha256": "7091a8117ce8ec475be61eac0bbd5c8cc41efbab5edbebd1d3d9565c98610f8d",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m035"
+        },
+        {
+          "asset_id": 821499139,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m036",
+          "remote_digest": "sha256:ce39533a3b9a9c09578d07350c3ff4ca585b372842f44cde5c803faac1967505",
+          "sha256": "ce39533a3b9a9c09578d07350c3ff4ca585b372842f44cde5c803faac1967505",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m036"
+        },
+        {
+          "asset_id": 821499184,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m037",
+          "remote_digest": "sha256:10d0e9a99938b1c8d75c8f00fe5e0f5713ff775cc11443924790dfc2c34f99bd",
+          "sha256": "10d0e9a99938b1c8d75c8f00fe5e0f5713ff775cc11443924790dfc2c34f99bd",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m037"
+        },
+        {
+          "asset_id": 821499318,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m038",
+          "remote_digest": "sha256:458315b688225ab2c70a4f1fe1e1d289630aed50c916212c73cba8a7d36ea480",
+          "sha256": "458315b688225ab2c70a4f1fe1e1d289630aed50c916212c73cba8a7d36ea480",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m038"
+        },
+        {
+          "asset_id": 821499737,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m039",
+          "remote_digest": "sha256:1f614d2e51ac46d9a8569f49403be3dc8f356aec1c3afeb33f9f6a5a3d98bd1b",
+          "sha256": "1f614d2e51ac46d9a8569f49403be3dc8f356aec1c3afeb33f9f6a5a3d98bd1b",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m039"
+        },
+        {
+          "asset_id": 821499883,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m040",
+          "remote_digest": "sha256:c3a023b804da296495859375b4e70d3d9e2858df68c8d81405f9feba31b15cf7",
+          "sha256": "c3a023b804da296495859375b4e70d3d9e2858df68c8d81405f9feba31b15cf7",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m040"
+        },
+        {
+          "asset_id": 821499908,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m041",
+          "remote_digest": "sha256:4def48cf097bd58a09b8d27fb641fad8c8523607b78dba5b9f309dce6fb283aa",
+          "sha256": "4def48cf097bd58a09b8d27fb641fad8c8523607b78dba5b9f309dce6fb283aa",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m041"
+        },
+        {
+          "asset_id": 821500127,
+          "bytes": 8388608,
+          "name": "uniform_last_train.pt.part8m042",
+          "remote_digest": "sha256:18fe0df8b0023f778b2e481b6e3816f58363a11bd37002950a4b5473ab66f86d",
+          "sha256": "18fe0df8b0023f778b2e481b6e3816f58363a11bd37002950a4b5473ab66f86d",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m042"
+        },
+        {
+          "asset_id": 821500125,
+          "bytes": 8094523,
+          "name": "uniform_last_train.pt.part8m043",
+          "remote_digest": "sha256:a90bf32d4bbe51973a46d43fb97bcf7de869bd68c5d96d6c07967786119095b3",
+          "sha256": "a90bf32d4bbe51973a46d43fb97bcf7de869bd68c5d96d6c07967786119095b3",
+          "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/uniform_last_train.pt.part8m043"
+        }
+      ],
+      "sha256": "76d08cce41e68d0bf0d914f7dd8d6cd24f6efe8e36e473cf8c76b3451c692060"
+    }
+  },
+  "format": "chat_model_release_parts_v1",
+  "tag": "lesson57-sampling-comparison",
+  "url": "https://github.com/codesknight/playATryModel/releases/tag/lesson57-sampling-comparison"
+}

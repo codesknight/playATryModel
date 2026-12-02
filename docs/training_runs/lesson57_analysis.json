@@ -26,13 +26,15 @@
       "numeric_passed": 2,
       "numeric_total": 10,
       "structured_new_final_passed": 4,
-      "structured_new_final_total": 4
+      "structured_new_final_total": 4,
+      "structured_unique_scenario_groups": 1
     },
     "uniform": {
       "numeric_passed": 2,
       "numeric_total": 10,
       "structured_new_final_passed": 4,
-      "structured_new_final_total": 4
+      "structured_new_final_total": 4,
+      "structured_unique_scenario_groups": 1
     }
   },
   "format": "sampling57_analysis_v1",

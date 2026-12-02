@@ -12,6 +12,8 @@ torch.set_num_threads(2)  # CI不使用CUDA。
 rows, tokenizer, manifest, pools = load_data()  # 数据和三个留出范围先核验。
 spec = freeze_plan(manifest)  # 方案不能因结果而改写。
 report = json.loads((ROOT / "docs/training_runs/lesson57.json").read_text(encoding="utf-8"))  # 实际两分支记录。
+analysis = json.loads((ROOT / "docs/training_runs/lesson57_analysis.json").read_text(encoding="utf-8"))  # 时间超目标和开发样例边界必须公开记录。
+assert analysis["source_report_sha256"] == sha((ROOT / "docs/training_runs/lesson57.json").read_bytes()) and abs(analysis["budget"]["actual_time_over_target_seconds"] - max(0, report["experiment_seconds"] - 900)) < 1e-9, "实际时间超目标未如实记录"  # 不能将软更新门槛冒充硬墙钟上限。
 source = json.loads((ROOT / "docs/training_runs/lesson54.json").read_text(encoding="utf-8"))  # 固定3020步来源。
 assert report["source_sha256"] == source["artifacts"]["best_train.pt"]["sha256"] and report["pretrain_step"] == 3020 and report["spec"] == spec, "基础或方案错误"  # 两分支不能使用不同起点。
 assert report["completed_steps"] == sum(b["completed_steps"] for b in report["branches"].values()) <= 1000 and not spec["early_stopping"], "总预算错误"  # 总数不是单个模型步数。
@@ -79,4 +81,5 @@ for branch in BRANCHES:  # 四份完整状态都须能重组。
         for index, part in enumerate(artifact["parts"], 1):  # 按编号顺序重组。
             assert part["name"] == f"{canonical}.part8m{index:03d}" and part["remote_digest"] == "sha256:" + part["sha256"] and "/download/lesson57-sampling-comparison/" in part["url"], "分片顺序或远端摘要错误"  # CI不重复下载约1.44GB。
 assert delivery["public_probe"]["sha256"] == assets["files"][assets["default_checkpoint"]]["parts"][0]["sha256"], "公开下载探针失败"  # 实际无凭据下载过选中分支首片。
+assert delivery["selected_file_reconstruction"]["sha256"] == assets["files"][assets["default_checkpoint"]]["sha256"], "选中完整文件实际重组失败"  # 不仅核验单片。
 print("两分支同源同任务流、分类轮转、三范围验证、最佳导出和完整恢复检查：通过")  # 不是聊天能力验收。

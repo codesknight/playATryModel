@@ -1,0 +1,37 @@
+{
+  "offline_reconstruction": {
+    "stratified_best_train.pt": {
+      "bytes": 360417163,
+      "mode": "stream_concatenation_sha256",
+      "sha256": "bc425b4ce33c2669aba4a347208337fcd27bf9db7894c52b3f771632468e52b7"
+    },
+    "stratified_last_train.pt": {
+      "bytes": 360417163,
+      "mode": "stream_concatenation_sha256",
+      "sha256": "2b5abee2f9fac93449c0f37982677a9ee79c858eeba2a2a3e654e4fc8193be6e"
+    },
+    "uniform_best_train.pt": {
+      "bytes": 360416059,
+      "mode": "stream_concatenation_sha256",
+      "sha256": "800f0d305d96202d2fbba4f64fb730054d2605580d21542274d0bcf32a9d8679"
+    },
+    "uniform_last_train.pt": {
+      "bytes": 360416059,
+      "mode": "stream_concatenation_sha256",
+      "sha256": "76d08cce41e68d0bf0d914f7dd8d6cd24f6efe8e36e473cf8c76b3451c692060"
+    }
+  },
+  "public_probe": {
+    "authenticated": false,
+    "bytes": 8388608,
+    "name": "stratified_best_train.pt.part8m001",
+    "sha256": "54ab9bf18833b28be0dc113937c645b04b2cb9fc117b4154a61a8c3bf87ec701",
+    "url": "https://github.com/codesknight/playATryModel/releases/download/lesson57-sampling-comparison/stratified_best_train.pt.part8m001"
+  },
+  "published_release": "https://github.com/codesknight/playATryModel/releases/tag/lesson57-sampling-comparison",
+  "selected_file_reconstruction": {
+    "bytes": 360417163,
+    "name": "stratified_best_train.pt",
+    "sha256": "bc425b4ce33c2669aba4a347208337fcd27bf9db7894c52b3f771632468e52b7"
+  }
+}
