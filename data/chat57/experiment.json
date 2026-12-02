@@ -1,0 +1,40 @@
+{
+  "accumulation": 4,
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "branches": [
+    "uniform",
+    "stratified"
+  ],
+  "checks": [
+    0,
+    50,
+    100,
+    200,
+    350,
+    500
+  ],
+  "early_stopping": false,
+  "experiment_max_seconds": 900,
+  "format": "stratified57_plan_v1",
+  "learning_rate": 2e-05,
+  "limitations": "single seed; same update cap and record count, not equal target-token/FLOP budgets; validation and samples are development data, not blind test; branch order may affect wall time",
+  "microbatch": 2,
+  "parent56_sha256": "f3135daa95f023b5978707b13ae148d5ffb0165f8e9db417f305496023c7272d",
+  "per_branch_max_seconds": 400,
+  "per_branch_max_updates": 500,
+  "pretrain_step": 3020,
+  "sampler_seed": 1550,
+  "seed": 1555,
+  "selection": "0.25 old-general token CE + 0.25 new-general eight-family macro record CE + 0.5 task ten-family macro record CE; each of three components must be no worse than stage0",
+  "source": "model/lesson54/best_train.pt",
+  "stratified": "1 inherited + 1 rotating language-card family + 1 alternating supplied-fact family + 1 alternating memory family",
+  "task_train_sha256": "f91c0639f139bb05f05cad8512c47e66ffab392686e519ce444523634f2f287d",
+  "tasks": "4 rotating task families, identical streams in both branches",
+  "tokenizer_sha256": "dea04ccce16908be18e12410bf44d94b8d636e097491e40fc6283fba3a8ed24a",
+  "training_loss": "unchanged lesson55: 0.5 general valid-token mean + 0.5 mean of four task-record CE means",
+  "uniform": "4 general records from all355, without replacement within each shuffled epoch",
+  "weight_decay": 0.01
+}

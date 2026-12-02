@@ -179,3 +179,5 @@ Adam额外m/v状态数组占5757784字节，本次历史t=200，区别于模型�
 第五十四课语言分支：lesson54/base_fp16.pt实际60078933字节，累计预训练3020步，尚未对扩大任务做新SFT。完整best/last均360411963字节且SHA相同，lesson54-pretrain-mix-pilot Release复用同一组8MiB分片；使用restore_sft_parts.py --lesson 54重组。第53课聊天分支和所有旧权重保持独立，不将新的基础模型冒充新的聊天模型。
 
 第五十五课平衡SFT：lesson55/chat_fp16.pt来自预训练3020步，本阶段最佳SFT200、实际500更新，文件60079061字节。best_train.pt与last_train.pt各360412347字节且SHA不同，分别对应200与500；lesson55-balanced-sft-pilot Release各43片。restore_sft_parts.py --lesson 55可验证重组。旧第53课默认聊天路径保持，使用新模型需显式--model。一般问答仍明显误答，不能称可靠chat；具体条款、SHA与实际失败样例见docs/lesson55_balanced_sft.md。
+
+第57课采样对照：lesson57/uniform_fp16.pt与stratified_fp16.pt分别是A/B的350步最佳，大小60079285/60079573字节。chat_fp16.pt与选中B字节相同；不是B已经具备可靠聊天能力，旧一般指标反而比A差。两个分支各有最佳350和最后500的完整状态，约各360MB，走lesson57-sampling-comparison Release四组分片；restore_sft_parts.py --lesson 57默认选择清单中的获选最佳。实验合计1000更新不属于任一单模型。参见docs/lesson57_sampling_comparison.md。

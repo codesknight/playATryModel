@@ -64,3 +64,5 @@ GitHub 自动检查覆盖已完成课程的数据复现、梯度、训练保存�
 最新实操：[第五十五课平衡SFT](docs/lesson55_balanced_sft.md)。由预训练3020步重新开始SFT，每组一般问答/任务4:4，实际500更新、最佳200；一般CE5.407→4.717、任务宏CE7.190→1.691。最佳约60MB，但真实回答仍不可靠。使用chat_sft.py时显式指定`--model model/lesson55/chat_fp16.pt`；默认旧分支保持。完整FP32最佳与最后状态通过本课Release交付。
 
 第56课：[一般问答诊断与扩充](docs/lesson56_general_data.md)。完成旧91原组逐项诊断，新增304条原创会话（244训练/60开发验证），候选一般训练355条；保留旧验证字节。运行scripts/learn/36_inspect_general_data.py只读验收，本课没有追加训练，不代表聊天质量改善。
+
+第57课：[一般内部采样SFT对照](docs/lesson57_sampling_comparison.md)。同数据同3020步来源，A均匀/B四槽各500更新，均最佳350，B分数仅低0.002671且旧一般更差；四个受控开发样例通过，通用问答仍失败。总耗时1084秒，超过900秒软时间目标，更新总数1000未超。运行scripts/learn/37_inspect_sampling_run.py只读查看，显式--model model/lesson57/chat_fp16.pt体验选中候选。

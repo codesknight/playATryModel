@@ -113,5 +113,19 @@
     "stage_seconds": 147.5100253999699,
     "stage": "balanced_sft_pilot_not_chat_acceptance",
     "full_state_delivery": "GitHub Release lesson55-balanced-sft-pilot; best200 and last500 separate verified parts"
+  },
+  "actual_30m_sampling57": {
+    "report": "docs/training_runs/lesson57.json",
+    "pretrain_source_updates": 3020,
+    "per_branch_updates": 500,
+    "total_experiment_updates": 1000,
+    "selected_branch": "stratified",
+    "selected_local_best_step": 350,
+    "time_gate_seconds": 900,
+    "actual_experiment_seconds": 1084.4804022000171,
+    "hard_wall_time_budget_met": false,
+    "inference_bytes": 60079573,
+    "quality": "controlled examples pass; general chat not accepted; single-seed tiny metric gap",
+    "full_state_delivery": "lesson57-sampling-comparison Release; four separate best/last states"
   }
 }

@@ -1,0 +1,53 @@
+{
+  "budget": {
+    "actual_experiment_seconds": 1084.4804022000171,
+    "actual_time_over_target_seconds": 184.48040220001712,
+    "formal_update_limit": 1000,
+    "formal_updates": 1000,
+    "interpretation": "update-boundary time gates, not hard elapsed deadlines; final full-state save and export were not interruptible; total elapsed exceeded target and is not claimed to meet a strict900-second cap",
+    "last_checkpoint_before_full_save_seconds": {
+      "stratified": 317.9612346000504,
+      "uniform": 356.82465850003064
+    },
+    "per_branch_seconds": {
+      "stratified": 531.7683580999728,
+      "uniform": 381.8688175000716
+    },
+    "scheduled_time_gate_seconds": 900
+  },
+  "comparison_stratified_minus_uniform": {
+    "new_general_macro": -0.006624408782674784,
+    "old_general": 0.04404072653352653,
+    "score": -0.0026712852996939596,
+    "task_macro": -0.024050729474813126
+  },
+  "developer_samples": {
+    "stratified": {
+      "numeric_passed": 2,
+      "numeric_total": 10,
+      "structured_new_final_passed": 4,
+      "structured_new_final_total": 4
+    },
+    "uniform": {
+      "numeric_passed": 2,
+      "numeric_total": 10,
+      "structured_new_final_passed": 4,
+      "structured_new_final_total": 4
+    }
+  },
+  "format": "sampling57_analysis_v1",
+  "new_family_export_ce_stratified_minus_uniform": {
+    "clarification": 0.14176928997039795,
+    "conversation": -0.07230472564697266,
+    "explanation": 0.008730411529541016,
+    "field_extract": 0.03545674968224308,
+    "grounded_qa": 0.02791503816843033,
+    "memory_name": -0.0042693723852818,
+    "memory_update": 0.04004858262263811,
+    "rewrite": -0.2293483018875122
+  },
+  "quality": "controlled developer examples passed but general explanation, rewriting and differently worded memory requests failed; single-seed score gap is not statistically established; no chat acceptance",
+  "source_report_sha256": "92a3c9f978e2848b44dc37110a57ce4c76e2ebb9b0b1608af04e60f0f6555b36",
+  "task_streams_equal": true,
+  "verification_copy_updates_counted_as_formal": false
+}

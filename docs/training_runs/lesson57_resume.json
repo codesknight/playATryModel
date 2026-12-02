@@ -1,0 +1,17 @@
+{
+  "branches": {
+    "stratified": {
+      "formal_checkpoint_sha256_unchanged": "2b5abee2f9fac93449c0f37982677a9ee79c858eeba2a2a3e654e4fc8193be6e",
+      "formal_checkpoint_step": 500,
+      "max_parameter_abs_diff": 0.0,
+      "optimizer_scaler_sampler_equal": true
+    },
+    "uniform": {
+      "formal_checkpoint_sha256_unchanged": "76d08cce41e68d0bf0d914f7dd8d6cd24f6efe8e36e473cf8c76b3451c692060",
+      "formal_checkpoint_step": 500,
+      "max_parameter_abs_diff": 0.0,
+      "optimizer_scaler_sampler_equal": true
+    }
+  },
+  "verification_copy_updates": 4
+}

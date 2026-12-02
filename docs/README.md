@@ -70,3 +70,5 @@ python scripts/example/generate.py --model model/my_rnn.npz --prompt "你的开�
 第五十五课：[3020步基础模型的平衡SFT](lesson55_balanced_sft.md)。实际500更新，选择200步，两类独立验证及原始回答保留；学习者运行scripts/learn/35_inspect_balanced_sft.py。模型尚不能可靠聊天。
 
 第五十六课：[一般问答诊断与扩充](lesson56_general_data.md)。审阅91旧原组、受控资料与开放卡片的检查边界、完整情境分组及多轮更正。学习者运行36_inspect_general_data.py；本课不训练模型。
+
+第五十七课：[固定一般内部采样与实际对照](lesson57_sampling_comparison.md)。同数据、同任务流两组各500步，分项验证、原始多轮、实际时间超目标和完整恢复交付。学习者运行37_inspect_sampling_run.py。

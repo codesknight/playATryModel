@@ -89,3 +89,9 @@ model/lesson54/*
 !model/lesson55/
 model/lesson55/*
 !model/lesson55/chat_fp16.pt
+
+!model/lesson57/
+model/lesson57/*
+!model/lesson57/chat_fp16.pt
+!model/lesson57/uniform_fp16.pt
+!model/lesson57/stratified_fp16.pt
